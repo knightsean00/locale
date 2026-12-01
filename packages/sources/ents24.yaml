@@ -1,0 +1,66 @@
+# Ents24.
+# An HTML-crawl source: sitemap discovery, tier-0 JSON-LD extraction, no model
+# call on this path. Reads the page's embedded Nuxt state (JSON-LD if present).
+# See src/locale_pipeline/adapters/ents24/adapter.py.
+slug: ents24
+name: Ents24
+display_name: Ents24
+base_url: https://www.ents24.com/
+tier: 1                          # one event per page, with address and coordinate (no price, no postcode)
+method: sitemap                  # sitemap index -> shard -> event pages; no traversal
+tos_status: grey                 # no scraping clause in the terms. NOBODY HAS BEEN ASKED.
+tos_note: >
+  robots.txt for `User-agent: *` (checked 2026-10-06) disallows /event-tickets/, /ticket/,
+  /search/, /past-event/, /u/, /user/, `/whatson/*?` and the `*.html` forms of /artist/,
+  /event/, /venue/ and similar; it names the sitemap indexes. The event pages this adapter
+  fetches, /{city}-events/{venue}/{slug}/{id}, are not disallowed. The adapter never requests
+  /event-tickets/ or /ticket/ or a URL with a query string. The terms at /content/terms have
+  no automated-access or scraping clause; they say the site's design, layout and graphics
+  may not be reproduced other than under the copyright notice, and that unauthorised use
+  may give rise to a claim. Locale stores event facts and links back, not page design.
+  Nobody has been asked, so this stays `grey`.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details by Ents24. Every listing links back to its Ents24 event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the embedded Nuxt state is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.ents24.adapter
+readme_kind: "sitemap crawl"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-ents24
+
+# Event pages carry no JSON-LD any more (checked 2026-11-22, with this same agent):
+# the event is read from the page's embedded Nuxt state, see adapters/ents24/nuxt.py.
+user_agent: "locale-poc/0.1 (+non-commercial event aggregator)"
+
+# Adapter-specific (not a `source` column); see adapters/crawl/config.py.
+crawl:
+  sitemap_urls:
+    - https://www.ents24.com/sitemaps/ents24-events-index.xml
+
+  # An event page: /{city}-events/{venue}/{slug}/{numeric id}. /festival/ and
+  # /events/ URLs are not matched: they carry no city.
+  page_url_pattern: '^https://www\.ents24\.com/[a-z0-9-]+-events/[^/?#]+/[^/?#]+/\d+$'
+
+  # The city is the first path segment, as `{token}-events`.
+  city_url_pattern: '^https://www\.ents24\.com/{city}-events/'
+  city_url_tokens:
+    london: london
+
+  # The sitemap lists upcoming events only and has no lastmod.
+  drop_past_events: true
+
+  type_tags:
+    musicevent: music
+    comedyevent: comedy
+    theaterevent: theatre
+
+  max_pages: 300

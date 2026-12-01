@@ -1,0 +1,10 @@
+[Unit]
+Description=Locale: ollama (local LLM, models in ~/.ollama)
+
+[Service]
+ExecStart=/usr/bin/ollama serve
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

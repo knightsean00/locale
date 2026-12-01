@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+.venv/
+.env
+.env.*
+# catches stray drops like ticketmaster.env (inline # is NOT a comment here)
+*.env
+!.env.example
+*.pbf
+*.pmtiles
+*.gguf
+data/
+raw/
+var/
+eval/golden/pages/*.html
+!eval/golden/pages/.gitkeep
+eval/bench/reports/

@@ -1,0 +1,1012 @@
+{
+ "object": "list",
+ "page": 1,
+ "limit": 50,
+ "has_more": true,
+ "total_count": 22,
+ "data": [
+  {
+   "_id": "s000",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791392400,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s001",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791478800,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s002",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791565200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s003",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791651600,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s004",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791738000,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s005",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791824400,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s006",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791910800,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s007",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1791997200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s008",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792083600,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s009",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792170000,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s010",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792256400,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s011",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792342800,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s012",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792429200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s013",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792515600,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s014",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792602000,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s015",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-daily",
+   "active": true,
+   "name": "Open Session",
+   "description": "About Open Session.",
+   "time_start": 1792688400,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-daily",
+    "name": "Open Session",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s100",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-weekly",
+   "active": true,
+   "name": "Level 2 Tumbling",
+   "description": "About Level 2 Tumbling.",
+   "time_start": 1791482400,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-weekly",
+    "name": "Level 2 Tumbling",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  }
+ ]
+}

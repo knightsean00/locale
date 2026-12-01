@@ -1,0 +1,24 @@
+slug: site-chelseaparish-org
+name: Hall of Remembrance
+display_name: Hall of Remembrance
+base_url: https://www.chelseaparish.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on chelseaparish.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://chelseaparish.org/events/month/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Hall of Remembrance
+  point:
+  - 51.4862655
+  - -0.165692

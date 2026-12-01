@@ -1,0 +1,50 @@
+# Time Out London: a sitemap crawl of editorial event pages (Review -> itemReviewed event).
+# See src/locale_pipeline/adapters/timeout_london/adapter.py for what it publishes.
+slug: timeout-london
+name: Time Out London
+display_name: Time Out London
+base_url: https://www.timeout.com/london
+tier: 2                          # dates, venue and price on some pages; no coordinate; most pages are articles
+method: sitemap
+tos_status: prohibited           # website terms 11.3 forbid copying the Content or HTML source; no permission asked
+tos_note: >
+  robots.txt for `User-agent: *` (re-read 2026-11-09) disallows search, ajax,
+  account, rss and `*/paginate` paths only, not /london/ pages or the sitemaps.
+  The Website Terms of Use (last updated October 2024) are explicit: 11.2 permits
+  viewing and printing for personal, non-commercial use only; 11.3 forbids using,
+  copying or reproducing any part of the Content or its source HTML "except for
+  the sole purpose of viewing the Content", including electronic reproduction by
+  downloading, and forbids any use of the Content on AI or machine-learning
+  systems or retrieval-augmented generation without written approval; 11.4 forbids
+  passing on archived or cached data sets; 3.2.9 forbids using the Content for
+  business or commercial purposes. Checked 2026-10-06. Built anyway by the user's
+  decision of 2026-11-09 (unlisted POC); nobody has been asked. Plain identifying
+  GET returns 200. Only the public event markup is read (title, dates, venue,
+  price, link back); no editorial text beyond the page's own description.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event listings from Time Out London. Every listing links back to its Time Out page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.timeout_london.adapter
+readme_kind: "sitemap crawl of editorial event pages"
+readme_terms: "prohibited (terms 11.3), POC only"
+harvest_target: harvest-timeout-london
+
+crawl:
+  sitemap_urls:
+    - https://www.timeout.com/london/sitemap.xml.gz
+  # Event-bearing sections; a page with no event node is counted, not escalated.
+  page_url_pattern: '^https://www\.timeout\.com/[a-z-]+/(?:things-to-do|theatre|art|comedy|dance|music|film|kids|nightlife)/[^/?#]+$'
+  city_url_pattern: '^https://www\.timeout\.com/{city}/'
+  city_url_tokens:
+    london: london
+  drop_past_events: true
+  max_pages: 100

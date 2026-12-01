@@ -1,0 +1,21 @@
+slug: site-bigbellycomedy-club
+name: Big Belly Comedy
+display_name: Big Belly Comedy
+base_url: https://bigbellycomedy.club/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on bigbellycomedy.club.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://bigbellycomedy.club/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Big Belly Comedy

@@ -1,0 +1,21 @@
+slug: site-archerstreet-co-uk
+name: Archer Street
+display_name: Archer Street
+base_url: https://archerstreet.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on archerstreet.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://archerstreet.co.uk/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Archer Street

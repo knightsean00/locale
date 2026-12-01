@@ -1,0 +1,43 @@
+# Template for a new crawl source. Copy to packages/sources/<slug>.yaml (the loader reads
+# only `*.yaml`, so this `.example` file is never picked up). See docs/ADAPTERS.md.
+slug: example                    # TODO: matches the adapter's `slug` and the harvest-<slug> target
+name: Example Events             # TODO: full legal or site name
+display_name: Example            # TODO: short public name (About page, credits)
+base_url: https://example.com/
+tier: 1                          # TODO: 1 full JSON-LD on every page, 2 partial
+method: sitemap                  # sitemap | api | crawl | feed
+tos_status: grey                 # TODO: grey only after reading terms and robots; never a stronger claim
+tos_note: >
+  TODO: date checked, robots.txt result, the terms clauses read (quote or cite), what is
+  and is not requested, and who has been asked (nobody, unless permission_asked_at is set).
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details by Example. Every listing links back to its Example event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0          # TODO: be modest
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: false                   # TODO: true once the trial run is reviewed
+cities: [london]                 # TODO: exactly the cities in city_url_tokens
+harvest_target: harvest-example  # TODO: the Makefile target
+harvest_module: locale_pipeline.adapters.example.adapter  # TODO: what `make harvest-example` runs
+# harvest_options: [max_pages, dev_cache]   # the make variables the adapter takes (this is the default)
+linker: crawl                    # which projection linker reads the rows (config.KNOWN_LINKERS)
+readme_kind: "TODO: one line for the README source table"
+# readme_terms: "prohibited (terms 1.2), POC only"   # replaces the bare tos_status in the table
+# user_agent: "locale-poc/0.1 (+non-commercial event aggregator)"
+
+crawl:
+  sitemap_urls:
+    - https://example.com/sitemap.xml
+  page_url_pattern: '^https://example\.com/event/[^/?#]+$'   # TODO: an event page (or a listing page)
+  city_url_pattern: '-{city}$'                               # TODO: omit when URLs carry no city
+  city_url_tokens:
+    london: london                                           # TODO: one entry per served city
+  # drop_past_events: true       # TODO: for a source whose pages still show finished events
+  # lastmod_window_days: 60      # TODO: skip sitemap URLs not modified recently
+  # type_tags:                   # TODO: the source's own subtype vocabulary -> closed tags
+  #   musicevent: music
+  max_pages: 300

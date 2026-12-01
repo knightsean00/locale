@@ -1,0 +1,57 @@
+# WeGotTickets (wegottickets.com).
+# An HTML-crawl source: the plain-text sitemap's /event/ pages, tier-0 JSON-LD, no model call.
+# See src/locale_pipeline/adapters/wegottickets/adapter.py.
+slug: wegottickets
+name: WeGotTickets
+display_name: WeGotTickets
+base_url: https://wegottickets.com/
+tier: 2                          # full Event JSON-LD, but no coordinate (venues are geocoded)
+method: sitemap                  # sitemap.txt -> /event/{id} pages, UK-wide; the city is chosen after the fetch
+tos_status: grey                 # no scraping clause found. NOBODY HAS BEEN ASKED. Do not upgrade this.
+tos_note: >
+  Checked 2026-11-09. robots.txt (at https://wegottickets.com/robots.txt; www redirects there) for `*`
+  disallows /tickets, /basket, /action, /sct/, /ft/, /mailshotpreview and many promoter /af/ paths;
+  /event/ and the sitemap it names (https://wegottickets.com/sitemap.txt) are open. The terms
+  (/terms-and-conditions) have no scraping or automated-access clause; the Intellectual Property clause says
+  the website's material "may not be reproduced or redistributed without our express written permission".
+  Locale stores event facts and links back. An /event/ URL redirects to its /f/ page (not disallowed), which carries the Event JSON-LD; /af/ pages are never fetched. Nobody has been asked, so
+  this stays `grey`. Serves 200 to a plain identifying GET.
+  The sitemap carries no city, so a run fetches every /event/ page (about 9,000, roughly 8% in London) at
+  0.5 req/s and keeps only the city's.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details and ticketing by WeGotTickets. Every listing links back to its WeGotTickets event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 0.5          # a small independent ticketer
+requires_browser: false          # the Event JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.wegottickets.adapter
+readme_kind: "plain-text sitemap crawl, newest event ids first"
+harvest_target: harvest-wegottickets
+
+crawl:
+  sitemap_urls:
+    - https://wegottickets.com/sitemap.txt
+
+  page_url_pattern: '^https://wegottickets\.com/event/\d+$'
+
+  # The town name in a venue's name and address; the URLs carry no city, so no `city_url_pattern`.
+  city_url_tokens:
+    london: London
+
+  type_tags:
+    musicevent: music
+    comedyevent: comedy
+    theaterevent: theatre
+    screeningevent: film
+    literaryevent: literature
+    exhibitionevent: exhibition
+    sportsevent: sport
+    foodevent: food-drink
+
+  max_pages: 200

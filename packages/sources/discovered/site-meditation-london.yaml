@@ -1,0 +1,24 @@
+slug: site-meditation-london
+name: Kadampa Meditation Centre
+display_name: Kadampa Meditation Centre
+base_url: https://meditation.london/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on meditation.london.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://meditation.london/whats-on-this-week/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Kadampa Meditation Centre
+  point:
+  - 51.4979446
+  - -0.1978063

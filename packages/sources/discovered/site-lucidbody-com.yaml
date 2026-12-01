@@ -1,0 +1,24 @@
+slug: site-lucidbody-com
+name: Lucid Body House
+display_name: Lucid Body House
+base_url: https://lucidbody.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on lucidbody.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://lucidbody.com/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Lucid Body House
+  point:
+  - 40.7461254
+  - -73.9801056

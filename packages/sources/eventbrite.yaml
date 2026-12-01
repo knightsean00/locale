@@ -1,0 +1,58 @@
+# Eventbrite (eventbrite.co.uk).
+# An HTML-crawl source: the city's search pages carry an Event ItemList in JSON-LD, so no
+# event page is fetched and no model call is made. See
+# src/locale_pipeline/adapters/eventbrite/adapter.py.
+slug: eventbrite
+name: Eventbrite
+display_name: Eventbrite
+base_url: https://www.eventbrite.co.uk/
+tier: 2                          # venue, address and coordinates, but a date with no time and no price or description
+method: sitemap                  # sitemap -> /d/{city}/{keyword}/ search pages, plus the city page
+tos_status: prohibited           # terms of service 13.1 forbid scraping; no permission asked. POC build by the user's decision of 2026-11-09.
+tos_note: >
+  Terms of service 13.1 (https://www.eventbrite.co.uk/help/en-gb/articles/251210/eventbrite-terms-of-service/,
+  quoted in docs/SURVEY-MARKETPLACES.md on 2026-10-06; the terms page fetched on 2026-11-09 did not
+  render the clause in plain HTML, so it was not re-read): "You have no right to, and you agree not to,
+  scrape, crawl, or employ any automated means to extract data from the Sites." No consent route in the
+  clause, nobody has been asked. robots.txt (checked 2026-11-09) allows /d/ and the sitemap and disallows
+  /api/v3/destination/events/, /directory/ and query strings beginning ?i, ?x, ?calendar, which are never
+  requested. Serves 200 to a plain identifying GET. Unlisted POC only: the user decided on 2026-11-09 to build it
+  despite the clause. Enable for a public release only after written permission.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details published by organisers on Eventbrite. Every listing links back to its Eventbrite
+  event page (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the ItemList JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.eventbrite.adapter
+readme_kind: "city page and sitemap crawl, JSON-LD"
+readme_terms: "prohibited (terms 13.1), POC only"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-eventbrite
+
+# The city's own search page. `{city}` is the token below.
+city_page_url: https://www.eventbrite.co.uk/d/{city}/events/
+
+crawl:
+  sitemap_urls:
+    - https://www.eventbrite.co.uk/sitemap_xml/sitemap_index.xml
+
+  # /d/{country}--{city}[--{area}]/{keyword}/ with a single-hyphen keyword. Faceted pages
+  # (`music--events--today`) repeat the same events and are not fetched.
+  page_url_pattern: '^https://www\.eventbrite\.co\.uk/d/united-kingdom--[^/]+/[^/-]+(?:-[^/-]+)*/$'
+
+  # The city and its areas (`united-kingdom--london--lewisham`); not `canada--london`.
+  city_url_pattern: '/d/{city}(?:--[^/]+)?/'
+  city_url_tokens:
+    london: united-kingdom--london
+
+  drop_past_events: true
+
+  max_pages: 40

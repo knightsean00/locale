@@ -1,0 +1,24 @@
+slug: site-towertheatre-org-uk
+name: Tower Theatre
+display_name: Tower Theatre
+base_url: https://www.towertheatre.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on towertheatre.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.towertheatre.org.uk/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Tower Theatre
+  point:
+  - 51.5628069
+  - -0.0719688

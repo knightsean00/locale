@@ -1,0 +1,24 @@
+slug: site-wgtc-co-uk
+name: Woodfield Grove Tennis Club
+display_name: Woodfield Grove Tennis Club
+base_url: https://wgtc.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on wgtc.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://wgtc.co.uk/events/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Woodfield Grove Tennis Club
+  point:
+  - 51.434955
+  - -0.134231

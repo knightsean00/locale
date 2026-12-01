@@ -1,0 +1,231 @@
+eval/bench/golden_bootstrap.py: invalid-argument-type: Argument to bound method `list.append` is incorrect: Expected `tuple[str, str]`, found `tuple[str | None, str]`
+eval/bench/golden_bootstrap.py: invalid-argument-type: Argument to function `events_page_url` is incorrect: Expected `str`, found `str | None`
+eval/bench/golden_bootstrap.py: invalid-argument-type: Argument to function `robots_for_host` is incorrect: Expected `str`, found `str | None`
+eval/bench/run.py: invalid-argument-type: Argument to function `percentile` is incorrect: Expected `list[float]`, found `list[int] & ~AlwaysFalsy`
+eval/bench/run.py: invalid-argument-type: Argument to function `percentile` is incorrect: Expected `list[float]`, found `list[int] & ~AlwaysFalsy`
+eval/bench/tests/test_stats.py: invalid-argument-type: Argument to function `percentile` is incorrect: Expected `list[float]`, found `list[int]`
+eval/survey/formats.py: not-iterable: Object of type `float | str | bytes | list[_Element | str | bytes | tuple[str | bytes | None, str | bytes | None]]` may not be iterable
+eval/survey/formats.py: unresolved-attribute: Object of type `_Element | str | bytes | tuple[str | bytes | None, str | bytes | None] | int` has no attribute `drop_tree`
+eval/survey/formats.py: unresolved-attribute: Object of type `_Element` has no attribute `text_content`
+eval/survey/probe.py: redundant-condition: Expression `seen.add(u.rstrip("/"))` is always falsy (has type `None`)
+src/locale_pipeline/adapters/base.py: invalid-argument-type: Argument to bound method `Cursor.execute` is incorrect: Expected `LiteralString | bytes | SQL | Composed`, found `str`
+src/locale_pipeline/adapters/base.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/base.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/base.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/base.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/base.py: unknown-argument: Argument `validators` does not match any known parameter of bound method `HttpGetter.get`
+src/locale_pipeline/adapters/crawl/adapter.py: invalid-argument-type: Argument to `PoliteFetcher.__init__` is incorrect: Expected `HttpClient`, found `HttpGetter`
+src/locale_pipeline/adapters/crawl/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/crawl/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/crawl/tests/test_config.py: unresolved-attribute: Attribute `search` is not defined on `None` in union `Pattern[str] | None`
+src/locale_pipeline/adapters/crawl/tests/test_config.py: unresolved-attribute: Attribute `search` is not defined on `None` in union `Pattern[str] | None`
+src/locale_pipeline/adapters/crawl/tests/test_config.py: unresolved-attribute: Attribute `search` is not defined on `None` in union `Pattern[str] | None`
+src/locale_pipeline/adapters/crawl/tests/test_config.py: unresolved-attribute: Attribute `search` is not defined on `None` in union `Pattern[str] | None`
+src/locale_pipeline/adapters/crawl/tests/test_config.py: unresolved-attribute: Attribute `search` is not defined on `None` in union `Pattern[str] | None`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `address` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `is_sold_out` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `is_sold_out` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `occurrences` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `occurrences` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `postcode` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `price_state` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `startswith` is not defined on `None` in union `str | None`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `tags` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `tags` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_page.py: unresolved-attribute: Attribute `venue_name` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/crawl/tests/test_run_harvest.py: invalid-argument-type: Argument to `HTTPError.__init__` is incorrect: Expected `Message[str, str]`, found `dict[Unknown, Unknown]`
+src/locale_pipeline/adapters/crawl/tests/test_run_harvest.py: invalid-assignment: Invalid subscript assignment with key of type `str` and value of type `Literal[404]` on object of type `dict[str, _Page]`
+src/locale_pipeline/adapters/crawl/tests/test_run_harvest.py: invalid-assignment: Invalid subscript assignment with key of type `str` and value of type `Literal[500]` on object of type `dict[str, _Page]`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: invalid-argument-type: Argument to `HTTPError.__init__` is incorrect: Expected `Message[str, str]`, found `dict[Unknown, Unknown]`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: invalid-argument-type: Argument to bound method `CrawlAdapter.page_urls` is incorrect: Expected `AdapterContext`, found `SimpleNamespace`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: invalid-argument-type: Argument to bound method `CrawlAdapter.page_urls` is incorrect: Expected `AdapterContext`, found `SimpleNamespace`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `occurrences` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `postcode` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `title` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `venue_name` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `venue_name` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/designmynight/tests/test_adapter.py: unresolved-attribute: Attribute `venue_name` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/ical/adapter.py: invalid-argument-type: Argument to bound method `set.add` is incorrect: Expected `bytes`, found `str`
+src/locale_pipeline/adapters/ical/adapter.py: invalid-argument-type: Argument to function `_delist_missing` is incorrect: Expected `set[str]`, found `set[bytes]`
+src/locale_pipeline/adapters/ical/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/ical/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/ical/tests/test_adapter.py: invalid-return-type: Return type does not match returned value: expected `list[Event]`, found `list[Component]`
+src/locale_pipeline/adapters/ical/tests/test_adapter.py: unsupported-operator: Operator `-` is not supported between objects of type `datetime | None` and `datetime`
+src/locale_pipeline/adapters/openactive/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/openactive/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/openactive/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/openactive/adapter.py: unknown-argument: Argument `ttl_s` does not match any known parameter of bound method `HttpGetter.get`
+src/locale_pipeline/adapters/openactive/tests/test_activities.py: unresolved-attribute: Attribute `pref_label` is not defined on `None` in union `Concept | None`
+src/locale_pipeline/adapters/openactive/tests/test_activities.py: unresolved-attribute: Attribute `pref_label` is not defined on `None` in union `Concept | None`
+src/locale_pipeline/adapters/openactive/tests/test_activities.py: unresolved-attribute: Attribute `pref_label` is not defined on `None` in union `Concept | None`
+src/locale_pipeline/adapters/openactive/tests/test_adapter.py: unresolved-attribute: Attribute `is_cancelled` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/openactive/tests/test_adapter.py: unresolved-attribute: Attribute `is_sold_out` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/openactive/tests/test_adapter.py: unresolved-attribute: Attribute `tags` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/adapters/tests/test_http.py: invalid-argument-type: Argument to `HTTPError.__init__` is incorrect: Expected `Message[str, str]`, found `_Headers`
+src/locale_pipeline/adapters/tests/test_http.py: invalid-argument-type: Argument to `HTTPError.__init__` is incorrect: Expected `Message[str, str]`, found `_Headers`
+src/locale_pipeline/adapters/tests/test_registry.py: invalid-argument-type: Argument to function `register` is incorrect: Argument type `NoSlug` does not satisfy upper bound `SourceAdapter` of type variable `_A`
+src/locale_pipeline/adapters/ticketmaster/adapter.py: invalid-argument-type: Argument to function `group_events` is incorrect: Expected `list[dict[Unknown, Unknown]]`, found `dict_values[str, dict[Unknown, Unknown]]`
+src/locale_pipeline/adapters/ticketmaster/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/ticketmaster/adapter.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/adapters/ticketmaster/adapter.py: unresolved-attribute: Attribute `GroupingReport` is not defined on `None` in union `Unknown | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_client.py: invalid-argument-type: Argument to `HTTPError.__init__` is incorrect: Expected `Message[str, str]`, found `None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_client.py: unresolved-attribute: Unresolved attribute `from_cache` on type `_Resp`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: not-subscriptable: Cannot subscript object of type `None` with no `__getitem__` method
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: not-subscriptable: Cannot subscript object of type `None` with no `__getitem__` method
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `duration_kind` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `duration_kind` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `rule_tags` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `rule_tags` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `starts_local` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `starts_local` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `starts_local` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `starts_local` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `tags` is not defined on `None` in union `EventCandidate | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `time_precision` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/ticketmaster/tests/test_mapping.py: unresolved-attribute: Attribute `time_precision` is not defined on `None` in union `Occurrence | None`
+src/locale_pipeline/adapters/timetables/adapter.py: invalid-argument-type: Argument to function `_store` is incorrect: Expected `int`, found `int | None`
+src/locale_pipeline/adapters/timetables/adapter.py: invalid-argument-type: Argument to function `_stored_rules` is incorrect: Expected `int`, found `int | None`
+src/locale_pipeline/adapters/timetables/adapter.py: invalid-argument-type: Argument to function `delist_missing` is incorrect: Expected `int`, found `int | None`
+src/locale_pipeline/adapters/timetables/adapter.py: invalid-argument-type: Argument to function `touch_page_rows` is incorrect: Expected `int`, found `int | None`
+src/locale_pipeline/adapters/timetables/config.py: invalid-argument-type: Argument to constructor `float.__new__` is incorrect: Expected `str | Buffer | SupportsFloat | SupportsIndex`, found `Any | None`
+src/locale_pipeline/conftest.py: invalid-assignment: Object of type `() -> None` is not assignable to attribute `commit` of type `def commit(self) -> None`
+src/locale_pipeline/dedup/blocking.py: invalid-argument-type: Argument to bound method `Cursor.execute` is incorrect: Expected `LiteralString | bytes | SQL | Composed`, found `str`
+src/locale_pipeline/dedup/blocking.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/dedup/blocking.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/dedup/tests/test_merge.py: invalid-argument-type: Argument to function `merge_events` is incorrect: Expected `Connection[tuple[Any, ...]]`, found `None`
+src/locale_pipeline/dedup/tests/test_merge.py: invalid-argument-type: Argument to function `merge_events` is incorrect: Expected `Connection[tuple[Any, ...]]`, found `None`
+src/locale_pipeline/dedup/tests/test_merge.py: invalid-argument-type: Argument to function `merge_events` is incorrect: Expected `Connection[tuple[Any, ...]]`, found `None`
+src/locale_pipeline/dedup/tests/test_merge.py: invalid-argument-type: Argument to function `merge_events` is incorrect: Expected `Connection[tuple[Any, ...]]`, found `None`
+src/locale_pipeline/dedup/tests/test_merge.py: missing-argument: No argument provided for required parameter `actor` of function `merge_events`
+src/locale_pipeline/dedup/tests/test_score.py: invalid-argument-type: Argument to function `score_pair` is incorrect: Expected `AnchorPair`, found `AnchorPair | None`
+src/locale_pipeline/dedup/tests/test_views.py: unresolved-attribute: Attribute `b` is not defined on `None` in union `AnchorPair | None`
+src/locale_pipeline/dedup/tests/test_views.py: unresolved-attribute: Attribute `b` is not defined on `None` in union `AnchorPair | None`
+src/locale_pipeline/dedup/tests/test_views.py: unresolved-attribute: Attribute `date_difference_days` is not defined on `None` in union `AnchorPair | None`
+src/locale_pipeline/dedup/tests/test_views.py: unresolved-attribute: Attribute `date_difference_days` is not defined on `None` in union `AnchorPair | None`
+src/locale_pipeline/dedup/tests/test_views.py: unresolved-attribute: Attribute `delta_minutes` is not defined on `None` in union `AnchorPair | None`
+src/locale_pipeline/extract/llm.py: invalid-argument-type: Argument to function `_confidence` is incorrect: Expected `EventCandidate | Abstain`, found `ListingExtraction | Abstain`
+src/locale_pipeline/extract/llm.py: invalid-argument-type: Argument to function `_confidence` is incorrect: Expected `EventCandidate | Abstain`, found `ListingExtraction | Abstain`
+src/locale_pipeline/extract/llm.py: invalid-argument-type: Argument to function `_confidence` is incorrect: Expected `EventCandidate | Abstain`, found `ListingExtraction | Abstain`
+src/locale_pipeline/extract/llm.py: invalid-argument-type: Argument to function `_confidence` is incorrect: Expected `EventCandidate | Abstain`, found `TimetableExtraction | Abstain`
+src/locale_pipeline/extract/llm.py: invalid-argument-type: Argument to function `_confidence` is incorrect: Expected `EventCandidate | Abstain`, found `TimetableExtraction | Abstain`
+src/locale_pipeline/extract/tests/pdf_fixtures.py: unsupported-operator: Operator `+=` is not supported between objects of type `list[Paragraph]` and `list[Table | Paragraph]`
+src/locale_pipeline/extract/tests/test_jsonld.py: invalid-argument-type: Argument to function `len` is incorrect: Expected `Sized`, found `str | None`
+src/locale_pipeline/extract/tests/test_jsonld.py: unresolved-attribute: Attribute `currency` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/extract/tests/test_jsonld.py: unresolved-attribute: Attribute `description` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/extract/tests/test_jsonld.py: unresolved-attribute: Attribute `title` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/extract/tests/test_pdf.py: invalid-argument-type: Argument to function `render_table_for_prompt` is incorrect: Expected `list[list[str | None]]`, found `list[list[str]]`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `end` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/parse/tests/test_recurrence.py: unresolved-attribute: Attribute `start` is not defined on `None` in union `TimeRange | None`
+src/locale_pipeline/project/crawl_link.py: invalid-argument-type: Argument to function `_link_group` is incorrect: Expected `TicketmasterRow`, found `CrawlRow`
+src/locale_pipeline/project/crawl_link.py: invalid-argument-type: Argument to function `_link_group` is incorrect: Expected `list[TicketmasterRow]`, found `list[CrawlRow]`
+src/locale_pipeline/project/link.py: invalid-argument-type: Method `__getitem__` of type `bound method dict[str, int].__getitem__(key: str, /) -> int` cannot be called with key of type `None` on object of type `dict[str, int]`
+src/locale_pipeline/project/link.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/link.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/link.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/recompute.py: invalid-return-type: Return type does not match returned value: expected `tuple[int, int, datetime]`, found `tuple[int, int, datetime | None]`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `age_min` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `attendance_mode` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `currency` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `currency` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `description` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `description` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `duration_kind` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `image_url` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `is_cancelled` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `is_cancelled` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `is_sold_out` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `occurrences` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `online_url` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `price_max` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `price_min` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `price_state` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `price_state` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `price_state` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `rule_tags` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `starts_at_utc` is not defined on `None` in union `ResolvedOccurrence | None`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `tags` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `ticket_url` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/recompute.py: unresolved-attribute: Attribute `title` is not defined on `Abstain` in union `EventCandidate | Abstain`
+src/locale_pipeline/project/run.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/run.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/run.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/run.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/run.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `datetime | None`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `int`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_crawl_link.py: invalid-argument-type: Argument to function `link_crawl` is incorrect: Expected `str`, found `int | str | datetime`
+src/locale_pipeline/project/tests/test_recompute.py: unsupported-operator: Operator `>=` is not supported between objects of type `datetime | None` and `datetime`
+src/locale_pipeline/seed/cim.py: invalid-argument-type: Method `__getitem__` of type `bound method defaultdict[tuple[str, str], list[VenueRecord]].__getitem__(key: tuple[str, str], /) -> list[VenueRecord]` cannot be called with key of type `tuple[str, str | None]` on object of type `defaultdict[tuple[str, str], list[VenueRecord]]`
+src/locale_pipeline/seed/cim.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `matched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `matched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `unmatched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `unmatched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `unmatched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unresolved-attribute: Attribute `unmatched` is not defined on `None` in union `None | BackfillResult`
+src/locale_pipeline/seed/cim.py: unsupported-operator: Operator `-` is not supported between objects of type `Unknown | None` and `float`
+src/locale_pipeline/seed/city.py: invalid-argument-type: Argument is incorrect: Expected `dict[Unknown, Unknown]`, found `Unknown | None`
+src/locale_pipeline/seed/city.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/seed/city.py: not-iterable: Object of type `None` is not iterable
+src/locale_pipeline/seed/coordinate_audit.py: not-subscriptable: Cannot subscript object of type `None` with no `__getitem__` method
+src/locale_pipeline/seed/coordinate_audit.py: unsupported-operator: Operator `<` is not supported between two objects of type `float | None`
+src/locale_pipeline/seed/crawl_venues.py: invalid-raise: Cannot raise object of type `None | GeocodeRefused`: Not an instance or subclass of `BaseException`
+src/locale_pipeline/seed/crawl_venues.py: not-iterable: Object of type `tuple[Any, ...] | None` may not be iterable
+src/locale_pipeline/seed/crawl_venues.py: not-subscriptable: Cannot subscript object of type `None` with no `__getitem__` method
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `float`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `float`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `set[str]`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str | None`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str | None`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str | None`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str | None`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str | None`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_cim.py: invalid-argument-type: Argument is incorrect: Expected `str`, found `str | set[Unknown] | None | float`
+src/locale_pipeline/seed/tests/test_venues.py: invalid-argument-type: Argument is incorrect: Expected `Path | None`, found `Unknown | str`
+src/locale_pipeline/seed/tests/test_venues.py: invalid-argument-type: Argument is incorrect: Expected `bool`, found `Unknown | str`
+src/locale_pipeline/seed/tests/test_venues.py: invalid-argument-type: Argument is incorrect: Expected `float | None`, found `Unknown | str`
+src/locale_pipeline/seed/tests/test_venues.py: invalid-argument-type: Argument is incorrect: Expected `float | None`, found `Unknown | str`
+src/locale_pipeline/seed/tests/test_venues.py: invalid-argument-type: Argument is incorrect: Expected `tuple[Tag, ...]`, found `Unknown | str`
+src/locale_pipeline/seed/venues.py: not-iterable: Object of type `None` is not iterable

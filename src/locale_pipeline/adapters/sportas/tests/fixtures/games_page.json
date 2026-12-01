@@ -1,0 +1,320 @@
+{
+ "data": {
+  "paginatedGames": {
+   "pageInfo": {
+    "endCursor": 900006,
+    "hasNextPage": false
+   },
+   "games": [
+    {
+     "id": 55485,
+     "listingId": 5542,
+     "title": "Ealing: 2 hours 5:1 Mid-intermediate Volleyball",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 54688,
+     "listingId": 5444,
+     "title": "2 hr EDU @ Oasis Academy Silvertown - 4v4 Half Court Mid intermediate Basketball Sessions",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:30:00.000Z",
+     "ended_at": "2026-10-06T21:30:00.000Z",
+     "price": 7.9,
+     "skill": "Mixed",
+     "number_of_players": 24,
+     "sport": {
+      "name": "Basketball"
+     },
+     "location": {
+      "name": "Oasis Academy Silvertown, North Woolwich Road, London",
+      "latitude": "51.502420699999995",
+      "longitude": "0.027487300000000003"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 54240,
+     "listingId": 5303,
+     "title": "Intermediate & Above: East London Badminton - Canning Town",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:30:00.000Z",
+     "ended_at": "2026-10-06T21:30:00.000Z",
+     "price": 12,
+     "skill": "Mid Intermediate",
+     "number_of_players": 17,
+     "sport": {
+      "name": "Badminton"
+     },
+     "location": {
+      "name": "Barking Rd, London E16 4DD, UK",
+      "latitude": "51.5186256",
+      "longitude": "0.0154693"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 50295,
+     "listingId": 2062,
+     "title": "Stratford - Mixed Ability Badminton 🏸",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T20:00:00.000Z",
+     "ended_at": "2026-10-06T22:00:00.000Z",
+     "price": 13.4,
+     "skill": "Mixed",
+     "number_of_players": 21,
+     "sport": {
+      "name": "Badminton"
+     },
+     "location": {
+      "name": "Chobham Academy, Cheering Lane, London",
+      "latitude": "51.5491793",
+      "longitude": "-0.006874399999999999"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 54768,
+     "listingId": 5449,
+     "title": "TUESDAYS 8PM Crystal Palace BC",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T20:00:00.000Z",
+     "ended_at": "2026-10-06T21:30:00.000Z",
+     "price": 8.5,
+     "skill": "Mixed",
+     "number_of_players": 13,
+     "sport": {
+      "name": "Basketball"
+     },
+     "location": {
+      "name": "Crystal Palace National Sports Centre, Ledrington Road, London",
+      "latitude": "51.421084699999994",
+      "longitude": "-0.06744019999999999"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 54503,
+     "listingId": 5396,
+     "title": "Complete Beginners",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T20:00:00.000Z",
+     "ended_at": "2026-10-06T22:00:00.000Z",
+     "price": 14.69,
+     "skill": "Mixed",
+     "number_of_players": 6,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "27 Brixton Station Rd, London SW9 8QQ, UK",
+      "latitude": "51.4635575",
+      "longitude": "-0.11310329999999999"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 48075,
+     "listingId": 2448,
+     "title": "Balham - Tuesday Men's 7-a-side ⚽",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T20:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 10,
+     "skill": "Mixed",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Football"
+     },
+     "location": {
+      "name": "Chestnut Grove Academy, 45 Chestnut Grove, London SW12 8JZ, UK",
+      "latitude": "51.44503499999999",
+      "longitude": "-0.1546579"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 54857,
+     "listingId": 5467,
+     "title": "[Near Kings-Cross] 5:1 Men's Games",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T20:00:00.000Z",
+     "ended_at": "2026-10-06T22:00:00.000Z",
+     "price": 14.42,
+     "skill": "Upper Intermediate",
+     "number_of_players": 13,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "43D Hilldrop Rd, London N7 0JE, UK",
+      "latitude": "51.5526062",
+      "longitude": "-0.1292346"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 900001,
+     "listingId": 900001,
+     "title": "Disabled game",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": true
+    },
+    {
+     "id": 900002,
+     "listingId": 900002,
+     "title": "Rejected game",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": true,
+     "is_rejected": true,
+     "disabled": false
+    },
+    {
+     "id": 900003,
+     "listingId": 900003,
+     "title": "Unapproved game",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": false,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 900004,
+     "listingId": 900004,
+     "title": "Finished game",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T06:00:00.000Z",
+     "ended_at": "2026-10-06T08:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 900005,
+     "listingId": 900005,
+     "title": "Winter free game, no end",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-12-10T19:00:00.000Z",
+     "ended_at": null,
+     "price": 0,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Notting Hill & Ealing High School, 2 Cleveland Rd, London W13 8AX, UK",
+      "latitude": "51.5214858",
+      "longitude": "-0.31623979999999996"
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    },
+    {
+     "id": 900006,
+     "listingId": 900006,
+     "title": "Game with no coordinate",
+     "description": "Scrubbed description for a test fixture.",
+     "started_at": "2026-10-06T19:00:00.000Z",
+     "ended_at": "2026-10-06T21:00:00.000Z",
+     "price": 14,
+     "skill": "Mid Intermediate",
+     "number_of_players": 14,
+     "sport": {
+      "name": "Volleyball"
+     },
+     "location": {
+      "name": "Somewhere",
+      "latitude": null,
+      "longitude": null
+     },
+     "is_approved": true,
+     "is_rejected": false,
+     "disabled": false
+    }
+   ]
+  }
+ }
+}

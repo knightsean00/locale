@@ -1,0 +1,26 @@
+# Disabled 2026-11-22: the what's-on page loads its events with a JavaScript ticket widget (DICE); the served HTML has none.
+# Bush Hall's DICE listings are read by the dice source. Revisit only if a static listing appears.
+slug: site-bushhallmusic-co-uk
+name: Bush Hall
+display_name: Bush Hall
+base_url: https://www.bushhallmusic.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on bushhallmusic.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://bushhallmusic.co.uk/pages/whats-on
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Bush Hall
+  point:
+  - 51.5065561
+  - -0.2316814

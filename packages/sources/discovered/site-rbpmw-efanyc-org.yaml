@@ -1,0 +1,24 @@
+slug: site-rbpmw-efanyc-org
+name: The Robert Blackburn Printmaking Workshop (RBPMW)
+display_name: The Robert Blackburn Printmaking Workshop (RBPMW)
+base_url: https://www.rbpmw-efanyc.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on rbpmw-efanyc.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.rbpmw-efanyc.org/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Robert Blackburn Printmaking Workshop (RBPMW)
+  point:
+  - 40.7559814
+  - -73.9923501

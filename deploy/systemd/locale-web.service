@@ -1,0 +1,15 @@
+[Unit]
+Description=Locale: SvelteKit web (adapter-node) on :3000, behind Tailscale Funnel
+After=locale-api.service
+
+[Service]
+WorkingDirectory=%h/dev/locale/apps/web
+Environment=LOCALE_API_URL=http://localhost:8787
+Environment=PORT=3000
+EnvironmentFile=%h/dev/locale/.env
+ExecStart=/usr/bin/node build
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

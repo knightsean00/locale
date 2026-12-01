@@ -1,0 +1,38 @@
+# Discovered venue iCal feeds.
+# One `source` row for ALL discovered venue feeds, unlike OpenActive's
+# one-YAML-per-publisher: there is no meaningful per-venue tos_status/rate
+# limit to hand-curate for what will be thousands of independent small
+# venue websites. The actual feed URLs are `venue_feed` rows
+# (db/migrations/00014_venue_feed.sql), not this file; see that migration's
+# comment for why they're data, not YAML. This file only carries what
+# genuinely IS a `source`-table config: the harvest method, rate limit, and
+# the ToS framing that applies uniformly to every discovered feed.
+slug: ical
+name: Venue iCal feeds (discovered)
+display_name: Venue calendars
+base_url: null
+tier: 2
+method: feed                     # whole-file fetch + RRULE expansion, no pagination/cursor
+tos_status: open                 # a venue publishing its own .ics feed is the ideal source
+tos_note: >
+  Not scraped: each feed is deliberately published by the venue itself for calendar
+  subscription, discovered by locale_pipeline.adapters.ical.discover (robots.txt-respecting,
+  <=1 req/s, real User-Agent) and only ever harvested after independent validation as
+  real iCalendar with >=1 VEVENT (see venue_feed.status). Measured against 40 sampled
+  London venues with a website: 28% link rot, 7% (2/28 reachable) expose an iCal feed,
+  both via WordPress's "The Events Calendar" `<site>/events/?ical=1` convention
+  (mapstudiocafe.com, stmagnusmartyr.org.uk — both confirmed live).
+permission_asked_at: null
+permission_contact: null
+attribution_required: null       # no stated licence on a bare venue calendar feed; link back to the venue, no claim of a licence
+rate_limit_per_sec: 1.0          # politeness default; these are small venues' own servers, not a CDN
+requires_browser: false
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null                # not applicable: RFC 5545, not page JSON-LD
+enabled: true
+cities: [london]
+linker: ical
+harvest_module: locale_pipeline.adapters.ical.adapter
+harvest_options: [max_feeds, dev_cache]
+readme_kind: "iCal feeds"
+harvest_target: harvest-ical

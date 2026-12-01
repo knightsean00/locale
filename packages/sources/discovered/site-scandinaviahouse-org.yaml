@@ -1,0 +1,24 @@
+slug: site-scandinaviahouse-org
+name: Scandinavia House
+display_name: Scandinavia House
+base_url: https://www.scandinaviahouse.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on scandinaviahouse.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.scandinaviahouse.org/events/list/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Scandinavia House
+  point:
+  - 40.7494881
+  - -73.9800924

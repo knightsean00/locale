@@ -1,0 +1,24 @@
+slug: site-peaceisalifestyle-com
+name: I Love My Life Center
+display_name: I Love My Life Center
+base_url: https://www.peaceisalifestyle.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on peaceisalifestyle.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.peaceisalifestyle.com/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: I Love My Life Center
+  point:
+  - 40.6882412
+  - -73.7954902

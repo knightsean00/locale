@@ -1,0 +1,56 @@
+# Booking platforms.
+# One source for the booking platforms small businesses embed on their own sites. It reads the
+# accounts named by the widget URLs the discovery probe stored (candidate_site.signals), through one
+# reader per platform under src/locale_pipeline/adapters/booking/platforms/. Public pages, plus the
+# one authorised POC API read for Glofox (below).
+slug: booking-platforms
+name: Booking platforms
+display_name: Booking platforms
+base_url: https://www.tickettailor.com/
+tier: 1
+method: crawl
+tos_status: grey                 # the weakest of the built readers; each declares its own in its module
+tos_note: >
+  Checked 2026-10-06. Only platforms whose robots.txt and terms do not prohibit automated access
+  have a reader (plus, for the POC, TicketSource and Bookwhen), and each reads public pages only (JSON-LD, microdata or iCal), never an internal API, except
+  Glofox: the user authorised the portal's guest login and read-only class listing for the POC only.
+  Before going past the POC, ask Glofox or the businesses for permission or an official feed.
+  Step zero per platform:
+
+  | platform      | robots.txt                                   | terms                                        | verdict            |
+  | Ticket Tailor | Allow /; /checkout/* and ref/widget queries  | no automated-access clause                   | grey, reader built |
+  | TicketSource  | /booking/, /feed/, /dashboard/, /my-bookings/ etc. disallowed; account and event pages allowed | website terms 9: no "automated device, software, process or means to access, retrieve, scrape, or index the Websites or any content on the Website" without express written consent; T&Cs 2.3: no "robot, spider, or other automated devices"; checked 2026-11-09 | prohibited, reader built for the POC: account listing page only (microdata, date-only) |
+  | Bookwhen      | disallows only */basket and */checkout | booker terms: no "automated bots or data extraction tools to crawl or index the Services without express written authorisation from Bookwhen"; checked 2026-11-09 | prohibited, reader built for the POC: account listing + event page JSON-LD; listing "Show more" leaves the account incomplete |
+  | Acuity        | /api/* and booking-action URLs disallowed    | Squarespace terms                            | no public events feed or JSON-LD; appointments are private slots; no reader |
+  | Glofox        | no restrictions on app.glofox.com or api.glofox.com | not read                              | grey, reader built for the POC: guest login (POST /2.0/login as GUEST) and GET /2.0/events, class fields only; user-authorised for the POC only |
+  | Mindbody      | widgets/brandedweb/healcode disallow /accounts only; not the blocker | Business ToS 3.4 (8) and (10): no systematically downloading and storing Services content, no "robot, spider, site search/retrieval application or other manual or automatic device to retrieve, index, "scrape," "data mine" or otherwise gather Services content"; Consumer Agreement: no access "using any manual process or robot, spider, scraper, or other automated means"; checked 2026-10-08 | prohibited AND blocked; no reader: the public schedule host (clients.mindbodyonline.com) answers a plain identifying GET with a 403 "Security Check" page, 2026-11-09; the remaining hosts (cart, brandedweb, www/explore) serve only JS shells with no schedule data; healcode widget markup needs ids and an undocumented endpoint |
+  | Momence       | momence.com allows /; readonly-api and api.momence.com serve no robots.txt | Xplor website terms of use (Apr 2026, covers sites of Xplor and affiliates): no "robot, spider, site search/retrieval application or other manual or automatic device to retrieve, index, "scrape", "data mine"" and no "systematically downloading and storing" content, without express prior written consent; API terms (Jul 2026): keyed, no scraping or bulk download; checked 2026-10-08 | prohibited; no reader: every public page (/s/, /m/, /u/, /<host>/<class>/<id>) is a JS shell (no JSON-LD, no data) and the data comes only from api.momence.com via an obfuscated session key, 2026-11-09 |
+  | bsport, TeamUp | allow | not read | no public JSON-LD or iCal found in a spot check; no reader |
+
+  Policy (user, 2026-11-09): readers are built for the unlisted POC even where terms prohibit automated
+  access (TicketSource, Bookwhen), each recorded `prohibited` in its own `Platform.tos_status`; nobody has
+  been asked. `tos_status` of this source stays grey because the config gate is per source, not per platform.
+  Before going past the POC, ask for written consent or an official feed. Mindbody and Momence have no
+  reader (bot block / client-rendered only), so asking them first is the route. bsport and TeamUp: terms not read.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details by the business and its booking platform. Every listing links back to the
+  business's public booking page on the platform (EventCandidate.ticket_url).
+rate_limit_per_sec: 0.5
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.booking.adapter
+harvest_options: [platform, max_accounts, dev_cache]
+readme_kind: "booking-platform accounts found by the discovery probe (Ticket Tailor public pages; Glofox class listings through its portal guest login; TicketSource and Bookwhen, prohibited, POC only)"
+harvest_target: harvest-booking
+
+# Adapter-specific (not a `source` column).
+booking:
+  # Dated sessions of a series are stored as occurrences this many days ahead, so a daily class
+  # does not flood the map.
+  window_days: 28

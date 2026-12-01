@@ -1,0 +1,26 @@
+# Dev fixtures only. Production DB is managed (Supabase/Neon) — see docs/DECISIONS.md D4.
+name: locale
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: locale
+      POSTGRES_PASSWORD: locale
+      POSTGRES_DB: locale
+    # loopback-only: the dev password is trivial and this must not be network-reachable
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # -h 127.0.0.1 forces TCP; the default unix socket also accepts connections
+      # during the entrypoint's temporary initdb server, which would report
+      # healthy before the real server is listening (see Makefile db-up).
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U locale -d locale"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

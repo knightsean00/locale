@@ -1,0 +1,5 @@
+# City facts read by `make seed-city CITY=london` (locale_pipeline.seed.city).
+slug: london
+query: Greater London, United Kingdom
+tz: Europe/London
+country: GB

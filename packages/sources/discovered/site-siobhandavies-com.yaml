@@ -1,0 +1,24 @@
+slug: site-siobhandavies-com
+name: Siobhan Davies Studios
+display_name: Siobhan Davies Studios
+base_url: https://www.siobhandavies.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on siobhandavies.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.siobhandavies.com/events/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Siobhan Davies Studios
+  point:
+  - 51.4960469
+  - -0.1053237

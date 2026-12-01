@@ -1,0 +1,24 @@
+slug: site-mycenaehouse-co-uk
+name: Mycenae House
+display_name: Mycenae House
+base_url: https://mycenaehouse.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on mycenaehouse.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://mycenaehouse.co.uk/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Mycenae House
+  point:
+  - 51.4796803
+  - 0.0159092

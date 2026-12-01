@@ -1,0 +1,24 @@
+{
+ "data": {
+  "cities": [
+   {
+    "id": 4,
+    "active": true,
+    "name": "Birmingham",
+    "slug": "BIRMINGHAM"
+   },
+   {
+    "id": 1,
+    "active": true,
+    "name": "London",
+    "slug": "LONDON"
+   },
+   {
+    "id": 9,
+    "active": false,
+    "name": "Leeds",
+    "slug": "LEEDS"
+   }
+  ]
+ }
+}

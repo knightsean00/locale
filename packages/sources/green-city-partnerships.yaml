@@ -1,0 +1,56 @@
+# Green City Partnerships volunteer work parties (Green Seattle Partnership, run by Forterra
+# and Seattle Parks; the same software serves other cities on their own subdomains).
+# An HTML-crawl source: the calendar page lists a window of events, each event is its own
+# detail page. See src/locale_pipeline/adapters/green_city_partnerships/adapter.py.
+slug: green-city-partnerships
+name: Green City Partnerships
+display_name: Green City Partnerships
+base_url: https://seattle.greencitypartnerships.org/
+tier: 2                          # no structured data: title, date, park and description read from HTML
+method: crawl
+tos_status: grey                 # no automated-access clause. NOBODY HAS BEEN ASKED.
+tos_note: >
+  robots.txt (checked 2026-11-20) is an empty 200 body, so nothing is disallowed. The terms
+  page /agreements/ (read 2026-11-20) is the volunteer participation and injury waiver
+  ("FOR VOLUNTEER PARTICIPANTS ONLY"); it has no clause on scraping or automated access.
+  Locale reads the public calendar page and public event pages only (HTML, no JSON endpoint,
+  no login), at 1 request per second, stores event facts and links back. Contact names, emails
+  and phone numbers on the pages are never read or stored, and description sentences that name
+  a contact or leader are dropped. Nobody has been asked, so this stays `grey`.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Volunteer work parties published by the Green Seattle Partnership (Seattle Parks and
+  Recreation and Forterra) on Green City Partnerships. Every listing links back to its event
+  page (EventCandidate.ticket_url), where people sign up.
+rate_limit_per_sec: 1.0
+requires_browser: false          # server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [seattle]
+linker: crawl
+harvest_module: locale_pipeline.adapters.green_city_partnerships.adapter
+readme_kind: "calendar and event page crawl, volunteer work parties (Green Seattle Partnership)"
+harvest_target: harvest-green-city-partnerships
+
+# Days ahead of today the calendar window covers.
+calendar:
+  window_days: 90
+
+crawl:
+  # Calendar pages to read, one per city. `{city}` is the token below (the subdomain).
+  page_urls:
+    - https://{city}.greencitypartnerships.org/event/calendar/?start={start}&end={end}
+
+  # Event detail pages: the city's scope for delisting.
+  page_url_pattern: '^https://[a-z0-9-]+\.greencitypartnerships\.org/event/\d+/$'
+  city_url_pattern: '^https://{city}\.greencitypartnerships\.org/event/\d+/$'
+  city_url_tokens:
+    seattle: seattle
+
+  # Every event is a conservation volunteering session, whatever its title says.
+  default_tags: [volunteering, outdoor]
+
+  drop_past_events: true
+  max_pages: 150

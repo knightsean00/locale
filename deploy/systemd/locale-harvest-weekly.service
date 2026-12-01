@@ -1,0 +1,16 @@
+[Unit]
+Description=Locale: FULL=1 harvest (page caps lifted), London then NYC
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/dev/locale
+# user units do not get the login PATH; uv lives in /usr/bin, goose (seed-venues-osm) in ~/go/bin
+Environment=PATH=%h/go/bin:%h/.local/bin:/usr/local/bin:/usr/bin
+# flock here, not `make harvest-cities`: make turns the lock's exit 75 into 2. HARVEST_LOCK_HELD
+# tells the Makefile the lock is already taken.
+ExecStart=/usr/bin/flock -n -E 75 var/harvest.lock /usr/bin/env HARVEST_LOCK_HELD=1 /usr/bin/make --no-print-directory harvest-cities-run CITIES="london nyc" FULL=1
+SuccessExitStatus=75
+TimeoutStartSec=12h
+Nice=15
+IOSchedulingClass=idle
+CPUSchedulingPolicy=idle

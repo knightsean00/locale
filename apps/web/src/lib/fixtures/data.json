@@ -1,0 +1,50 @@
+{
+  "cities": [
+    {
+      "slug": "london",
+      "name": "London",
+      "tz": "Europe/London",
+      "center": { "lat": 51.5308, "lon": -0.1238 },
+      "bbox": [-0.51, 51.28, 0.33, 51.69]
+    },
+    {
+      "slug": "nyc",
+      "name": "New York",
+      "tz": "America/New_York",
+      "center": { "lat": 40.7484, "lon": -73.9857 },
+      "bbox": [-74.26, 40.49, -73.7, 40.92]
+    }
+  ],
+  "categories": [
+    { "slug": "music", "label": "Music" },
+    { "slug": "comedy", "label": "Comedy" },
+    { "slug": "social", "label": "Social" },
+    { "slug": "sport", "label": "Sport and fitness" },
+    { "slug": "networking", "label": "Networking and business" }
+  ],
+  "places": [
+    { "name": "King's Cross", "label": "King's Cross, London", "lat": 51.5308, "lon": -0.1238 },
+    { "name": "Angel", "label": "Angel, Islington, London", "lat": 51.5322, "lon": -0.1058 },
+    { "name": "Camden Town", "label": "Camden Town, London", "lat": 51.5392, "lon": -0.1426 },
+    { "name": "Brixton", "label": "Brixton, London", "lat": 51.4613, "lon": -0.1156 }
+  ],
+  "events": [
+    { "id": 1, "title": "International Freelancers in London: Kings Cross Meetup", "venue": "The Fellow", "day": 0, "time": "+40", "lat": 51.5321, "lon": -0.1204, "price": null, "cats": ["social"], "src": ["Meetup"], "desc": "Looking to expand your network as a freelancer? Join us for a relaxed social meetup where local and international freelancers in London can connect, share experiences and exchange ideas over a drink. This event is all about meeting people who have already sampled freelance life, or would like to give it a go. No agenda, no pitching, just people. Come along, say hello and find out who else is working nearby." },
+    { "id": 2, "title": "Our First Language Exchange", "venue": "Drake & Morgan at King's Cross", "day": 0, "time": "21:00", "lat": 51.5334, "lon": -0.1262, "price": null, "cats": ["social"], "src": ["Meetup"], "desc": "A fun and practical language exchange. We match you with fluent speakers in your target language." },
+    { "id": 3, "title": "Pub Quiz! ADHD Social", "venue": "The Star of Kings", "day": 0, "time": "20:30", "lat": 51.5352, "lon": -0.1176, "price": null, "cats": ["social"], "src": ["Meetup"], "desc": "Neurospicy Legends vs Insipid Normies. Go head-to-head against the general population, who will arrive on time, sit quietly, and answer questions without a single tangent about Byzantine naval history." },
+    { "id": 4, "title": "The Wanted 2.0", "venue": "Scala", "day": 1, "time": "19:30", "lat": 51.5308, "lon": -0.1208, "price": 35.31, "cats": ["music"], "src": ["Dice"], "desc": "Founding members Max George and Siva Kaneswaran are returning to the stage as a duo, which marks their first UK tour as a duo since the band's disbandment in 2023." },
+    { "id": 5, "title": "Theatre", "venue": "The Lexington", "day": 1, "time": "19:30", "lat": 51.5312, "lon": -0.1171, "price": 16.08, "cats": ["music"], "src": ["Dice", "Ticketmaster"], "desc": "Metropolis Music Presents Theatre plus special guests." },
+    { "id": 6, "title": "Talia Mar", "venue": "KOKO", "day": 1, "time": "19:00", "lat": 51.5340, "lon": -0.1385, "price": null, "cats": ["music"], "src": ["Ticketmaster"], "desc": null },
+    { "id": 7, "title": "Sam Tompkins", "venue": "KOKO", "day": 2, "time": "19:00", "lat": 51.5340, "lon": -0.1385, "price": 34.94, "cats": ["music"], "src": ["Dice"], "desc": "AEG Presents Sam Tompkins." },
+    { "id": 8, "title": "Young the Giant", "venue": "KOKO", "day": 3, "time": "19:00", "lat": 51.5340, "lon": -0.1385, "price": null, "cats": ["music"], "src": ["Ticketmaster"], "desc": null },
+    { "id": 9, "title": "Swim For All", "venue": "Better leisure centre", "day": 1, "time": "07:00", "lat": 51.5262, "lon": -0.1226, "price": 2.8, "cats": ["sport"], "src": ["Better"], "desc": null, "series": ["07:00", "08:00", "14:00", "16:00"] },
+    { "id": 10, "title": "Wednesday Comedy Show: Comedy Freaks", "venue": "Comedy Freaks, King's Cross", "day": 2, "time": "19:30", "lat": 51.5306, "lon": -0.1219, "price": 7, "cats": ["comedy"], "src": ["Dice"], "desc": "The best stand-up comedy in London in the heart of Kings Cross. Just a 2-minute walk from Kings Cross Station." },
+    { "id": 11, "title": "Nails", "venue": "Scala", "day": 2, "time": "18:00", "lat": 51.5308, "lon": -0.1208, "price": null, "cats": ["music"], "src": ["Ticketmaster"], "desc": null },
+    { "id": 12, "title": "Free Outdoor Yoga", "venue": "Granary Square", "day": 2, "time": "10:00", "lat": 51.5352, "lon": -0.1250, "price": 0, "cats": ["sport"], "src": ["Meetup"], "desc": "Bring a mat and a bottle of water. All levels welcome." },
+    { "id": 13, "title": "Learn to dance Scottish!", "venue": "Maria Fidelis Catholic School", "day": 3, "time": "19:00", "lat": 51.5290, "lon": -0.1350, "price": null, "cats": ["sport", "social"], "src": ["Meetup"], "desc": "8 week beginners' course. Join us to learn how to dance Scottish with great teachers, live music and a warm, welcoming environment." },
+    { "id": 14, "title": "Cancelled: Jazz Night", "venue": "The Lexington", "day": 3, "time": "20:00", "lat": 51.5312, "lon": -0.1171, "price": 12, "cats": ["music"], "src": ["Dice"], "desc": "This night has been called off.", "cancelled": true },
+    { "id": 101, "title": "Jazz at the Village Vanguard", "venue": "Village Vanguard", "tz": "America/New_York", "currency": "USD", "day": 0, "time": "+90", "lat": 40.7360, "lon": -74.0016, "price": 35, "cats": ["music"], "src": ["Dice"], "desc": "A late set from the house trio." },
+    { "id": 102, "title": "Central Park Run Club", "venue": "Bethesda Terrace", "tz": "America/New_York", "currency": "USD", "day": 1, "time": "07:30", "lat": 40.7739, "lon": -73.9712, "price": 0, "cats": ["sport"], "src": ["Meetup"], "desc": "An easy 5k loop, all paces." },
+    { "id": 103, "title": "Comedy Cellar Late Show", "venue": "Comedy Cellar", "tz": "America/New_York", "currency": "USD", "day": 2, "time": "22:30", "lat": 40.7303, "lon": -74.0005, "price": 20, "cats": ["comedy"], "src": ["Luma"], "desc": null }
+  ]
+}

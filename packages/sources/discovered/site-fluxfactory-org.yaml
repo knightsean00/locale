@@ -1,0 +1,24 @@
+slug: site-fluxfactory-org
+name: Flux Factory
+display_name: Flux Factory
+base_url: https://www.fluxfactory.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on fluxfactory.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.fluxfactory.org/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Flux Factory
+  point:
+  - 40.7527012
+  - -73.9350775

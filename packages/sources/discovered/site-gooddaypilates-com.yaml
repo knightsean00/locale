@@ -1,0 +1,24 @@
+slug: site-gooddaypilates-com
+name: Good Day Pilates Studio
+display_name: Good Day Pilates Studio
+base_url: https://www.gooddaypilates.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on gooddaypilates.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.gooddaypilates.com/gda-all-courses
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Good Day Pilates Studio
+  point:
+  - 40.7241675
+  - -74.0015326

@@ -1,0 +1,203 @@
+# London borough "what's on" listings.
+# Seeded from the reachability survey (eval/survey/reports/), then narrowed by the
+# terms review and the homepage-only follow-up of 2026-10-14 (see tos_note).
+#
+# One `source` row for all boroughs, following ical-venues.yaml rather than
+# openactive-better.yaml: there is no per-borough rate limit worth hand-curating
+# when every one of them is the same kind of public sector site. The per-borough
+# URLs are the adapter's parameterisation, in `listings` below; the per-borough
+# terms finding sits beside each URL.
+#
+# Not the cheap win the survey went looking for: no council publishes iCal or
+# schema.org Event markup, so every page goes through the listing-extraction tier
+# (a local model call per page), which is why this is tier 2.
+slug: london-council-listings
+name: London borough council event listings
+display_name: London councils
+base_url: null                   # independent hosts, no common root
+tier: 2
+method: crawl
+tos_status: grey
+tos_note: >
+  Checked 2026-10-14. robots.txt was fetched before any other request to every
+  host and none disallows us from the listing or event paths read here. Each
+  borough's terms, copyright or legal page was read (or, where a borough has none,
+  the footer, accessibility and privacy pages were searched); the clause is
+  quoted beside its listing. Result: Harrow is `open` (its terms say the content
+  "is free to re-use under the Open Government Licence"). Every other listed
+  borough is `grey`: silent, or a copyright notice that restricts commercial use
+  or republication but says nothing about automated access. Five of those
+  (City of London, Kensington and Chelsea, Sutton, Tower Hamlets, Westminster)
+  carry a blanket "no republishing without permission" clause, flagged
+  `copying_restricted`; nobody has been asked, and
+  that flag is the first thing to revisit if a council objects. Greenwich is
+  `prohibited` (its terms ban "text or data mining, or web scraping" and any
+  "robot", "bot", "spider" or "scraper"); it is read anyway by the user's decision
+  of 2026-11-09 (unlisted POC), recorded as `tos: prohibited` on its listing, and
+  the source as a whole stays `grey` so the other councils run. Barnet, Enfield,
+  Lewisham, Merton and Newham answered a plain, rate-limited, identifying GET with
+  a bot block and are not listed. All six (Greenwich included) are outreach, not sites to work around
+  (docs/outreach/STATUS.md). Only the page text a council publishes is read: titles,
+  dates, and a venue from the event page; no contact names, emails or phone
+  numbers are kept. No council has been asked.
+permission_asked_at: null
+permission_contact: null         # per-borough; see docs/outreach/STATUS.md
+attribution_required: >
+  Event details published by the relevant London borough council. Every listing
+  links back to the council's own event page.
+rate_limit_per_sec: 0.5          # below the 1.0 default: independent public sector servers, and we may be emailing their staff
+requires_browser: false          # every listing below renders server-side
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null               # not applicable: no council page carries Event markup
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.council_listings.adapter
+readme_kind: "listing pages of 17 boroughs (Greenwich is prohibited, POC only), local LLM vouches for rows (`london-council-listings`)"
+readme_terms: "grey, Harrow open"
+harvest_target: harvest-council-listings
+
+crawl:
+  mode: llm_listing
+  max_pages: 70                  # listing pages per run; detail pages are bounded per page by council.max_details_per_page
+  drop_past_events: true
+  # The URLs of `listings`, in the same order (a test keeps the two equal).
+  page_urls:
+    - "https://www.lbbd.gov.uk/events"
+    - "https://www.bexley.gov.uk/events"
+    - "https://www.bromley.gov.uk/events"
+    - "https://www.cityoflondon.gov.uk/events"
+    - "https://www.royalgreenwich.gov.uk/events"
+    - "https://haringey.gov.uk/events"
+    - "https://www.harrow.gov.uk/events"
+    - "https://www.havering.gov.uk/events"
+    - "https://www.rbkc.gov.uk/events"
+    - "https://www.kingston.gov.uk/events"
+    - "https://www.lambeth.gov.uk/events"
+    - "https://www.redbridge.gov.uk/discover/whats-on"
+    - "https://www.southwark.gov.uk/southwark-presents"
+    - "https://events.sutton.gov.uk/"
+    - "https://www.towerhamlets.gov.uk/News_events/Events/Events.aspx"
+    - "https://www.walthamforest.gov.uk/events"
+    - "https://www.westminster.gov.uk/event"
+
+# Adapter-specific bounds (not a `source` column).
+council:
+  max_listing_pages: 4           # pages followed per council through its own "next" link
+  max_rows_per_page: 500
+  max_details_per_page: 8        # event pages fetched per listing page to read a venue; stored venues are reused
+
+# Councils read by the adapter. `tos` is `open`, `grey` or `prohibited` (the loader
+# refuses anything else); `copying_restricted` marks a blanket no-republishing clause.
+# Redirecting entry points are written as their final URL, so robots.txt is
+# checked against the host actually fetched (haringey drops www., southwark's
+# /events is /southwark-presents, sutton's is events.sutton.gov.uk, westminster's
+# is /event).
+listings:
+  - slug: barking-dagenham
+    url: "https://www.lbbd.gov.uk/events"
+    tos: grey
+    terms: "No terms or copyright page found: /terms, /copyright, /disclaimer and /legal return 404 and the footer links only accessibility, privacy, cookies and a translation disclaimer."
+  - slug: bexley
+    url: "https://www.bexley.gov.uk/events"
+    tos: grey
+    terms: "/terms-conditions: \"You must not use any part of the content on our website for commercial purposes without obtaining a licence to do so from us.\" Non-commercial use is not addressed."
+  - slug: bromley
+    url: "https://www.bromley.gov.uk/events"
+    tos: grey
+    terms: "/websites/terms-disclaimer: \"These pages, unless otherwise stated, are copyright protected. All rights reserved.\" Nothing on automated access."
+  - slug: city-of-london
+    url: "https://www.cityoflondon.gov.uk/events"
+    tos: grey
+    copying_restricted: true
+    terms: "/footer/legal-notices 5.3: \"Users may not modify, copy, distribute, transmit, display, reproduce, publish, licence or create derivative works from data or other content found on the Website\"; downloads \"for private non-commercial viewing purposes only\". No clause on automated access."
+  - slug: greenwich
+    url: "https://www.royalgreenwich.gov.uk/events"
+    tos: prohibited
+    terms: "/terms-and-privacy, \"No text or data mining, or web scraping\": \"You shall not conduct, facilitate, authorise or permit any text or data mining or web scraping in relation to our site ... any 'robot', 'bot', 'spider', 'scraper' or other automated device, program, tool, algorithm, code, process or methodology to access, obtain, copy, monitor or republish any portion of the site\". Read by decision of 2026-11-09 (unlisted POC); robots.txt (checked 2026-11-09) does not disallow /events."
+  - slug: haringey
+    url: "https://haringey.gov.uk/events"
+    tos: grey
+    terms: "No terms or copyright page found; the footer links accessibility, privacy and a translation disclaimer only."
+  - slug: harrow
+    url: "https://www.harrow.gov.uk/events"
+    tos: open
+    terms: "/terms: \"The content we publish is free to re-use under the Open Government Licence.\""
+  - slug: havering
+    url: "https://www.havering.gov.uk/events"
+    tos: grey
+    terms: "No terms or copyright page found; the footer links accessibility, cookies and privacy only."
+  - slug: kensington-chelsea
+    url: "https://www.rbkc.gov.uk/events"
+    tos: grey
+    copying_restricted: true
+    terms: "/web-services/terms-use-accessing-any-part-website: \"You can copy any information for your own personal use. But you may not republish, transmit, store, reproduce, communicate or make available to the public any of the information on this website.\" No clause on automated access."
+  - slug: kingston
+    url: "https://www.kingston.gov.uk/events"
+    tos: grey
+    terms: "No terms or copyright page found; the footer links accessibility and privacy only (/terms serves the homepage)."
+  - slug: lambeth
+    url: "https://www.lambeth.gov.uk/events"
+    tos: grey
+    terms: "No terms or copyright page found; the footer links accessibility and privacy only."
+  - slug: redbridge
+    url: "https://www.redbridge.gov.uk/discover/whats-on"
+    tos: grey
+    terms: "/terms-of-use: \"Information should not be reproduced, modified or distributed or used in any way for commercial purposes without our permission.\" Non-commercial use is not addressed."
+  - slug: southwark
+    url: "https://www.southwark.gov.uk/southwark-presents"
+    tos: grey
+    terms: "/terms (Website terms and conditions): acceptance, change and governing-law clauses only; nothing on copying, re-use or automated access."
+  - slug: sutton
+    url: "https://events.sutton.gov.uk/"
+    tos: grey
+    copying_restricted: true
+    terms: "sutton.gov.uk/council/data-and-privacy/disclaimer-and-copyright: \"Our material may be used for research purposes only and by educational organisations ... All other uses may only be made with the express written permission of Sutton Council.\" events.sutton.gov.uk has no terms page of its own and its robots.txt disallows only /staff/."
+  - slug: tower-hamlets
+    url: "https://www.towerhamlets.gov.uk/News_events/Events/Events.aspx"
+    tos: grey
+    copying_restricted: true
+    terms: "/content_pages/legal_notices: copying is permitted \"for the sole purpose of using this as an information resource for London Borough of Tower Hamlets products\"; \"Any other use ... including reproduction ... modification, distribution or republication without the prior written permission ... is prohibited.\" No clause on automated access."
+  - slug: waltham-forest
+    url: "https://www.walthamforest.gov.uk/events"
+    tos: grey
+    terms: "/council-and-elections/information-about-website/website-disclaimer (updated 13 February 2026): liability and logo-use clauses only; nothing on re-use or automated access."
+  - slug: westminster
+    url: "https://www.westminster.gov.uk/event"
+    tos: grey
+    copying_restricted: true
+    terms: "/terms-and-conditions: \"You can copy information for your own personal use. However, you may not republish, transmit, store, reproduce, communicate or make available to the public any of the information on this Website without our permission.\" No clause on automated access."
+
+# Not read, and why. Nothing here is fetched; the adapter ignores this block and a
+# test keeps it disjoint from `listings`. `outreach` rows have a draft email in
+# docs/outreach/.
+excluded:
+  - {slug: merton, status: bot_blocked, outreach: true, url: "https://www.merton.gov.uk/communities-and-neighbourhoods/events/events-calendar",
+     terms: "Bot block on a plain, rate-limited, identifying GET (Civica's shared events.mylibrary.digital platform)."}
+  - {slug: newham, status: bot_blocked, outreach: true, url: "https://www.newham.gov.uk/events",
+     terms: "Bot block on a plain, rate-limited, identifying GET (Civica's shared events.mylibrary.digital platform)."}
+  - {slug: barnet, status: bot_blocked, outreach: true, url: null, terms: "Bot block on a plain, rate-limited, identifying GET."}
+  - {slug: enfield, status: bot_blocked, outreach: true, url: null, terms: "Bot block on a plain, rate-limited, identifying GET."}
+  - {slug: lewisham, status: bot_blocked, outreach: true, url: null, terms: "Bot block on a plain, rate-limited, identifying GET."}
+  # The survey's homepage-only boroughs. Each homepage teaser was read on
+  # 2026-10-14 and carried news items, not events, so none is kept; the borough's
+  # own events page was looked for from its homepage link and by /events.
+  - {slug: brent, status: no_listing, url: "https://www.brent.gov.uk/events-in-brent",
+     terms: "grey, copying restricted: \"All other use of this material may only be made with the express written permission of Brent Council.\" /events-in-brent is a hub of links with no dated events."}
+  - {slug: camden, status: no_listing, url: "https://www.camden.gov.uk/",
+     terms: "grey, copying restricted: \"All other use of this material may only be made with the express written permission of Camden Council.\" /events is 404 and the homepage teaser has no dated events."}
+  - {slug: ealing, status: no_listing, url: "https://www.ealing.gov.uk/",
+     terms: "grey: \"Material on this site is for personal, non commercial use.\" /events has no dated rows; the homepage teaser is election news."}
+  - {slug: hackney, status: no_listing, url: "https://www.hackney.gov.uk/events",
+     terms: "open: \"The data published here is free to re-use under the Open Government Licence.\" /events has no dated rows and the homepage teaser is news."}
+  - {slug: hillingdon, status: no_listing, url: "https://discover.hillingdon.gov.uk/events",
+     terms: "grey, copying restricted: \"may be used only with the express written permission of the council\" (/copyright). Events live on discover.hillingdon.gov.uk (a different host; /events redirects to pre.hillingdon.gov.uk), whose robots.txt and terms have not been read."}
+  - {slug: richmond, status: no_listing, url: "https://www.visitrichmond.co.uk/events",
+     terms: "No terms page found on richmond.gov.uk. /events redirects to visitrichmond.co.uk, a different site whose robots.txt and terms have not been read."}
+  - {slug: wandsworth, status: no_listing, url: "https://www.wandsworth.gov.uk/",
+     terms: "grey: \"Use of the contents is limited to private and non-commercial use purposes only\". /events and /whats-on have no listing; the homepage teaser is news."}
+  # From the survey, unchanged.
+  - {slug: croydon, status: no_listing, url: null, terms: "Reachable and allowed, but no dated rows at the homepage, /events, /whats-on or /things-to-do, or one hop on. Not found at depth 2, not 'does not exist'. Terms not read."}
+  - {slug: hounslow, status: no_listing, url: null, terms: "As croydon. Terms not read."}
+  - {slug: islington, status: no_listing, url: null, terms: "As croydon. Terms not read."}
+  - {slug: hammersmith-fulham, status: no_listing, url: null, terms: "lbhf.gov.uk returns 404 for every path tried, including its own root, to an identifying UA. Terms not read."}

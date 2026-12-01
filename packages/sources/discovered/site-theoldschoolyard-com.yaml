@@ -1,0 +1,21 @@
+# Disabled 2026-11-22: the site has no event list; its ticketed events sit on bookings.theoldschoolyard.com, a separate
+# booking platform not covered by this source.
+slug: site-theoldschoolyard-com
+name: The Old School Yard
+display_name: The Old School Yard
+base_url: http://www.theoldschoolyard.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on theoldschoolyard.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://theoldschoolyard.com/
+  max_pages: 3
+  drop_past_events: true

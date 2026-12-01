@@ -1,0 +1,21 @@
+# Disabled 2026-11-22: /whats-on lists weekly recurring pub nights ('Event on: Tuesday') with no dates, which the
+# pipeline cannot place; the configured page was a single past comedy night.
+slug: site-turksheadtwickenham-co-uk
+name: The Turks Head
+display_name: The Turks Head
+base_url: https://www.turksheadtwickenham.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on turksheadtwickenham.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.turksheadtwickenham.co.uk/whats-on/bearcat-comedy-17
+  max_pages: 3
+  drop_past_events: true

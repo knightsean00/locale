@@ -1,0 +1,21 @@
+# OpenStreetMap features that may be a small business running its own events or
+# classes. Each entry is queried on its own (one combined Overpass query is too
+# heavy for the public instances). "key" matches any value of the key;
+# "key=value" matches exactly. Only features carrying a website or
+# contact:website tag are kept.
+categories:
+  - craft
+  - shop=craft
+  - shop=art
+  - shop=pottery
+  - amenity=arts_centre
+  - amenity=community_centre
+  - amenity=theatre
+  - amenity=studio
+  - amenity=events_venue
+  - amenity=music_venue
+  - leisure=dance
+  - leisure=sports_centre
+  - leisure=fitness_centre
+  - club
+  - tourism=gallery

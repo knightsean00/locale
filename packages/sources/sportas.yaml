@@ -1,0 +1,42 @@
+# Sportas.
+# An API source: the listing is client-rendered, so this reads the GraphQL API that the
+# public site itself calls. See src/locale_pipeline/adapters/sportas/adapter.py.
+slug: sportas
+name: Sportas
+display_name: Sportas
+base_url: https://sportas.co.uk/
+tier: 1
+method: api                      # read-only GraphQL listing query, cursor-paged, filtered by city id
+tos_status: grey                 # no scraping clause, but see tos_note. NOBODY HAS BEEN ASKED.
+tos_note: >
+  Checked 2026-10-06. POC only, by the user's decision: before going past the POC, ask Sportas
+  for explicit permission and an official feed; this adapter is a stopgap. The user explicitly
+  authorised using the API for the POC. robots.txt on sportas.co.uk is `User-agent: *` /
+  `Allow: /`; api.sportas.co.uk and api-new.sportas.co.uk return 404 for /robots.txt, so there
+  are no stated restrictions. The terms have no automated-access or scraping clause; 4.1 forbids
+  copying or re-using Content but is framed as a warranty given by users who sign up, and 10.10
+  limits consumer use to private use, so this stays `grey`. The server-rendered pages carry no
+  games, so this adapter calls https://api.sportas.co.uk/graphql, the endpoint the public site
+  calls, with the same read-only listing query the site sends (no login, no mutations), cut down
+  to game-level fields. It never requests players, users or hosts. 1 req/s, honest User-Agent.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details by Sportas. Every listing links back to its Sportas game page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.sportas.adapter
+readme_kind: "public GraphQL listing"
+harvest_target: harvest-sportas
+
+# Adapter-specific (not a `source` column).
+graphql:
+  # Locale city slug -> Sportas city slug (from the site's own city list).
+  city_slug_tokens:
+    london: LONDON

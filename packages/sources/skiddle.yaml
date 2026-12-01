@@ -1,0 +1,66 @@
+# Skiddle (skiddle.com).
+# An HTML-crawl source: sitemap discovery of event pages, tier-0 JSON-LD extraction,
+# no model call. See src/locale_pipeline/adapters/skiddle/adapter.py.
+slug: skiddle
+name: Skiddle
+display_name: Skiddle
+base_url: https://www.skiddle.com/
+tier: 1                          # full Event JSON-LD with coordinates and offers on every event page
+method: sitemap                  # sitemap index (CDN host) -> events{n}.xml shards -> /whats-on/{City}/... URLs
+tos_status: grey                 # terms unread (behind a WAF challenge); NOBODY HAS BEEN ASKED. Do not upgrade this.
+tos_note: >
+  Checked 2026-11-09. robots.txt for `*` disallows only account, basket, order, ads, photo, hotel and
+  restaurant paths and a few venue-near paths; /whats-on/ is open, and the sitemap index it names
+  (https://d1plawd8huk6hh.cloudfront.net/sitemaps/sitemap.xml, a CDN host) is used. The terms page
+  (/terms/) answers a CloudFront WAF challenge (HTTP 202, x-amzn-waf-action: challenge) to a plain
+  identifying GET, so the terms could not be read and were not worked around; event pages and sitemaps
+  answered 200 to the same client. No API key is used. docs/outreach/skiddle.md is a draft asking for API
+  access; it has not been sent. Stays `grey`.
+  BLOCKED at the trial (2026-11-09): after about 25 plain requests in a few minutes, every page (events,
+  city listing, terms) answered the same WAF challenge (HTTP 202, empty body) and the trial crawl failed
+  all 15 pages. Not worked around. `enabled: false` until the block clears or Skiddle is asked.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details and ticketing by Skiddle. Every listing links back to its Skiddle event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the Event JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: false                   # WAF challenge at the 2026-11-09 trial; see tos_note
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.skiddle.adapter
+readme_kind: "sitemap crawl"
+readme_terms: "grey, blocked by a WAF challenge, disabled"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-skiddle
+
+crawl:
+  sitemap_urls:
+    - https://d1plawd8huk6hh.cloudfront.net/sitemaps/sitemap.xml
+
+  # /whats-on/{City}/{Venue}/{Title}/{id}/. The city and venue pages have no id.
+  page_url_pattern: '^https://www\.skiddle\.com/whats-on/[^/]+/[^/]+/[^/]+/\d+/$'
+
+  city_url_pattern: '/whats-on/{city}/'
+  city_url_tokens:
+    london: London
+
+  # Older shards still list events from 2022; a page not modified for a year is not upcoming.
+  lastmod_window_days: 365
+  drop_past_events: true
+
+  type_tags:
+    musicevent: music
+    comedyevent: comedy
+    theaterevent: theatre
+    screeningevent: film
+    literaryevent: literature
+    exhibitionevent: exhibition
+    sportsevent: sport
+    foodevent: food-drink
+
+  max_pages: 100

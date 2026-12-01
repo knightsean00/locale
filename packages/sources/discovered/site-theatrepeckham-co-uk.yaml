@@ -1,0 +1,24 @@
+slug: site-theatrepeckham-co-uk
+name: Theatre Peckham
+display_name: Theatre Peckham
+base_url: https://www.theatrepeckham.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on theatrepeckham.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.theatrepeckham.co.uk/academy-timetable-26-27/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Theatre Peckham
+  point:
+  - 51.4744879
+  - -0.0827097

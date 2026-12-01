@@ -1,0 +1,24 @@
+slug: site-open-source-gallery-org
+name: Open Source Gallery
+display_name: Open Source Gallery
+base_url: https://open-source-gallery.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on open-source-gallery.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://open-source-gallery.org/calendar/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Open Source Gallery
+  point:
+  - 40.6623289
+  - -73.9892259

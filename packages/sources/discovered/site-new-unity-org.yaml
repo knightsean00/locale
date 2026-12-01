@@ -1,0 +1,26 @@
+# Squarespace event list. Past rows (eventlist-event--past) are skipped before the model reads the page; a local trial
+# on 2026-11-22 read 34 upcoming events.
+slug: site-new-unity-org
+name: New Unity @Upper Street
+display_name: New Unity @Upper Street
+base_url: https://www.new-unity.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on new-unity.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.new-unity.org/whatson
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: New Unity @Upper Street
+  point:
+  - 51.5404035
+  - -0.1022294

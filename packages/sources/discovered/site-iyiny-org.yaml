@@ -1,0 +1,24 @@
+slug: site-iyiny-org
+name: Integral Yoga Institute NYC
+display_name: Integral Yoga Institute NYC
+base_url: https://iyiny.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on iyiny.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://iyiny.org/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Integral Yoga Institute NYC
+  point:
+  - 40.7385347
+  - -74.0014028

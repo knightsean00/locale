@@ -1,0 +1,24 @@
+slug: site-chatspalace-com
+name: Chats Palace
+display_name: Chats Palace
+base_url: https://chatspalace.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on chatspalace.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://chatspalace.com/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Chats Palace
+  point:
+  - 51.5502689
+  - -0.0426032

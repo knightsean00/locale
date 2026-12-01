@@ -1,0 +1,24 @@
+slug: site-orpingtonliberalclub-co-uk
+name: Orpington Liberal Club
+display_name: Orpington Liberal Club
+base_url: https://orpingtonliberalclub.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on orpingtonliberalclub.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://orpingtonliberalclub.co.uk/events.ics
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Orpington Liberal Club
+  point:
+  - 51.3730308
+  - 0.0962183

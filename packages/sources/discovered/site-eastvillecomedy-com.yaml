@@ -1,0 +1,19 @@
+slug: site-eastvillecomedy-com
+name: Eastville Comedy Club & Bar
+display_name: Eastville Comedy Club & Bar
+base_url: https://eastvillecomedy.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on eastvillecomedy.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.eastvillecomedy.com/calendar
+  max_pages: 3
+  drop_past_events: true

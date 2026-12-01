@@ -1,0 +1,22 @@
+# Disabled 2026-11-22: /whats-on/ lists date-range promotions (afternoon tea, lunch menu, rooftop films) rather than
+# dated events. Per-event pages (/event/<slug>/) carry JSON-LD, but a single-page config goes stale. Revisit with a sitemap.
+slug: site-joiabattersea-co-uk
+name: JOIA Restaurant & Bar
+display_name: JOIA Restaurant & Bar
+base_url: https://www.joiabattersea.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on joiabattersea.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.joiabattersea.co.uk/whats-on
+  max_pages: 3
+  drop_past_events: true
+  mode: jsonld

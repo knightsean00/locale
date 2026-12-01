@@ -1,0 +1,24 @@
+slug: site-kilntheatre-com
+name: Kiln Theatre
+display_name: Kiln Theatre
+base_url: https://kilntheatre.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on kilntheatre.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://kilntheatre.com/whats-on/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Kiln Theatre
+  point:
+  - 51.543133
+  - -0.2002986

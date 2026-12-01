@@ -1,0 +1,24 @@
+slug: site-landmarkartscentre-org
+name: Landmark Arts Centre
+display_name: Landmark Arts Centre
+base_url: https://landmarkartscentre.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on landmarkartscentre.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.landmarkartscentre.org/events-diary/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Landmark Arts Centre
+  point:
+  - 51.428157
+  - -0.3245124

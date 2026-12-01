@@ -1,0 +1,19 @@
+slug: site-baritaliauxbridge-co-uk
+name: Bar Italia
+display_name: Bar Italia
+base_url: https://baritaliauxbridge.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on baritaliauxbridge.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://baritaliauxbridge.co.uk/events/
+  max_pages: 3
+  drop_past_events: true

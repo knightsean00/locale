@@ -1,0 +1,25 @@
+# Disabled 2026-11-22: /whats-on is a 33 KB page with no event rows in the served HTML (loaded by script).
+slug: site-the-font-co-uk
+name: The Font Borough
+display_name: The Font Borough
+base_url: https://www.the-font.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on the-font.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.the-font.co.uk/whats-on
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Font Borough
+  point:
+  - 51.5071808
+  - -0.0971764

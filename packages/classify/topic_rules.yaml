@@ -1,0 +1,256 @@
+# Rule-based topic tags, applied in projection over an event's title and
+# description (see src/locale_pipeline/classify/topics.py).
+#
+# Patterns are case-insensitive regular expressions and only match on word
+# boundaries. title_any fires on the title alone, text_any on the title or the
+# description, unless vetoes the rule when it matches either. A rule with
+# only_if_untagged applies only when the source gave the event no category of
+# its own, so these never second-guess a feed's own vocabulary.
+#
+# Precision over recall: a missed tag leaves an event uncategorised, a wrong one
+# files it under something it is not. Keep the fallback rules to the title.
+
+rules:
+  - tag: networking
+    title_any:
+      - networking
+      - networkers?
+      - start-?ups?
+      - founders?
+      - entrepreneurs?
+      - entrepreneurship
+      - investors?
+      - venture capital
+      - fintech
+      - proptech
+      - business (owners?|growth|planning|set-?up|foundations|breakfasts?|mixers?)
+      - (small|online) business(es)?
+      - pitch (night|day|event|evening|competition)
+      - webinars?
+      - conference
+      - careers? (fairs?|expos?)
+      - job fairs?
+      - chamber of commerce
+    text_any:
+      - business networking
+      - professional networking
+      - networking (event|events|session|sessions|drinks|lunch|reception|evening|opportunities)
+      - (network|connect) with (other )?(founders|entrepreneurs|investors|business owners)
+    unless:
+      - speed dating
+      - singles
+      - dating
+      - computer networking
+      - ccna
+      - cisco
+      - (no|without|not|non)\b[^.\n]{0,60}\bnetworking
+      - formal networking
+      - network (engineers?|security|automation|protocols?|administrators?)
+
+  - tag: workshop
+    only_if_untagged: true
+    title_any:
+      - workshops?
+      - masterclass(es)?
+      - classes
+      - class
+      - courses?
+      - seminars?
+      - paint (and|&|n) sip
+      - sip (and|&|n) paint
+    unless:
+      - golf course
+      - obstacle course
+      - assault course
+      - (first|world|working|middle|upper) class
+
+  - tag: comedy
+    only_if_untagged: true
+    title_any:
+      - comedy
+      - stand-?up
+      - improv
+      - comedians?
+      - comedy club
+      - sketch comedy
+      - roast battle
+
+  - tag: music
+    only_if_untagged: true
+    title_any:
+      - live music
+      - jazz
+      - concerts?
+      - orchestra
+      - choir
+      - open mic
+      - jam session
+      - symphony
+      - recital
+      - bluegrass
+      - (live|acoustic) (band|set|sets|performance)
+      - gigs?
+
+  - tag: sport
+    only_if_untagged: true
+    title_any:
+      - yoga
+      - pilates
+      - kickboxing
+      - volleyball
+      - badminton
+      - tennis
+      - hik(e|es|ing)
+      - cycling
+      - climbing
+      - padel
+      - pickleball
+      - 5-a-side
+      - soccer
+      - football
+      - basketball
+      - baseball
+      - softball
+      - kickball
+      - rugby
+      - cricket
+      - pick-?up (soccer|basketball|volleyball|football|game|games|hoops)
+      - kick-?abouts?
+      - ultimate frisbee
+      - (rec|recreational) league
+      - colou?r run
+      - fun run
+      - 5k
+      - 10k
+      - (half )?marathon
+      - (run|running) club
+      - bootcamp
+      - swimming
+      - bike ride
+    unless:
+      - table football
+      - fantasy football
+      - football (film|documentary|screening)
+
+  - tag: nightlife
+    only_if_untagged: true
+    title_any:
+      - karaoke
+      - club night
+      - silent disco
+      - trivia( night)?
+      - pub quiz
+      - quiz night
+      - (bar|pub) crawl
+      - dance party
+      - drag (brunch|show|bingo)
+
+  - tag: food-drink
+    only_if_untagged: true
+    title_any:
+      - tastings?
+      - supper club
+      - food tours?
+      - happy hour
+      - brunch
+      - food trucks?
+      - cocktail (class|night|making)
+      - (beer|wine|food) festival
+      - tasting menu
+
+  - tag: literature
+    only_if_untagged: true
+    title_any:
+      - book club
+      - poetry
+      - spoken word
+      - author (readings?|talks?|events?|signing)
+      - book (signing|launch)
+
+  - tag: talk
+    only_if_untagged: true
+    title_any:
+      - lectures?
+      - panel discussion
+      - fireside chat
+      - keynote
+      - town hall
+
+  - tag: theatre
+    only_if_untagged: true
+    title_any:
+      - theat(er|re) (show|production|company|performance|festival|night)
+      - immersive theat(er|re)
+      - (a|the) musical
+      - musicals?
+      - off-?broadway
+      - broadway (show|musical)
+      - pantomime
+      - panto
+      - (one|two)-(man|woman|person) show
+    unless:
+      - movie theat(er|re)
+      - home theat(er|re)
+
+  - tag: market
+    only_if_untagged: true
+    title_any:
+      - (farmers?'?s?|flea|night|christmas|holiday|street|craft|makers?|artisan|antiques?|vintage) markets?
+      - craft (fairs?|fayres?)
+      - car boot( sale)?
+      - (yard|garage) sales?
+      - swap meet
+    unless:
+      - stock market
+      - market(ing)? (research|analysis|strategy)
+
+  - tag: exhibition
+    only_if_untagged: true
+    title_any:
+      - exhibitions?
+      - exhibits?
+      - art shows?
+      - gallery (opening|night)
+      - open studios?
+
+  - tag: volunteering
+    title_any:
+      - volunteer(s|ing)? (days?|events?|sessions?|opportunit(y|ies)|shifts?|needed|wanted|recruitment|induction|training|open (day|evening))
+      - volunteering
+      - (conservation|habitat|green|garden|woodland|community|volunteer) work ?days?
+      - work ?part(y|ies)
+      - litter[- ]?pick(s|ing)?
+      - (beach|river|riverside|canal|park|street|estuary|foreshore|community|neighbou?rhood|green space) clean-?ups?
+      - clean-?up (day|event|session)
+      - tree[- ]planting
+      - food ?bank (shifts?|volunteers?)
+      - river action days?
+    unless:
+      - volunteer park
+      - after[- ]?work
+      - volunteer-led
+
+  - tag: film
+    only_if_untagged: true
+    title_any:
+      - film (screening|festival|night)
+      - movie (night|screening)
+      - screening
+      - outdoor (cinema|movies?)
+      - drive-in (cinema|movie)
+
+  - tag: family
+    only_if_untagged: true
+    title_any:
+      - story-?time
+      - story time
+      - rhyme time
+      - toddlers?
+      - kids'?
+      - family (fun|day|friendly|workshop|show)
+      - children'?s (class|workshop|show|party)
+
+  - tag: community
+    only_if_untagged: true
+    title_any:
+      - neighbou?rhood (meeting|association)

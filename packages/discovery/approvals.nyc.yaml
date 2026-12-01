@@ -1,0 +1,1735 @@
+# Reviewer decisions for nyc. Set each domain to approve, reject or ask;
+# leave it empty to decide later. Re-running `make discover-report` keeps what is here.
+
+# score 17 | Brooklyn Artery | jsonld 2, ics 2, widgets acuity+squareup, dates 4 | osm:shop=art | trial 0 events, 0 primary-only | https://www.brooklynartery.com/happenings/book-swap-mingle
+brooklynartery.com:
+# score 17 | Invisible Dog Arts & Events Space | jsonld 1, ics 1, widgets eventbrite+squareup, dates 13 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.theinvisibledog.org/all/the-league-of-kitchens-cookbook
+theinvisibledog.org:
+# score 16 | Amos Eno Gallery | jsonld 1, ics 7, widgets eventbrite, event links 1, dates 14 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.amoseno.org/events/83cbjduig3r84ou66nryo710marq0e
+amoseno.org:
+# score 16 | Fifth Hammer Brewing Company | jsonld 1, ics 1, widgets squareup, event links 1, dates 3 | osm:craft | trial 0 events, 0 primary-only | https://www.fifthhammerbrewing.com/fifth-hammer-calendar/tikkun
+fifthhammerbrewing.com:
+# score 16 | The FLAG Art Foundation | jsonld 1, ics 32, widgets eventbrite, event links 1, dates 101 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.flagartfoundation.org/events/salon-dinner
+flagartfoundation.org:
+# score 16 | Ibeam Brooklyn | jsonld 2, ics 36, widgets eventbrite, event links 1, dates 70 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.ibeambrooklyn.com/home/2023/10/1/cms-workshops-masterclasses-with-darius-jones-amp-ka-baird
+ibeambrooklyn.com:
+# score 16 | Synesthesia | jsonld 1, ics 31, widgets eventbrite, event links 1, dates 119 | osm:tourism=gallery | trial 0 events, 0 primary-only | http://synesthesia.space/events/0-2019-public-visuals-2
+synesthesia.space:
+# score 15 | Essex Kitchen | jsonld 2, ics 40, widgets eventbrite, event links 8, dates 81 | osm:amenity=events_venue | trial 1 events, 1 primary-only | https://www.essexmarket.nyc/events/intro-to-tango-jak5e
+essexmarket.nyc:
+# score 15 | Integral Yoga Institute NYC | jsonld 15, ics 1, widgets momence, event links 9, dates 24 | osm:leisure=fitness_centre | trial 28 events, 28 primary-only | https://iyiny.org/workshops-events/
+iyiny.org:
+# score 15 | New York Irish Center | jsonld 1, ics 40, widgets eventbrite, event links 8, dates 80 | osm:amenity=community_centre | trial 1 events, 1 primary-only | https://www.newyorkirishcenter.org/events/2026/11/11/pop-up-gaeltacht
+newyorkirishcenter.org:
+# score 15 | Resobox | jsonld 12, ics 5, widgets squareup, event links 3, dates 13 | osm:amenity=community_centre, osm:tourism=gallery | trial 30 events, 30 primary-only | https://resobox.com/events/
+resobox.com:
+# score 13 | 14BC Gallery | jsonld 1, ics 1, dates 9 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.14bcgallery.org/upcoming-exhibitions/aqualamb-book-launch
+14bcgallery.org:
+# score 13 | Babycastles | jsonld 1, ics 1, dates 130 | osm:club | trial 0 events, 0 primary-only | https://www.babycastles.com/babycastles-academy/platformer-workshops-in-unreal-and-unity
+babycastles.com:
+# score 13 | Big Alice Brewing | jsonld 1, ics 1, event links 1, dates 3 | osm:craft | trial 0 events, 0 primary-only | https://www.bigalicebrewing.com/finger-lakes-events/oktoberfest
+bigalicebrewing.com:
+# score 13 | Five Myles | jsonld 1, ics 1, event links 1, dates 5 | osm:tourism=gallery | trial 0 events, 0 primary-only | http://fivemyles.org/calendar/asylos
+fivemyles.org:
+# score 13 | Gloria's Project Space | jsonld 1, ics 30, event links 1, dates 64 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.gloriasprojectspace.com/events/ladies-of-the-easel-opening
+gloriasprojectspace.com:
+# score 13 | Hana Makgeoli | jsonld 1, ics 34, event links 1, dates 77 | osm:craft | trial 1 events, 1 primary-only | https://www.hanamakgeolli.com/events/gostopnight2
+hanamakgeolli.com:
+# score 13 | Open Source Gallery | jsonld 10, ics 5, event links 1, dates 28 | osm:amenity=arts_centre | trial 15 events, 15 primary-only | https://open-source-gallery.org/calendar/
+open-source-gallery.org:
+# score 13 | Red Hook Art Project | jsonld 1, ics 30, event links 1, dates 80 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.redhookartproject.org/events/sing-for-hope
+redhookartproject.org:
+# score 13 | Red Hook Pickleball Club | jsonld 1, ics 5, dates 10 | osm:club | trial 0 events, 0 primary-only | https://www.redhookpickleball.com/events/soft-opening
+redhookpickleball.com:
+# score 13 | Solace | jsonld 20, ics 5, event links 1, dates 60 | osm:leisure=fitness_centre | trial 30 events, 30 primary-only | https://solacenewyork.com/classes/
+solacenewyork.com:
+# score 12 | Arise Yoga | jsonld 2, ics 2, event links 10, dates 100 | osm:leisure=fitness_centre | trial 1 events, 1 primary-only | https://www.arise.yoga/bay-area-events-list/magic-of-3
+arise.yoga:
+# score 12 | The Brick | jsonld 32, ics 2, event links 3, dates 13 | osm:amenity=theatre | trial 30 events, 30 primary-only SPOT-CHECK | https://www.bricktheater.com/events/
+bricktheater.com:
+# score 12 | Brooklyn Shoe Space | jsonld 1, ics 1, event links 10, dates 74 | osm:craft | trial 1 events, 1 primary-only | https://brooklynshoespace.com/schedule/2026/novintro
+brooklynshoespace.com:
+# score 12 | Rumsey Playfield | jsonld 13, ics 8, event links 3, dates 23 | osm:amenity=theatre | trial 30 events, 30 primary-only | https://cityparksfoundation.org/calendar/
+cityparksfoundation.org:
+# score 12 | The Explorers Club | jsonld 17, ics 5, event links 10, dates 69 | osm:club | trial 5 events, 5 primary-only | https://www.explorers.org/calendar-of-events/
+explorers.org:
+# score 12 | Flatbush Development Corporation | jsonld 1, ics 4, event links 4, dates 4 | osm:amenity=community_centre | trial 1 events, 1 primary-only | https://www.fdconline.org/events/
+fdconline.org:
+# score 12 | Flux Factory | jsonld 5, ics 5, event links 3, dates 279 | osm:tourism=gallery | trial 2 events, 2 primary-only | https://www.fluxfactory.org/events/
+fluxfactory.org:
+# score 12 | Oak Ridge | jsonld 2, ics 36, event links 7, dates 73 | osm:amenity=events_venue | trial 1 events, 1 primary-only | https://forestparktrust.org/events/718-hort-helpers-forest-yns8p-2bgle-ewala-fbsjy
+forestparktrust.org:
+# score 12 | NYC LGBT Community Center | jsonld 13, ics 5, event links 4, dates 20 | osm:amenity=community_centre | trial 30 events, 30 primary-only SPOT-CHECK | https://gaycenter.org/calendar/
+gaycenter.org:
+# score 12 | Howl! Happening | jsonld 3, ics 5, event links 2, dates 42 | osm:tourism=gallery | trial 1 events, 1 primary-only | https://www.howlarts.org/events/
+howlarts.org:
+# score 12 | The Kaye Playhouse | jsonld 10, ics 4, event links 3, dates 60 | osm:amenity=theatre | trial 29 events, 29 primary-only | https://www.hunter.cuny.edu/events/
+hunter.cuny.edu:
+# score 12 | Lucid Body House | jsonld 8, ics 5, event links 3, dates 15 | osm:amenity=arts_centre | trial 1 events, 1 primary-only | https://lucidbody.com/events/
+lucidbody.com:
+# score 12 | MoCADA Culture Lab II | jsonld 8, ics 6, event links 4, dates 15 | osm:tourism=gallery | trial 3 events, 3 primary-only | https://mocada.org/events/2026-back-to-school-backpack-and-supplies-giveaway/
+mocada.org:
+# score 12 | Beacon Theater | jsonld 3, ics 3, event links 10, dates 22 | osm:amenity=theatre | trial 1 events, 0 primary-only | https://www.msg.com:443/events-tickets/harry-styles-jamie-xx-madison-square-garden-2026/3B00643505AA82B9
+msg.com:
+# score 12 | EFA Project Space | ics 30, widgets eventbrite+squareup, dates 89 | osm:shop=art | trial 0 events, 0 primary-only | https://www.projectspace-efanyc.org/events
+projectspace-efanyc.org:
+# score 12 | Prospect Park Tennis Center | jsonld 12, ics 1, event links 6, dates 13 | osm:amenity=events_venue, osm:leisure=sports_centre | trial 30 events, 30 primary-only | https://www.prospectpark.org/events/
+prospectpark.org:
+# score 12 | Scandinavia House | jsonld 9, ics 4, event links 7, dates 26 | osm:amenity=community_centre | trial 30 events, 30 primary-only | https://www.scandinaviahouse.org/events/
+scandinaviahouse.org:
+# score 12 | Shambhala Yoga & Dance Center | ics 40, widgets acuity+eventbrite+setmore, event links 2, dates 82 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.shambhalayogadance.com/workshops
+shambhalayogadance.com:
+# score 12 | The Tank | jsonld 2, ics 2, event links 10, dates 225 | osm:amenity=theatre | trial 1 events, 1 primary-only SPOT-CHECK | https://thetanknyc.org/calendar-1/scape
+thetanknyc.org:
+# score 12 | Undercurrent | jsonld 1, ics 1, event links 2, dates 276 | osm:amenity=arts_centre | trial 5 events, 5 primary-only | https://undercurrent.nyc/exhibitions-and-events/2022/9/9/becky-brown-julia-dzwonkoski-kyla-kegler-meet-on-the-ledge
+undercurrent.nyc:
+# score 11.5 | The Boys' Club of New York | jsonld 16, ics 5, event links 3, dates 24 | osm:amenity=community_centre | trial 9 events, 9 primary-only | https://bcny.org/events/
+bcny.org:
+# score 11.5 | The Amph | jsonld 2, ics 1, event links 2, dates 2 | osm:amenity=theatre | trial 2 events, 2 primary-only | https://littleisland.org/events/
+littleisland.org:
+# score 11 | Brooklyn Sluggers | ics 30, widgets mindbody, event links 1, dates 154 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.brooklynsluggers.com/calendar-cms
+brooklynsluggers.com:
+# score 11 | Ishta Yoga | ics 34, widgets mindbody+momence, event links 6, dates 88 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://ishtayoga.com/workshops
+ishtayoga.com:
+# score 11 | SPARŚA | ics 30, widgets eventbrite+squareup, event links 3, dates 82 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://sparsabrooklyn.com/events
+sparsabrooklyn.com:
+# score 10.5 | Tim Morehouse Fencing | jsonld 1, widgets mindbody, event links 1, dates 13 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.timmorehousefencing.com/
+timmorehousefencing.com:
+# score 10 | Centro Español de Queens | ics 30, widgets eventbrite, event links 2, dates 71 | osm:club | trial 0 events, 0 primary-only | https://centroespanoldequeens.org/en/events
+centroespanoldequeens.org:
+# score 10 | Esquina | ics 34, widgets mindbody, event links 6, dates 82 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.esquinabrooklyn.com/workshops-events
+esquinabrooklyn.com:
+# score 10 | Good Time Pilates | ics 18, widgets mindbody, event links 2, dates 42 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.goodtimepilates.com/events
+goodtimepilates.com:
+# score 10 | Riverhead Neighborhood House | ics 177, widgets acuity, event links 2, dates 354 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.riverdaleonline.org/rnhcalendar
+riverdaleonline.org:
+# score 10 | Theresa Byrnes | ics 16, widgets acuity, event links 3, dates 61 | osm:tourism=gallery | trial 0 events, 0 primary-only | http://www.theresabyrnes.com/eventsgr
+theresabyrnes.com:
+# score 10 | Three Jewels | ics 42, widgets momence, event links 5, dates 84 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.threejewels.org/workshops
+threejewels.org:
+# score 9.5 | Bushwick Comedy Club | jsonld 1, widgets eventbrite, dates 1 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.bushwickcomedy.com/event-details/the-book-of-brooks-1-hour-specia-birthday-show-7-00pm-2025-10-19-19-00
+bushwickcomedy.com:
+# score 9.5 | Heights Meditation & Yoga | ics 1, widgets momence, event links 3, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.heightsmeditationyoga.org/events
+heightsmeditationyoga.org:
+# score 9.5 | WP Health Club | jsonld 15, widgets eventbrite, event links 5, dates 9 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.wellnessliving.com/local-events/
+wellnessliving.com:
+# score 8 | 651 ARTS | ics 1, event links 1, dates 20 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://651arts.org/651-events/
+651arts.org:
+# score 8 | Apollo Theater | jsonld 1, event links 1, dates 15 | osm:amenity=theatre | trial 1 events, 1 primary-only | https://www.apollotheater.org/event/apollo-theater-remote-learning-workshops-for-teachers
+apollotheater.org:
+# score 8 | Brooklyn Game Lab | ics 3, dates 11 | osm:club | trial 0 events, 0 primary-only | https://brooklyngamelab.com/holiday-calendar
+brooklyngamelab.com:
+# score 8 | Columbia Products | ics 1, dates 4 | osm:amenity=studio | trial 0 events, 0 primary-only | https://columbiaproducts.com/events-example-heights
+columbiaproducts.com:
+# score 8 | Police Athletic League Wynn Center | ics 7, event links 1, dates 21 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://palnyc.org/events-1
+palnyc.org:
+# score 8 | Quality Services for the Autism Community | ics 1, event links 1, dates 5 | osm:amenity=community_centre | trial 1 events, 1 primary-only | https://www.qsac.com/events/
+qsac.com:
+# score 8 | St. Mark's Comedy Club | jsonld 100, event links 1, dates 10 | osm:amenity=theatre | trial 96 events, 71 primary-only | https://www.stmarkscomedyclub.com/calendar
+stmarkscomedyclub.com:
+# score 8 | The Bell House | jsonld 25, dates 49 | osm:amenity=theatre | trial 25 events, 0 primary-only | https://www.thebellhouseny.com/
+thebellhouseny.com:
+# score 8 | The Painting Center | ics 13, event links 1, dates 52 | osm:tourism=gallery | trial 2 events, 2 primary-only | https://www.thepaintingcenter.org/new-events-1
+thepaintingcenter.org:
+# score 7.5 | Arts on Site | jsonld 1, dates 1 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.artsonsite.org/events-1/dirt
+artsonsite.org:
+# score 7.5 | Hithouse | jsonld 1, event links 1, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.hithouse.com/events-1/box-shop
+hithouse.com:
+# score 7.5 | Brooklyn Community Pride Center | jsonld 1, event links 1, dates 1 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.lgbtbrooklyn.org/event-details/trans-speaking-voice-training-practice-space-workshops-2025-03-13-17-00/form
+lgbtbrooklyn.org:
+# score 7.5 | Orangetheory Fitness | jsonld 1, event links 1, dates 1 | osm:leisure=fitness_centre | trial 1 events, 1 primary-only SPOT-CHECK | https://www.orangetheory.com/en-us/events/hell-week
+orangetheory.com:
+# score 7.5 | Spoke the Hub | ics 1, event links 1, dates 1 | osm:amenity=arts_centre | trial 4 events, 4 primary-only | https://spokethehub.org/other-events-projects/
+spokethehub.org:
+# score 7 | 501 Union | jsonld 3, event links 1 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://www.501union.com/corporate-events
+501union.com:
+# score 7 | AM:PM Gallery | ics 13, event links 2, dates 22 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://ampmgallery.com/events
+ampmgallery.com:
+# score 7 | Brooklyn Brazilan Jiu-Jitsu | ics 1, event links 1, dates 6 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://brooklynbjj.com/events/
+brooklynbjj.com:
+# score 7 | Delacorte Theater | jsonld 1, event links 3, dates 7 | osm:amenity=theatre, osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.centralparknyc.org/activities/events/central-park-farm-stand
+centralparknyc.org:
+# score 7 | Daya | ics 36, event links 4, dates 75 | osm:leisure=fitness_centre | trial 1 events, 1 primary-only | https://www.dayayogastudio.com/events-2-1
+dayayogastudio.com:
+# score 7 | Eastville Comedy Club & Bar | jsonld 81, event links 10, dates 77 | osm:amenity=theatre | trial 48 events, 47 primary-only | https://www.eastvillecomedy.com/calendar
+eastvillecomedy.com:
+# score 7 | Golden Drum | ics 47, event links 10, dates 99 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.goldendrum.org/calendar-1
+goldendrum.org:
+# score 7 | Little Shop of Crafts | ics 1, event links 1 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://littleshopny.com/classes/
+littleshopny.com:
+# score 7 | Metropolitan Rod and Gun Club | ics 1 | osm:club | trial 16 events, 16 primary-only SPOT-CHECK | https://metrorgc.org/greater-new-york-pistol-league-events/
+metrorgc.org:
+# score 7 | New York Comedy Club | jsonld 246, event links 10, dates 421 | osm:amenity=theatre | trial 100 events, 100 primary-only | https://newyorkcomedyclub.com/calendar
+newyorkcomedyclub.com:
+# score 7 | New York City Center | jsonld 5, event links 10, dates 21 | osm:amenity=theatre | trial 4 events, 4 primary-only | https://www.nycitycenter.org/events/2026-2027-ndt2
+nycitycenter.org:
+# score 7 | Park Slope Performing Arts | ics 9, event links 4, dates 41 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.parkslopeperformingarts.com/special-events
+parkslopeperformingarts.com:
+# score 7 | Romanian Cultural Center | jsonld 1, event links 3, dates 4 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.rciusa.info/events/fjord-the-pictures
+rciusa.info:
+# score 7 | Roulette | widgets eventbrite+squareup, event links 1, dates 10 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://roulette.org/calendar/
+roulette.org:
+# score 7 | Salsa Salsa Dance Studio | jsonld 2, event links 5, dates 5 | osm:leisure=dance | trial 1 events, 1 primary-only | https://www.salsasalsadancestudio.com/events-1/bailamos-juntos-2026-10-09-21-30
+salsasalsadancestudio.com:
+# score 7 | Secret Theatre | ics 7, event links 2, dates 48 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.secrettheatre.com/shows-events
+secrettheatre.com:
+# score 7 | Shotojuku | ics 1, event links 2, dates 33 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://shotojuku.com/schedule/
+shotojuku.com:
+# score 7 | Starr Bar | ics 44, event links 2, dates 135 | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.starrbar.com/events
+starrbar.com:
+# score 7 | Still Life | jsonld 3, event links 2, dates 6 | osm:craft | trial 0 events, 0 primary-only | https://www.stilllifecafe.com/potteryclasses
+stilllifecafe.com:
+# score 7 | Martin E. Segal Theatre Center | jsonld 1, event links 5, dates 3 | osm:amenity=theatre | trial 1 events, 1 primary-only | https://www.thesegalcenter.org/event-details/the-robert-wilson-yearbook-launch-1
+thesegalcenter.org:
+# score 7 | The Tiny Cupboard | jsonld 21, event links 1 | osm:amenity=theatre | trial 14 events, 14 primary-only | https://www.thetinycupboard.com/
+thetinycupboard.com:
+# score 7 | UnionDocs Center for Documentary Art | ics 1, event links 2, dates 23 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://uniondocs.org/
+uniondocs.org:
+# score 7 | Yoga Sole | ics 30, event links 3, dates 62 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://yogasole.com/events
+yogasole.com:
+# score 6.5 | The Urbane Arts Club | widgets calendly+eventbrite, event links 1, dates 7 | osm:club | trial 0 events, 0 primary-only | https://www.urbanebrooklyn.com/upcoming-events
+urbanebrooklyn.com:
+# score 6 | Affirmation Arts | widgets eventbrite, event links 1, dates 83 | osm:amenity=events_venue | trial 0 events, 0 primary-only | http://www.affirmationarts.com/events
+affirmationarts.com:
+# score 6 | Bolé Road Textiles | widgets acuity+eventbrite, event links 2, dates 45 | osm:shop=craft | trial 0 events, 0 primary-only | https://boleroadtextiles.com/pages/events
+boleroadtextiles.com:
+# score 6 | Inspira | widgets eventbrite+mindbody, event links 4, dates 6 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://brooklynphysicaltherapy.com/events/
+brooklynphysicaltherapy.com:
+# score 6 | Cherry Lane Theatre | jsonld 1 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://cherrylanetheatre.org/shows/booktalk
+cherrylanetheatre.org:
+# score 6 | Crossfit 718 | widgets wodify, event links 1, dates 36 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://crossfit718.com/community/events
+crossfit718.com:
+# score 6 | Curated Momentum | ics 1 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://curatedmomentum.com/events/
+curatedmomentum.com:
+# score 6 | Ethan Cohen Gallery | widgets acuity, event links 1, dates 64 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.ecfa.com/events/
+ecfa.com:
+# score 6 | Happy Cleaners | widgets acuity, event links 1, dates 12 | osm:craft | trial 0 events, 0 primary-only | https://www.happycleaners.com/
+happycleaners.com:
+# score 6 | HERE Arts Center | ics 1, event links 1 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://here.org/events/
+here.org:
+# score 6 | Homage Skateboard Academy | widgets mindbody+squareup, event links 1 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://homageskateboardacademy.com/group-skateboard-classes/
+homageskateboardacademy.com:
+# score 6 | Let's Dress Up | widgets bookeo, event links 1, dates 5 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://letsdressupnyc.com/special-events/
+letsdressupnyc.com:
+# score 6 | New York Live Arts | widgets squareup, dates 9 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://newyorklivearts.org/
+newyorklivearts.org:
+# score 6 | Oceana Theater | widgets eventbrite, event links 1, dates 5 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://oceanatheater.com/
+oceanatheater.com:
+# score 6 | The Painted Pot | widgets acuity+squareup, event links 5, dates 4 | osm:craft | trial 0 events, 0 primary-only | https://www.paintedpot.com/
+paintedpot.com:
+# score 6 | The Robert Blackburn Printmaking Workshop (RBPMW) | widgets acuity+squareup, event links 2, dates 228 | osm:amenity=arts_centre | trial 10 events, 10 primary-only SPOT-CHECK | https://www.rbpmw-efanyc.org/events
+rbpmw-efanyc.org:
+# score 6 | Stand4 Gallery and Community Center | widgets squareup, dates 5 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://stand4gallery.org/special-spring-events/
+stand4gallery.org:
+# score 6 | Sunshine Laundromat & Pinball | ics 1, dates 25 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://sunshinelaundromat.com/
+sunshinelaundromat.com:
+# score 6 | The Shala Yoga House | widgets mindbody+momence, event links 2, dates 11 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://theshala.com/
+theshala.com:
+# score 6 | Tone House | widgets mindbody, event links 1, dates 7 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://tonehouse.com/schedule/
+tonehouse.com:
+# score 6 | Vital Strength | widgets acuity+classpass, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://vitalstrengthnyc.com/booking
+vitalstrengthnyc.com:
+# score 6 | Wang Chen Table Tennis Club | widgets squareup, event links 1, dates 3 | osm:club | trial 0 events, 0 primary-only | https://www.wangchenttc.com/
+wangchenttc.com:
+# score 6 | Zero G Brazilian Jiu-jitsu | jsonld 101, event links 1 | osm:leisure=sports_centre | trial 95 events, 95 primary-only | https://zerogbjj.com/
+zerogbjj.com:
+# score 5.5 | Asylum NYC | widgets squareup, event links 1, dates 6 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://asylumnyc.com/team-events-nyc/
+asylumnyc.com:
+# score 5.5 | Company XIV | widgets eventbrite, dates 21 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://companyxiv.com/special-events/
+companyxiv.com:
+# score 5.5 | Eleventh Hour Art | widgets eventbrite, event links 1, dates 2 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.eleventhhourart.com/events
+eleventhhourart.com:
+# score 5.5 | Harvestworks | widgets squareup, event links 1, dates 3 | osm:amenity=studio | trial 0 events, 0 primary-only | https://www.harvestworks.org/events/
+harvestworks.org:
+# score 5.5 | LoftLinks | widgets mindbody, event links 1, dates 2 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://loftlinks.com/
+loftlinks.com:
+# score 5.5 | Outpost Artists Resources | ics 1, dates 2 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.outpostartistsresources.org/
+outpostartistsresources.org:
+# score 5.5 | Pilates on Ludlow | widgets momence, event links 1, dates 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://pilatesonludlow.com/class-schedule
+pilatesonludlow.com:
+# score 5.5 | Richmond County Fencing Center | widgets pike13, event links 1, dates 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://rcfencingcenter.com/schedule/
+rcfencingcenter.com:
+# score 5.5 | Yeh Art Gallary | widgets eventbrite, event links 1, dates 2 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://sjuartgallery.org/Book-Launch-for-Gracias-A-Dios-The-Art-of-the-Cevallos-Brothers
+sjuartgallery.org:
+# score 5.5 | Strong Rope Brewery | widgets squareup, event links 1, dates 60 | osm:craft | trial 0 events, 0 primary-only | https://www.strongropebrewery.com/events
+strongropebrewery.com:
+# score 5.5 | VITAL Climbing Gym | widgets mindbody, dates 1 | osm:leisure=fitness_centre, osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.vitalclimbinggym.com/wh-ues-events
+vitalclimbinggym.com:
+# score 5 | 14th Street Y – Sports Center | widgets tickettailor, event links 6, dates 45 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.14streety.org/jewish-life/downtown-jewish-life-events/
+14streety.org:
+# score 5 | Abhaya Yoga | widgets mindbody, event links 3, dates 5 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://abhayayoga.com/
+abhayayoga.com:
+# score 5 | Ammazzacaffè | widgets squareup, event links 1 | osm:craft | trial 0 events, 0 primary-only | https://ammazzacaffe.nyc/events
+ammazzacaffe.nyc:
+# score 5 | Antun’s | widgets eventbrite | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://www.antuns.com/cakebook/
+antuns.com:
+# score 5 | Brooklyn Art Haus | widgets eventbrite, event links 1, dates 3 | osm:amenity=theatre | trial 1 events, 1 primary-only | https://bkarthaus.com/
+bkarthaus.com:
+# score 5 | BRIC | widgets fareharbor, event links 10, dates 6 | osm:amenity=studio | trial 0 events, 0 primary-only | https://bricartsmedia.org/events/
+bricartsmedia.org:
+# score 5 | Brooklyn Born Pilates | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.brooklynbornpilates.com/book-online
+brooklynbornpilates.com:
+# score 5 | Clayworks on Columbia | widgets acuity, event links 4, dates 10 | osm:craft | trial 0 events, 0 primary-only | https://www.clayworksoncolumbia.org/2026-registration-class-schedule
+clayworksoncolumbia.org:
+# score 5 | Conbody | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://conbody.com/schedule/
+conbody.com:
+# score 5 | Culture Lab LIC | widgets eventbrite, event links 3, dates 39 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.culturelablic.org/
+culturelablic.org:
+# score 5 | Dancer's Den NYC | widgets squareup, event links 1 | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.dancersdennyc.com/book-online
+dancersdennyc.com:
+# score 5 | Devilfish Athletics | widgets acuity | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.devilfishathletics.com/book-intro
+devilfishathletics.com:
+# score 5 | Fitbody Nation NYC | widgets glofox, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.fitbodynationnyc.com/schedule-1
+fitbodynationnyc.com:
+# score 5 | 5 Iron Golf | widgets eventbrite+mindbody, event links 2 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://fiveirongolf.com/events
+fiveirongolf.com:
+# score 5 | Flushing Town Hall | widgets eventbrite, event links 5, dates 54 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.flushingtownhall.org/events
+flushingtownhall.org:
+# score 5 | Form Fitness | widgets zenplanner, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.formfitnessbk.com/classes
+formfitnessbk.com:
+# score 5 | Forte | widgets calendly+mindbody, event links 4 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://fortelabnyc.com/group-classes/
+fortelabnyc.com:
+# score 5 | Hungarian House of New York | widgets tickettailor, event links 3, dates 19 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.hungarianhouse.org/copy-of-pastevents
+hungarianhouse.org:
+# score 5 | Ideal Glass Studios | widgets eventbrite | osm:amenity=studio | trial 0 events, 0 primary-only | https://idealglass.org/past-events
+idealglass.org:
+# score 5 | JMR | widgets setmore, event links 1 | osm:amenity=studio | trial 0 events, 0 primary-only | https://www.jmrny.com/
+jmrny.com:
+# score 5 | Karma Gallery | widgets eventbrite, event links 2, dates 10 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://karmakarma.org/2026/09/20/book-launch-reading-yvonne-jacquette-aerial-vol-ii-wednesday-september-23-6-pm/
+karmakarma.org:
+# score 5 | Le Studio NYC | widgets bookeo, event links 1 | osm:craft | trial 0 events, 0 primary-only | https://www.lestudionyc.com/book-now
+lestudionyc.com:
+# score 5 | Le Poisson Rouge | widgets eventbrite, event links 10, dates 14 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://lpr.com/
+lpr.com:
+# score 5 | Martha Graham Center | widgets squareup, event links 2, dates 21 | osm:amenity=studio | trial 0 events, 0 primary-only | https://marthagraham.org/events/
+marthagraham.org:
+# score 5 | MoMA PS1 | widgets eventbrite, event links 4, dates 6 | osm:amenity=arts_centre | trial 2 events, 2 primary-only | https://www.momaps1.org/en/calendar
+momaps1.org:
+# score 5 | NARS Foundation | widgets eventbrite, event links 9, dates 22 | osm:amenity=arts_centre | trial 2 events, 2 primary-only | https://www.narsfoundation.org/
+narsfoundation.org:
+# score 5 | New York Empire Baseball | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://newyorkempirebaseball.org/parties-events/
+newyorkempirebaseball.org:
+# score 5 | Nicely Fit Co | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.nicelyfitco.com/schedule
+nicelyfitco.com:
+# score 5 | The Drawing Room | widgets momence, event links 6, dates 20 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.nycdrawingroom.com/
+nycdrawingroom.com:
+# score 5 | New York Theatre Workshop | widgets eventbrite, event links 2, dates 24 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.nytw.org/
+nytw.org:
+# score 5 | Ohm Center | widgets momence, event links 10, dates 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://ohmcenter.com/training-courses
+ohmcenter.com:
+# score 5 | Ops | widgets squareup | osm:craft | trial 0 events, 0 primary-only | https://www.opsbk.com/private-events
+opsbk.com:
+# score 5 | Ovington Pottery | widgets acuity, event links 5, dates 9 | osm:craft | trial 0 events, 0 primary-only | https://www.ovingtonpottery.com/weekly-classes-1
+ovingtonpottery.com:
+# score 5 | Park Fitness Gym | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.parkfitnessgym.com/outdoorclasses
+parkfitnessgym.com:
+# score 5 | I Love My Life Center | widgets eventbrite, event links 1, dates 6 | osm:amenity=community_centre | trial 16 events, 16 primary-only | https://www.peaceisalifestyle.com/
+peaceisalifestyle.com:
+# score 5 | The Pilates Garage | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.pilatesgarage.com/classes
+pilatesgarage.com:
+# score 5 | Pilates Habitat | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.pilateshabitat.com/schedule
+pilateshabitat.com:
+# score 5 | Portraits USA | widgets acuity, event links 1 | osm:craft | trial 0 events, 0 primary-only | https://www.portraitsusainc.com/schedule-your-portrait-session
+portraitsusainc.com:
+# score 5 | Recess | widgets eventbrite, event links 4, dates 8 | osm:tourism=gallery | trial 2 events, 2 primary-only | https://www.recessart.org/
+recessart.org:
+# score 5 | Sagoya Yoga | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.sagoyayoga.com/bk-class-schedule
+sagoyayoga.com:
+# score 5 | St. Marks Yoga | widgets glofox, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.stmarksyoga.com/schedule-12
+stmarksyoga.com:
+# score 5 | Terrace Fitness | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.terracefit.com/class-schedule
+terracefit.com:
+# score 5 | The Floor | widgets mindbody, event links 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.theflooronatlantic.com/events
+theflooronatlantic.com:
+# score 5 | The Stand | widgets squareup, event links 1, dates 29 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://thestandnyc.com/
+thestandnyc.com:
+# score 5 | Violet Hour Pilates | widgets mindbody, event links 3, dates 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.violethourpilates.com/events
+violethourpilates.com:
+# score 5 | Wild East Brewing Company | widgets eventbrite, event links 2, dates 16 | osm:craft | trial 0 events, 0 primary-only | https://www.wildeastbrewing.com/
+wildeastbrewing.com:
+# score 5 | Yogis & Yoginis | widgets mindbody, event links 3, dates 7 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://yogisandyoginis.com/events/
+yogisandyoginis.com:
+# score 4.5 | Bodycraft Pilates | widgets mindbody, event links 2, dates 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://bodycraftstudio.com/workshops-and-offerings/
+bodycraftstudio.com:
+# score 4.5 | BravinLee Gallery | widgets eventbrite, event links 2, dates 1 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.bravinlee.com/events/
+bravinlee.com:
+# score 4.5 | Craftsman Ave | widgets fareharbor, event links 10, dates 1 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://craftsmanave.com/events-calendar/
+craftsmanave.com:
+# score 4.5 | e-flux | widgets eventbrite, event links 10, dates 2 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.e-flux.com/events
+e-flux.com:
+# score 4.5 | Eataly | widgets eventbrite, event links 10, dates 1 | osm:craft | trial 0 events, 0 primary-only | https://www.eataly.com/us_en/classes-and-events/boston
+eataly.com:
+# score 4.5 | Fierce Grace | widgets mindbody, event links 3, dates 14 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.fiercegrace.com/blog/type/events
+fiercegrace.com:
+# score 4.5 | Gagosian | widgets eventbrite, event links 1, dates 2 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://gagosian.com/news/2026/09/02/valentina-castellani-and-tobias-meyer-on-trading-beauty-rizzoli-new-york-talk-and-book-signing/
+gagosian.com:
+# score 4.5 | Goddard Riverside Older Adult Center | widgets eventbrite, event links 4, dates 5 | osm:amenity=community_centre | trial 2 events, 2 primary-only | https://goddard.org/programs/strengthening-families/communityarts/events/
+goddard.org:
+# score 4.5 | Good Day Pilates Studio | widgets mindbody, event links 2, dates 13 | osm:leisure=fitness_centre | trial 4 events, 4 primary-only | https://www.gooddaypilates.com/book
+gooddaypilates.com:
+# score 4.5 | Gotham Archery | widgets fareharbor, event links 9, dates 1 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.got-archery.com/archery-party-events-in-nyc/
+got-archery.com:
+# score 4.5 | Greek American Institute | widgets eventbrite, event links 3, dates 1 | osm:club | trial 0 events, 0 primary-only | https://www.greekamericaninstitute.org/events
+greekamericaninstitute.org:
+# score 4.5 | Hey Clay | widgets calendly, event links 2, dates 2 | osm:craft | trial 0 events, 0 primary-only | https://heyclay.studio/
+heyclay.studio:
+# score 4.5 | Hot Fit NYC | widgets mindbody, event links 3, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.hotfitnyc.com/class-schedule/
+hotfitnyc.com:
+# score 4.5 | Hot Yoga | widgets mindbody, event links 2, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.hotyogarockawaybeach.com/classes.htm
+hotyogarockawaybeach.com:
+# score 4.5 | Iyengar Yoga Institute of New York | widgets mindbody, event links 3, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.iyengarnyc.org/association-institutes/workshops-series-and-events
+iyengarnyc.org:
+# score 4.5 | Jaya Yoga East | widgets mindbody, event links 2, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.jayayogacenter.com/
+jayayogacenter.com:
+# score 4.5 | Jamaica Center for Arts & Learning | widgets eventbrite, event links 3, dates 5 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://jcal.org/
+jcal.org:
+# score 4.5 | Mark Morris Dance Center | widgets mindbody, event links 7, dates 1 | osm:amenity=theatre | trial 1 events, 1 primary-only | https://markmorrisdancegroup.org/adult-class-schedule/
+markmorrisdancegroup.org:
+# score 4.5 | National Arts Club | widgets eventbrite, event links 1, dates 2 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.nacnyc.org/
+nacnyc.org:
+# score 4.5 | New Collectors Gallery | widgets eventbrite, event links 1, dates 1 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.newcollectorsgallery.com/events
+newcollectorsgallery.com:
+# score 4.5 | Pioneer Works | widgets eventbrite, event links 1, dates 6 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://pioneerworks.org/calendar
+pioneerworks.org:
+# score 4.5 | Real Pilates | widgets momence, event links 3, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.realpilatesnyc.com/events
+realpilatesnyc.com:
+# score 4.5 | Rikud Movement Studio | widgets eventbrite, event links 2, dates 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.rikudstudio.com/events-1
+rikudstudio.com:
+# score 4.5 | Sisters Uptown Bookstore | widgets eventbrite+squareup, dates 1 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.sistersuptownbookstore.com/
+sistersuptownbookstore.com:
+# score 4.5 | Studio Maya | widgets mindbody, event links 4, dates 1 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.studiomaya.com/classes-1
+studiomaya.com:
+# score 4.5 | Westside Pilates | widgets mindbody, event links 2, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.westsidepilatesnyc.com/group-classes-upper-west
+westsidepilatesnyc.com:
+# score 4.5 | Yo Bk | widgets mindbody, event links 2, dates 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.yo-bk.com/
+yo-bk.com:
+# score 4 | AbunDance | widgets mindbody, event links 2 | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.abundancearts.org/schedule
+abundancearts.org:
+# score 4 | Access Theater | widgets eventbrite | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.accesstheater.com/
+accesstheater.com:
+# score 4 | Aerial Arts NYC | widgets mindbody, event links 9 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.aerialartsnyc.com/book-classes-rentals/weekly-class-schedule/
+aerialartsnyc.com:
+# score 4 | And Yoga | widgets mindbody, event links 4 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://andyogastudios.com/onlineclasses
+andyogastudios.com:
+# score 4 | Annex Pilates | widgets mindbody, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.annexpilates.com/classes
+annexpilates.com:
+# score 4 | Astoria Woodworking Collective | widgets acuity, event links 3 | osm:craft | trial 0 events, 0 primary-only | https://www.astoriawoodworkers.org/schedule-shop-time
+astoriawoodworkers.org:
+# score 4 | bitforms gallery | widgets squareup, dates 16 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.bitforms.art/
+bitforms.art:
+# score 4 | Brooklyn Winery | widgets fareharbor, event links 9 | osm:craft | trial 0 events, 0 primary-only | https://www.bkwinery.com/book-now/
+bkwinery.com:
+# score 4 | Bogart House | widgets calendly, event links 4 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://bogarthouse.com/schedule-a-call/
+bogarthouse.com:
+# score 4 | Brooklyn Flow | widgets mindbody, event links 5 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://brooklynflow.com/natalevents
+brooklynflow.com:
+# score 4 | Bunna Cafe | widgets squareup, event links 1 | osm:craft | trial 0 events, 0 primary-only | https://www.bunnaethiopia.net/music-and-events
+bunnaethiopia.net:
+# score 4 | Comedy Cellar | widgets eventbrite, dates 6 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.comedycellar.com/
+comedycellar.com:
+# score 4 | CRGE | widgets acuity | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.couragestrongnyc.com/book-online
+couragestrongnyc.com:
+# score 4 | The Craft Studio | widgets squareup, event links 2 | osm:shop=craft | trial 0 events, 0 primary-only | https://www.craftstudionyc.com/camps-events
+craftstudionyc.com:
+# score 4 | Crossfit South Brooklyn | widgets zenplanner, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://crossfitsouthbrooklyn.com/events/
+crossfitsouthbrooklyn.com:
+# score 4 | CrossFit Union Square | widgets wodify, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.crossfitunionsquare.com/cfus-standard
+crossfitunionsquare.com:
+# score 4 | Dan & John's Wings | widgets eventbrite+squareup | osm:craft | trial 0 events, 0 primary-only | https://danandjohns.com/
+danandjohns.com:
+# score 4 | Dou Yoga | widgets momence, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.dou-yoga.com/schedule
+dou-yoga.com:
+# score 4 | Elite Barbell NYC | widgets acuity, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://elitebarbellnyc.com/services-group-events-retreat-1
+elitebarbellnyc.com:
+# score 4 | Elite Skills Basketball Club | widgets mindbody, dates 7 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.eliteskills.org/
+eliteskills.org:
+# score 4 | Enso Pilates | widgets mindbody, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.ensopilatesnyc.com/book-group-class
+ensopilatesnyc.com:
+# score 4 | Flow Pilates | widgets mindbody, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://flowpilatesny.com/mat-classes/
+flowpilatesny.com:
+# score 4 | Gaia Nomaya | widgets mindbody, event links 2 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.gaianomaya.com/classes
+gaianomaya.com:
+# score 4 | Harlem Pilates | widgets momence, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.harlempilates.com/classes
+harlempilates.com:
+# score 4 | HotYoga4You | widgets mindbody, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.hotyogaregopark.com/book-a-class
+hotyogaregopark.com:
+# score 4 | Jennifer Brilliant Yoga | widgets acuity, event links 5 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://jenniferbrilliant.com/workshops
+jenniferbrilliant.com:
+# score 4 | Krav Maga Experts | widgets momence, event links 7 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.kravmagaexperts.com/events/
+kravmagaexperts.com:
+# score 4 | Maison May Dekalb | widgets acuity, event links 5 | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://maison-may.com/retreats-workshops/
+maison-may.com:
+# score 4 | Manolo Costa | widgets acuity, event links 3 | osm:craft | trial 0 events, 0 primary-only | https://www.manolocosta.com/book-an-appointment
+manolocosta.com:
+# score 4 | New Vibe Yoga | widgets momence | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.newvibeyoga.com/livestream
+newvibeyoga.com:
+# score 4 | PingPod | widgets squareup, event links 4 | osm:club | trial 0 events, 0 primary-only | https://pingpod.com/private-events/
+pingpod.com:
+# score 4 | PMT House of Dance | widgets mindbody, event links 3 | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.pmthouseofdance.com/general-classes
+pmthouseofdance.com:
+# score 4 | PopPhysique | widgets mindbody, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://popphysique.com/buy-classes
+popphysique.com:
+# score 4 | Practice | widgets squareup, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.practiceyogabrooklyn.com/workshops-main-page
+practiceyogabrooklyn.com:
+# score 4 | QBK Sports | widgets eventbrite, event links 5 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.qbksports.com/youth-beach-volleyball-classes
+qbksports.com:
+# score 4 | Sacred Space Astoria | widgets mindbody, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.sacredspaceastoria.com/events
+sacredspaceastoria.com:
+# score 4 | SingleCut Beersmiths | widgets squareup, event links 2 | osm:craft | trial 0 events, 0 primary-only | https://www.singlecut.com/tap-room-events
+singlecut.com:
+# score 4 | Solid Gold Yogi | widgets momence, event links 4 | osm:amenity=arts_centre, osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.solidgoldyogi.com/scapegrace-events
+solidgoldyogi.com:
+# score 4 | StoryCorps | widgets acuity | osm:amenity=studio | trial 0 events, 0 primary-only | https://storycorps.org/discover/brightness-in-black/events/
+storycorps.org:
+# score 4 | Streamline Pilates | widgets mindbody, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.streamlinepilates.com/group-class-schedule/
+streamlinepilates.com:
+# score 4 | Strength Society | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.strengthsocietynyc.com/book-personal-training-30
+strengthsocietynyc.com:
+# score 4 | Fairway Studios | widgets acuity, event links 2 | osm:craft | trial 0 events, 0 primary-only | http://www.studiofairway.com/book
+studiofairway.com:
+# score 4 | The Cutting Room | widgets tickettailor, event links 4 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://thecuttingroomnyc.com/
+thecuttingroomnyc.com:
+# score 4 | The Figure Studio | widgets mindbody, event links 1 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.thefigurestudio.com/classes
+thefigurestudio.com:
+# score 4 | The Lot Radio | widgets eventbrite, event links 2 | osm:amenity=studio | trial 0 events, 0 primary-only | https://www.thelotradio.com/events
+thelotradio.com:
+# score 4 | Threes Brewing | widgets squareup, event links 2 | osm:craft | trial 0 events, 0 primary-only | https://threesbrewing.com/
+threesbrewing.com:
+# score 4 | TS Fitness | widgets mindbody, event links 2 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://tsfitnessnyc.com/schedule
+tsfitnessnyc.com:
+# score 4 | The Uncommons | widgets squareup, event links 1 | osm:club | trial 0 events, 0 primary-only | https://uncommonsnyc.com/parties-and-events/
+uncommonsnyc.com:
+# score 4 | UpDog Pilates | widgets mindbody, event links 3 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.updognyc.com/classes
+updognyc.com:
+# score 4 | Willoughby General | widgets squareup | osm:craft | trial 0 events, 0 primary-only | https://www.willoughbygeneral.com/product/swedish-dish-cloth-tuc-x-bookhou-kliin/111
+willoughbygeneral.com:
+# score 4 | Yoga Box | widgets mindbody, event links 10 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.yogabox.com/classes/
+yogabox.com:
+# score 3.5 | MARCH | widgets squareup, dates 1 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.marchgallery.org/
+marchgallery.org:
+# score 3 | 303 Gallery | dates 7 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.303gallery.com/news/c/events
+303gallery.com:
+# score 3 | 532 Gallery Thomas Jaeckel | dates 35 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.532gallery.com/events/
+532gallery.com:
+# score 3 | a83 | widgets squareup | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.a83.site/
+a83.site:
+# score 3 | Albertz Benda Gallery | dates 18 | osm:tourism=gallery | trial 2 events, 2 primary-only | https://www.albertzbenda.com/
+albertzbenda.com:
+# score 3 | Alexander Gray Associates Gallery | dates 179 | osm:tourism=gallery | trial 1 events, 1 primary-only | https://www.alexandergray.com/events/
+alexandergray.com:
+# score 3 | Baby Cobra Yoga (Bushwick) | widgets tickettailor | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://babycobrayoga.com/
+babycobrayoga.com:
+# score 3 | Bembe | widgets eventbrite | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.bembe.us/
+bembe.us:
+# score 3 | Brooklyn Lifestyle Athletic Club | dates 6 | osm:club | trial 1 events, 1 primary-only | https://bklanyc.com/
+bklanyc.com:
+# score 3 | Classic Stage Company | event links 1, dates 5 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://www.classicstage.org/
+classicstage.org:
+# score 3 | Colson Patisserie | widgets squareup | osm:craft | trial 0 events, 0 primary-only | https://www.colsonpastries.com/
+colsonpastries.com:
+# score 3 | Cristin Tierney | dates 38 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.cristintierney.com/events/
+cristintierney.com:
+# score 3 | CrossFit | widgets wodify | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://crossfiteastriver.com/
+crossfiteastriver.com:
+# score 3 | Crossing Art | dates 27 | osm:tourism=gallery | trial 1 events, 1 primary-only | https://crossingart.com/events
+crossingart.com:
+# score 3 | Cyclebar | dates 53 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.cyclebar.com/blog/curealz-cyclegives-ride-schedule
+cyclebar.com:
+# score 3 | Diner | widgets squareup | osm:craft | trial 0 events, 0 primary-only | https://www.dinernyc.com/
+dinernyc.com:
+# score 3 | The Elizabeth Foundation for the Arts | dates 31 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.efanyc.org/
+efanyc.org:
+# score 3 | New York Fencing Academy - Brooklyn | event links 1, dates 4 | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://fencenyfa.com/
+fencenyfa.com:
+# score 3 | Hales Gallery | dates 10 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://halesgallery.com/
+halesgallery.com:
+# score 3 | Harper's Chelsea | dates 4 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.harpersgallery.com/news/the-critics-notebook
+harpersgallery.com:
+# score 3 | Hashimoto Contemporary | dates 12 | osm:tourism=gallery | trial 1 events, 1 primary-only | https://www.hashimotocontemporary.com/
+hashimotocontemporary.com:
+# score 3 | Hesse Flatow Gallery | event links 1, dates 77 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://hesseflatow.com/events/
+hesseflatow.com:
+# score 3 | House of Glory | widgets tickettailor | osm:club | trial 0 events, 0 primary-only | https://www.hogwrestling.net/
+hogwrestling.net:
+# score 3 | Hudson Guild Theatre | event links 1, dates 7 | osm:amenity=community_centre, osm:amenity=theatre | trial 0 events, 0 primary-only | https://hudsonguild.org/events
+hudsonguild.org:
+# score 3 | International Studio & Curatorial Program | event links 1, dates 6 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://iscp-nyc.org/events
+iscp-nyc.org:
+# score 3 | Kings Country Distillery | widgets fareharbor | osm:craft | trial 0 events, 0 primary-only | https://www.kingscountydistillery.com/
+kingscountydistillery.com:
+# score 3 | The Laundromat Project | event links 1, dates 182 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://laundromatproject.org/bulletin/events/
+laundromatproject.org:
+# score 3 | Lehmann Maupin | dates 20 | osm:tourism=gallery | trial 6 events, 6 primary-only | https://www.lehmannmaupin.com/
+lehmannmaupin.com:
+# score 3 | Luhring Augustine Gallery | dates 10 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://luhringaugustine.com/
+luhringaugustine.com:
+# score 3 | Martos Gallery | event links 1, dates 4 | osm:tourism=gallery | trial 3 events, 3 primary-only | https://www.martosgallery.com/events/
+martosgallery.com:
+# score 3 | Masquerade | event links 1, dates 136 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://masqueradenyc.com/
+masqueradenyc.com:
+# score 3 | Mitchell-Innes & Nash Art Gallery | dates 3 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.miandn.com/news/book-signing-for-eddie-martinez-drawings
+miandn.com:
+# score 3 | Microscope Gallery | event links 1, dates 86 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://microscopegallery.com/events/
+microscopegallery.com:
+# score 3 | Marlene Meyerson JCC Manhattan | dates 54 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.mmjccm.org/event/member-mingle-events
+mmjccm.org:
+# score 3 | NuYu Revolution | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.nuyurevolution.com/
+nuyurevolution.com:
+# score 3 | Skirball Center for the Performing Arts | event links 1, dates 16 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://nyuskirball.org/
+nyuskirball.org:
+# score 3 | Ortega y Gasset Projects | event links 1, dates 16 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.oygprojects.com/
+oygprojects.com:
+# score 3 | Pace Gallery | event links 1, dates 22 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.pacegallery.com/events/
+pacegallery.com:
+# score 3 | Paula Cooper Gallery | dates 35 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.paulacoopergallery.com/news/c/events
+paulacoopergallery.com:
+# score 3 | Plant 486 | event links 1, dates 12 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://plant486.com/events/
+plant486.com:
+# score 3 | Power Moves | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.powermovespts.com/
+powermovespts.com:
+# score 3 | PPOW | dates 45 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.ppowgallery.com/news/c/events
+ppowgallery.com:
+# score 3 | Pregones Theater | event links 1, dates 11 | osm:amenity=theatre | trial 1 events, 1 primary-only | https://pregonesprtt.org/events-and-tickets/
+pregonesprtt.org:
+# score 3 | Priority Fitness | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.priorityfitnesstraining.com/
+priorityfitnesstraining.com:
+# score 3 | Ready Golf Club | widgets squareup | osm:leisure=sports_centre | trial 0 events, 0 primary-only | https://www.ready-gc.com/
+ready-gc.com:
+# score 3 | The Red Hook Winery | widgets fareharbor | osm:craft | trial 0 events, 0 primary-only | https://redhookwinery.com/
+redhookwinery.com:
+# score 3 | Residency Unlimited | event links 1, dates 24 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://residencyunlimited.org/workshops/
+residencyunlimited.org:
+# score 3 | Rick Wester Fine Art | dates 5 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.rickwesterfineart.com/
+rickwesterfineart.com:
+# score 3 | Ripley-Grier Flexible Spaces | widgets eventbrite | osm:amenity=arts_centre, osm:amenity=theatre, osm:leisure=dance | trial 0 events, 0 primary-only | https://ripleygrier.com/
+ripleygrier.com:
+# score 3 | Sculpture Center | event links 1, dates 500 | osm:tourism=gallery | trial 1 events, 1 primary-only | https://www.sculpture-center.org/events/
+sculpture-center.org:
+# score 3 | Sculpture Space NYC | event links 1, dates 17 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://www.sculpturespacenyc.com/classes-workshops-blog
+sculpturespacenyc.com:
+# score 3 | SHer Strength | widgets acuity | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.sherstrength.com/
+sherstrength.com:
+# score 3 | Shorefront YM-YWHA | dates 3 | osm:amenity=community_centre | trial 0 events, 0 primary-only | https://www.shorefronty.org/
+shorefronty.org:
+# score 3 | Signature Theatre | event links 1, dates 21 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://signaturetheatre.org/calendar/
+signaturetheatre.org:
+# score 3 | SoulCycle | dates 22 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.soul-cycle.com/instructors/75/Sue/schedule/
+soul-cycle.com:
+# score 3 | Storefront for Art and Architecture | event links 1, dates 5 | osm:amenity=arts_centre | trial 0 events, 0 primary-only | https://storefront.nyc/calendar/
+storefront.nyc:
+# score 3 | StuyFitness on 20th | event links 1, dates 7 | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.stuytown.com/community/guides/nyc-guides/5-fall-events-you-wont-want-to-miss
+stuytown.com:
+# score 3 | Terrace on the Park | widgets eventbrite | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://www.terraceonthepark.com/
+terraceonthepark.com:
+# score 3 | The 8th Floor Gallery | event links 1, dates 53 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.the8thfloor.org/
+the8thfloor.org:
+# score 3 | Theater for the New City | dates 8 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://theaterforthenewcity.net/
+theaterforthenewcity.net:
+# score 3 | The Delta | widgets squareup | osm:amenity=events_venue | trial 0 events, 0 primary-only | https://www.thedelta.co/
+thedelta.co:
+# score 3 | The Test Brewery | widgets squareup | osm:craft | trial 0 events, 0 primary-only | https://www.thetestbrewery.com/
+thetestbrewery.com:
+# score 3 | Verso Books | event links 1, dates 3 | osm:amenity=events_venue | trial 1 events, 1 primary-only | https://www.versobooks.com/
+versobooks.com:
+# score 3 | Very Friendly | event links 1, dates 5 | osm:amenity=studio | trial 0 events, 0 primary-only | https://veryfriendlymusic.com/
+veryfriendlymusic.com:
+# score 3 | Very Personal Training | widgets momence | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.verypersonaltraining.com/
+verypersonaltraining.com:
+# score 3 | Wild Heart Performing Arts Studio | event links 1, dates 12 | osm:leisure=dance | trial 0 events, 0 primary-only | https://www.wildheartpas.com/
+wildheartpas.com:
+# score 3 | WP Theater | dates 3 | osm:amenity=theatre | trial 0 events, 0 primary-only | https://wptheater.org/special-events/
+wptheater.org:
+# score 3 | Wundabar Pilates | widgets mindbody | osm:leisure=fitness_centre | trial 0 events, 0 primary-only | https://www.wundabar.com/
+wundabar.com:
+# score 3 | Yancey Richardson Gallery | dates 16 | osm:tourism=gallery | trial 0 events, 0 primary-only | https://www.yanceyrichardson.com/news/bertien-van-manen-book-signing-and-exhibition-at-yancey-richardson-gallery
+yanceyrichardson.com:
+# score 3 | Yossi Milo Gallery | dates 56 | osm:tourism=gallery | trial 16 events, 16 primary-only | https://yossimilo.com/events/
+yossimilo.com:
+# score 2.5 | American Indian Community House | event links 1, dates 2 | osm:amenity=community_centre
+aich.org:
+# score 2.5 | Antonio Ceriello Electric | dates 2 | osm:craft | https://www.antoniocerielloelectric.com/
+antoniocerielloelectric.com:
+# score 2.5 | Arsenal Contemporary Art | dates 2 | osm:tourism=gallery
+arsenalcontemporary.com:
+# score 2.5 | Arty Goodness | dates 1 | osm:tourism=gallery | https://artygoodness.com/
+artygoodness.com:
+# score 2.5 | Atlantic Theater | dates 15 | osm:amenity=theatre
+atlantictheater.org:
+# score 2.5 | Amazon AWS Loft Co-Working Space | dates 3 | osm:club
+aws.amazon.com:
+# score 2.5 | Brooklyn Fencing Center | event links 1, dates 2 | osm:leisure=sports_centre
+brooklynfencing.com:
+# score 2.5 | Brooklyn Fitness | event links 1, dates 2 | osm:leisure=fitness_centre
+brooklynfitness.nyc:
+# score 2.5 | Brooklyn General Store | event links 1, dates 1 | osm:shop=craft | https://brooklyngeneral.com/
+brooklyngeneral.com:
+# score 2.5 | Brooklyn Martial Arts | dates 1 | osm:leisure=sports_centre | https://brooklynmartialarts.com/
+brooklynmartialarts.com:
+# score 2.5 | Bushwick Print Lab | event links 1, dates 2 | osm:craft
+bushwickprintlab.org:
+# score 2.5 | C24 Gallery | dates 4 | osm:tourism=gallery
+c24gallery.com:
+# score 2.5 | Capitale | event links 1, dates 1 | osm:amenity=events_venue
+capitaleny.com:
+# score 2.5 | Celebrate at Snug Harbor | event links 1, dates 9 | osm:amenity=events_venue
+celebrateatsnugharbor.com:
+# score 2.5 | ChaShaMa | event links 1, dates 102 | osm:tourism=gallery
+chashama.org:
+# score 2.5 | The Chocolate Factory Theater | event links 1, dates 11 | osm:amenity=theatre
+chocolatefactorytheater.org:
+# score 2.5 | Destination Tomorrow | event links 1, dates 1 | osm:amenity=community_centre | https://destinationtomorrow.org/
+destinationtomorrow.org:
+# score 2.5 | Dreamlife Wedding Photos and Videos - USA | dates 3 | osm:craft
+dreamlifewedding.com:
+# score 2.5 | Elizabeth Harris Gallery | event links 1, dates 12 | osm:tourism=gallery
+ehgallery.com:
+# score 2.5 | F45 | dates 2 | osm:leisure=fitness_centre
+f45training.com:
+# score 2.5 | False Flag | dates 2 | osm:tourism=gallery | https://false-flag.org/news/2018/9/17/jasper-johns-vs-brian-ramnarine-at-printed-matters-ny-art-book-fair
+false-flag.org:
+# score 2.5 | Galerie Lelong & Co. | event links 1, dates 45 | osm:tourism=gallery
+galerielelong.com:
+# score 2.5 | Galleria Ca' d'Oro | event links 1, dates 2 | osm:tourism=gallery
+galleriacadoro.com:
+# score 2.5 | Gallery Henoch | dates 6 | osm:tourism=gallery
+galleryhenoch.com:
+# score 2.5 | Grace's Gymnastics | event links 1, dates 45 | osm:leisure=sports_centre
+gracesgymnastics.com:
+# score 2.5 | Gum Studios Stage B | dates 1 | osm:amenity=studio
+gumstudios.nyc:
+# score 2.5 | Gym-Azing | dates 1 | osm:amenity=events_venue | https://gym-azing.com/
+gym-azing.com:
+# score 2.5 | Heights Players | event links 1, dates 3 | osm:amenity=theatre
+heightsplayers.org:
+# score 2.5 | Incredipole | event links 1, dates 6 | osm:leisure=fitness_centre
+incredipole.com:
+# score 2.5 | Susan Inglett Gallery | dates 6 | osm:tourism=gallery
+inglettgallery.com:
+# score 2.5 | Stanley M. Isaacs Neighborhood Center | dates 15 | osm:amenity=community_centre
+isaacscenter.org:
+# score 2.5 | Kasmin Gallery | dates 16 | osm:tourism=gallery
+kasmingallery.com:
+# score 2.5 | Ki Smith Gallery | event links 1, dates 4 | osm:tourism=gallery
+kismithgallery.com:
+# score 2.5 | Lazy Susans Cleaning | event links 1, dates 3 | osm:craft
+lazysusanscleaning.com:
+# score 2.5 | Vivian Beaumont Theater | dates 12 | osm:amenity=theatre
+lct.org:
+# score 2.5 | Life Time | dates 1 | osm:leisure=fitness_centre
+lifetime.life:
+# score 2.5 | Lilac Gallery Ltd. | dates 1 | osm:shop=art
+lilacgallerynyc.com:
+# score 2.5 | Magnet Theater | event links 1, dates 1 | osm:amenity=theatre | https://magnettheater.com/
+magnettheater.com:
+# score 2.5 | MamaSushi | event links 1, dates 6 | osm:craft
+mamasushi.com:
+# score 2.5 | Marianne Boesky Gallery | dates 4 | osm:tourism=gallery
+marianneboeskygallery.com:
+# score 2.5 | Kathryn Markel Fine Arts | dates 13 | osm:tourism=gallery
+markelfinearts.com:
+# score 2.5 | Morgan Lehman Gallery | dates 4 | osm:tourism=gallery
+morganlehmangallery.com:
+# score 2.5 | MotivNY | event links 1, dates 3 | osm:leisure=fitness_centre
+motivny.com:
+# score 2.5 | Nancy Hoffman Gallery | dates 3 | osm:tourism=gallery | https://www.nancyhoffmangallery.com/
+nancyhoffmangallery.com:
+# score 2.5 | Performance Space 122 | dates 1 | osm:amenity=theatre
+performancespacenewyork.org:
+# score 2.5 | Philippe Labaune Gallery | dates 4 | osm:tourism=gallery
+philippelabaune.com:
+# score 2.5 | Pirate.com | event links 1, dates 1 | osm:amenity=studio
+pirate.com:
+# score 2.5 | Playwrights Horizons | event links 1, dates 3 | osm:amenity=theatre
+playwrightshorizons.org:
+# score 2.5 | Ricco/Maresca Gallery | dates 28 | osm:tourism=gallery
+riccomaresca.com:
+# score 2.5 | Stephen Sondheim Theatre | event links 1, dates 5 | osm:amenity=theatre
+roundabouttheatre.org:
+# score 2.5 | Sargent's Daughters | dates 4 | osm:tourism=gallery
+sargentsdaughters.com:
+# score 2.5 | Sixpoint Corporate Office | dates 4 | osm:craft
+sixpoint.com:
+# score 2.5 | Soapbox Gallery | event links 1, dates 54 | osm:tourism=gallery
+soapboxgallery.org:
+# score 2.5 | Social Cues | dates 1 | osm:amenity=events_venue
+socialcues.com:
+# score 2.5 | Squarrel Cafe | event links 1, dates 1 | osm:club | https://squarrelcafe.com/
+squarrelcafe.com:
+# score 2.5 | Stone Street Coffee Company | dates 2 | osm:craft | https://stonestreetcoffee.com/
+stonestreetcoffee.com:
+# score 2.5 | Tanya Bonakdar Gallery | dates 33 | osm:tourism=gallery
+tanyabonakdargallery.com:
+# score 2.5 | The 4th Street Photo Gallery | event links 1, dates 3 | osm:tourism=gallery
+the4thstreetphotogallery.com:
+# score 2.5 | The Glasshouse | event links 1, dates 4 | osm:amenity=events_venue
+theglasshouses.com:
+# score 2.5 | Tina Kim Gallery | dates 25 | osm:tourism=gallery
+tinakimgallery.com:
+# score 2.5 | Woodward Gallery | dates 2 | osm:tourism=gallery
+woodwardgallery.net:
+# score 2 | 24 Hour Fitness | none | osm:leisure=fitness_centre
+24hourfitness.com:
+# score 2 | 9 Bob Note | event links 1 | osm:leisure=dance
+3dollarbillbk.com:
+# score 2 | 440 Gallery | event links 1, dates 26 | osm:tourism=gallery | https://440gallery.com/events
+440gallery.com:
+# score 2 | 47 BJJ Coop | event links 1 | osm:leisure=sports_centre
+47bjjcoop.com:
+# score 2 | - | event links 10, dates 19 | osm:amenity=theatre | https://54below.org/events/lea-salonga-3/
+54below.org:
+# score 2 | 59E59 Theaters | event links 2, dates 343 | osm:amenity=theatre | https://www.59e59.org/shows/calendar-listing/
+59e59.org:
+# score 2 | Abrons Arts Center | event links 2, dates 19 | osm:amenity=arts_centre | https://www.abronsartscenter.org/calendar
+abronsartscenter.org:
+# score 2 | Agora Gallery | event links 1 | osm:tourism=gallery
+agora-gallery.com:
+# score 2 | Ahn's TawKwonDo | event links 1 | osm:leisure=sports_centre
+ahnstkdnyc.com:
+# score 2 | Atlantic Welding Company | event links 1 | osm:craft
+airweld.net:
+# score 2 | Architectural Grille | event links 1 | osm:craft
+archgrille.com:
+# score 2 | Ardon Sweet Science Gym | event links 1, dates 11 | osm:leisure=sports_centre | https://ardonsweetsciencegym.com/
+ardonsweetsciencegym.com:
+# score 2 | A.R.T. New York South Oxford Space | event links 3, dates 24 | osm:amenity=studio | https://art-newyork.org/events/community-forum-fall-2026/
+art-newyork.org:
+# score 2 | Art Lab | event links 10, dates 4 | osm:tourism=gallery | https://artlabsi.com/
+artlabsi.com:
+# score 2 | Artshack Brooklyn | event links 7, dates 3 | osm:craft | https://www.artshackbrooklyn.org/events/events
+artshackbrooklyn.org:
+# score 2 | Ashley Longshore Studio Gallery | event links 1 | osm:tourism=gallery
+ashleylongshore.com:
+# score 2 | Astoria Soundworks | none | osm:amenity=studio
+astoriasoundworks.com:
+# score 2 | BAM Harvey Theater | event links 2, dates 180 | osm:amenity=arts_centre, osm:amenity=events_venue, osm:amenity=music_venue, osm:amenity=theatre, osm:tourism=gallery | https://www.bam.org/memberevents
+bam.org:
+# score 2 | Barry X Ball | event links 1 | osm:craft
+barryxball.com:
+# score 2 | Batallion Studios | event links 1 | osm:amenity=studio
+battalionstudios.com:
+# score 2 | Berry Campbell Gallery | event links 2, dates 23 | osm:tourism=gallery | https://berrycampbell.com/
+berrycampbell.com:
+# score 2 | Black Spectrum Theatre | event links 2, dates 19 | osm:amenity=theatre | https://www.blackspectrum.com/
+blackspectrum.com:
+# score 2 | Bond Craft Studio | event links 6, dates 14 | osm:amenity=arts_centre | https://bondcraftstudio.com/workshops/
+bondcraftstudio.com:
+# score 2 | Boutique Pilates | event links 1 | osm:leisure=fitness_centre
+boutiquepilatesnyc.com:
+# score 2 | Box of Moonlight | none | osm:amenity=events_venue
+boxofmoonlight.nyc:
+# score 2 | Brindamour Studios | none | osm:craft
+brindamourstudios.com:
+# score 2 | Breuckelen Distilling | event links 1 | osm:craft
+brkdistilling.com:
+# score 2 | Brooklyn Acting Lab | event links 1 | osm:amenity=arts_centre
+brooklynactinglab.org:
+# score 2 | Brooklyn Boulders Queensbridge | event links 1 | osm:leisure=sports_centre
+brooklynboulders.com:
+# score 2 | Brooklyn Kung Fu | event links 2, dates 10 | osm:leisure=sports_centre | https://brooklynkungfu.com/
+brooklynkungfu.com:
+# score 2 | Brooklyn Magic Shop | event links 5, dates 12 | osm:amenity=theatre | https://www.brooklynmagicshop.com/magic-calendar
+brooklynmagicshop.com:
+# score 2 | Wayfarers | event links 1 | osm:tourism=gallery
+brooklynwayfarers.org:
+# score 2 | Byklyn Studios | event links 1 | osm:leisure=fitness_centre
+byklyn.com:
+# score 2 | Cabinet Magazine | event links 6, dates 288 | osm:amenity=events_venue | https://www.cabinetmagazine.org/events/
+cabinetmagazine.org:
+# score 2 | Caelum Gallery | event links 1 | osm:tourism=gallery
+caelumgallery.com:
+# score 2 | Cameo Metal Products | event links 1 | osm:craft
+cameometal.com:
+# score 2 | Carter Burden Gallery | dates 9 | osm:tourism=gallery | https://www.carterburdengallery.org/exhibition-events
+carterburdengallery.org:
+# score 2 | Casino Parties LLC Manhattan NY | event links 1 | osm:amenity=events_venue
+casinopartiesllc.com:
+# score 2 | CPR Cell Phone Repair | event links 1 | osm:craft
+cellphonerepair.com:
+# score 2 | Central Rock Gym | event links 1 | osm:leisure=sports_centre
+centralrockgym.com:
+# score 2 | Chelsea Piers | event links 1 | osm:leisure=sports_centre
+chelseapiers.com:
+# score 2 | CKO Kickboxing | none | osm:leisure=fitness_centre
+ckokickboxing.com:
+# score 2 | Classic Car Club | event links 1 | osm:club
+classiccarclubmanhattan.com:
+# score 2 | Cobbler Express | none | osm:craft
+cobblerexpress.com:
+# score 2 | Colonial Rifle & Pistol Club | event links 1, dates 26 | osm:leisure=sports_centre | https://colonialrpc.com/events-calendar/
+colonialrpc.com:
+# score 2 | Core Culture Pilates | event links 1 | osm:leisure=fitness_centre
+coreculturepilates.com:
+# score 2 | Open Door Senior Center | event links 4, dates 4 | osm:amenity=community_centre | https://www.cpc-nyc.org/special-events
+cpc-nyc.org:
+# score 2 | Crossfit Sunset Park | event links 1 | osm:leisure=fitness_centre
+crossfitsunsetpark.com:
+# score 2 | Dance with Miss Rachel | event links 2, dates 5 | osm:leisure=dance | https://www.dancewithmissrachel.com/events.html
+dancewithmissrachel.com:
+# score 2 | David Zwirner | event links 10, dates 24 | osm:tourism=gallery | https://www.davidzwirner.com/events
+davidzwirner.com:
+# score 2 | Davis Center | event links 2, dates 3 | osm:amenity=community_centre | https://daviscenter.centralparknyc.org/calendar
+daviscenter.centralparknyc.org:
+# score 2 | De Buck Gallery | dates 5 | osm:tourism=gallery | https://debuckgallery.com/news/editors-picks-14-events-for-your-art-calendar-this-week-from-all-day-chelsea-openings-to-a-van-gogh-themed-corn-maze
+debuckgallery.com:
+# score 2 | Dia Chelsea | event links 10, dates 57 | osm:tourism=gallery | https://diaart.org/program/calendar
+diaart.org:
+# score 2 | DriveTech Computer Repair | event links 1 | osm:craft
+drivetechpc.com:
+# score 2 | Drom | event links 3, dates 74 | osm:amenity=events_venue | https://dromnyc.com/events/
+dromnyc.com:
+# score 2 | Duane Park | event links 1 | osm:amenity=theatre
+duaneparknyc.com:
+# score 2 | Earthworks Pottery | event links 2, dates 11 | osm:craft | https://earthworksnyc.com/calendar2026
+earthworksnyc.com:
+# score 2 | Elevated Events and Catering | event links 1 | osm:craft
+elevatedeventsny.com:
+# score 2 | EMA Events Venue | none | osm:amenity=events_venue
+emaeventvenue.com:
+# score 2 | MakerEvent Space | event links 1 | osm:amenity=events_venue
+engineering.nyu.edu:
+# score 2 | Equinox | event links 1 | osm:club, osm:leisure=fitness_centre
+equinox.com:
+# score 2 | Evil Twin Brewery | event links 1 | osm:craft
+eviltwin.nyc:
+# score 2 | E-Wood | event links 1 | osm:craft
+ewoodusa.com:
+# score 2 | Finetune Pilates Studio | event links 3, dates 4 | osm:leisure=fitness_centre | https://www.finetunepilates.com/workshops-mentorship/fall-classes-2026/
+finetunepilates.com:
+# score 2 | Fit4Life | event links 1 | osm:leisure=fitness_centre
+fit4lifehowardbeach.com:
+# score 2 | Fitness Gallery Gym | event links 1 | osm:leisure=fitness_centre
+fitnessgalleryny.com:
+# score 2 | Five Boroughs Brewing Co. | none | osm:craft
+fiveboroughs.com:
+# score 2 | Fix and Go NY | event links 1 | osm:craft
+fixandgony.com:
+# score 2 | Fremin Gallery | none | osm:tourism=gallery
+fremingallery.com:
+# score 2 | Fun Island | event links 1 | osm:amenity=events_venue
+funislandplay.com:
+# score 2 | G3 Galleria On Third | event links 1 | osm:shop=art
+galleriaonthird.com:
+# score 2 | Gallery 72 | none | osm:shop=art
+gallery71.com:
+# score 2 | Gasworks | event links 2, dates 7 | osm:craft | https://gasworksnyc.com/pages/after-school-classes-1
+gasworksnyc.com:
+# score 2 | GH on the Park | event links 1 | osm:amenity=events_venue
+ghonthepark.com:
+# score 2 | Good Old Lower East Side | event links 1 | osm:amenity=community_centre
+goles.org:
+# score 2 | Gottscheer Hall | event links 1 | osm:craft
+gottscheerhall.com:
+# score 2 | Green Space | none | osm:leisure=dance
+greenspacestudio.org:
+# score 2 | Grove 34 | event links 1, dates 4 | osm:amenity=theatre | https://grove34.com/classes
+grove34.com:
+# score 2 | Fort Hamilton Community Club | event links 4, dates 15 | osm:amenity=community_centre, osm:leisure=sports_centre | https://hamilton.armymwr.com/calendar
+hamilton.armymwr.com:
+# score 2 | Hidden City | none | osm:craft
+hiddencitynyc.com:
+# score 2 | Hybrid Movement Company | event links 1 | osm:leisure=dance
+hybridmovementcompany.com:
+# score 2 | Intoxx Fitness | none | osm:leisure=fitness_centre
+intoxxfitness.com:
+# score 2 | Inwood Canoe Club | event links 1 | osm:club
+inwoodcanoenyc.org:
+# score 2 | Irish Repertory Theatre | event links 6, dates 7 | osm:amenity=theatre | https://irishrep.org/whats-on/auction
+irishrep.org:
+# score 2 | J-Collabo | event links 4, dates 9 | osm:amenity=community_centre | https://www.j-collabo.org/
+j-collabo.org:
+# score 2 | Joanne Trattoria | event links 1 | osm:craft
+joannenyc.com:
+# score 2 | Kings County Brewers Collective | none | osm:craft
+kcbcbeer.com:
+# score 2 | Keg & Lantern Brewery | event links 1 | osm:craft
+kegandlanternbrooklyn.com:
+# score 2 | Kentler International Drawing Space | event links 1, dates 40 | osm:tourism=gallery | https://kentlergallery.org/Listing/events
+kentlergallery.org:
+# score 2 | Korean Cultural Center NY | event links 3, dates 11 | osm:amenity=arts_centre | https://www.koreanculture.org/performingarts
+koreanculture.org:
+# score 2 | KS Dance Troupe | event links 2, dates 11 | osm:leisure=dance | https://www.ksjammdancetroupe.com/register/events
+ksjammdancetroupe.com:
+# score 2 | Lafayette Grand Café & Bakery | event links 1 | osm:craft
+lafayetteny.com:
+# score 2 | Bodycraft | event links 1 | osm:leisure=fitness_centre
+letsbodycraft.com:
+# score 2 | Levitate Studio | event links 1 | osm:leisure=fitness_centre
+levitatestudios.nyc:
+# score 2 | Libeated Fitness | event links 1 | osm:leisure=fitness_centre
+liberatedfitness.com:
+# score 2 | Lik Fine Art | event links 1 | osm:shop=art
+lik.com:
+# score 2 | Littlefield | event links 1, dates 23 | osm:amenity=theatre | https://littlefieldnyc.com/
+littlefieldnyc.com:
+# score 2 | Manhattan Athletic Club | event links 3, dates 15 | osm:leisure=fitness_centre | https://www.macgym.com/brooklyn/holiday-schedule/
+macgym.com:
+# score 2 | Madison and Table Catering & Events | event links 1 | osm:craft
+madisonandtablenyc.com:
+# score 2 | Magic Mechanical Inc | none | osm:craft
+magicmec.com:
+# score 2 | Maman NYC | event links 1 | osm:craft
+mamannyc.com:
+# score 2 | Market Hotel | event links 1 | osm:amenity=arts_centre
+markethotel.org:
+# score 2 | Marlborough Gallery | none | osm:tourism=gallery
+marlboroughnewyork.com:
+# score 2 | Match Point NYC | event links 1 | osm:club, osm:leisure=fitness_centre
+matchpoint.nyc:
+# score 2 | Mawusi Fitness Training | event links 1 | osm:leisure=fitness_centre
+mawusifitnesstraining.com:
+# score 2 | Max Hospitality | event links 1 | osm:craft
+maxhospitalitygroup.com:
+# score 2 | Meantime Co. | event links 1 | osm:shop=art
+meantimeco.com:
+# score 2 | Meredith Zinner Photography | event links 1 | osm:craft
+meredith-zinner-photography.com:
+# score 2 | Millennium Film Workshop | event links 1 | osm:amenity=arts_centre
+millenniumfilm.org:
+# score 2 | Modo Yoga | none | osm:leisure=fitness_centre
+modoyoga.com:
+# score 2 | Montauk Club | event links 2, dates 31 | osm:club | https://montaukclub.com/events
+montaukclub.com:
+# score 2 | Mouse Ceramic Studio | event links 3, dates 6 | osm:craft | https://www.mouseceramicstudio.com/annexclasses
+mouseceramicstudio.com:
+# score 2 | Movement LIC | none | osm:leisure=fitness_centre
+movementgyms.com:
+# score 2 | Move With Grace | event links 1 | osm:leisure=sports_centre
+movewithgrace.com:
+# score 2 | MPHC | event links 4, dates 245 | osm:leisure=fitness_centre | https://mphc.com/ourcommunityevents/
+mphc.com:
+# score 2 | Mr. Anthony Cleaners | event links 1 | osm:craft
+mranthonycleaners.com:
+# score 2 | National Sawdust | event links 1, dates 9 | osm:amenity=theatre | https://www.nationalsawdust.org/
+nationalsawdust.org:
+# score 2 | National Council of Jewish Women New York | event links 2, dates 120 | osm:amenity=community_centre | https://ncjwny.org/events/
+ncjwny.org:
+# score 2 | New Project | none | osm:craft
+newproject.cc:
+# score 2 | New Victory Theater | event links 10, dates 48 | osm:amenity=theatre | https://www.newvictory.org/tickets-and-events
+newvictory.org:
+# score 2 | Bravo Studios 27th | none | osm:amenity=studio
+newyorkgreenscreen.com:
+# score 2 | Nicotra's Ballroom | event links 1 | osm:amenity=events_venue
+nicotrasballroom.com:
+# score 2 | Nieves Latin Dance Studio | event links 3, dates 5 | osm:leisure=dance | https://nievesdancestudio.com/all-4-location-schedule/
+nievesdancestudio.com:
+# score 2 | Nohra Haime Gallery | none | osm:tourism=gallery
+nohrahaimegallery.com:
+# score 2 | USTA Billie Jean King National Tennis Center | event links 3, dates 4 | osm:leisure=sports_centre | https://www.ntc.usta.com/events
+ntc.usta.com:
+# score 2 | Wan Kam Leung Practical Wing Chun | event links 1 | osm:leisure=sports_centre
+nyctkd.com:
+# score 2 | Oogie Art | none | osm:shop=craft
+oogieart.com:
+# score 2 | Ostudio | event links 1 | osm:amenity=arts_centre
+ostudiony.com:
+# score 2 | Petri Plumbing | event links 1 | osm:craft
+petriplumbing.com:
+# score 2 | Pilates by Simona | event links 1 | osm:leisure=fitness_centre
+pilatesbysimona.com:
+# score 2 | Pillar Performance | none | osm:leisure=fitness_centre
+pillarperformanceny.com:
+# score 2 | Pop International Galleries | event links 1 | osm:tourism=gallery
+popinternational.com:
+# score 2 | Post Heritage Printing | event links 1 | osm:craft
+postheritage.com:
+# score 2 | Pratt Manhattan Gallery | event links 9, dates 120 | osm:tourism=gallery | https://www.pratt.edu/events/
+pratt.edu:
+# score 2 | Printique | event links 10, dates 10 | osm:craft | https://www.printique.com/
+printique.com:
+# score 2 | Project Reach | event links 1, dates 3 | osm:amenity=community_centre | https://projectreachnyc.org/plan-a-buddies-golf-trip-to-one-of-the-best-alabama-golf-courses/
+projectreachnyc.org:
+# score 2 | Pwr Nyc | event links 1 | osm:leisure=fitness_centre
+pwrnyc.com:
+# score 2 | Queens Community House | event links 2, dates 18 | osm:amenity=community_centre | https://www.qchnyc.org/events
+qchnyc.org:
+# score 2 | Queens Brewery | event links 1 | osm:craft
+queensbrewery.com:
+# score 2 | Racket NYC | event links 1 | osm:amenity=events_venue
+racketnyc.com:
+# score 2 | Randolph Beer DUMBO | event links 1 | osm:craft
+randolphbeer.com:
+# score 2 | Range Brazilian Jiu Jitsu | none | osm:leisure=sports_centre
+rangebjj.com:
+# score 2 | Red Hook Pilates | event links 2, dates 4 | osm:leisure=fitness_centre | http://www.redhookpilates.com/
+redhookpilates.com:
+# score 2 | Retro Fitness | event links 1 | osm:leisure=fitness_centre
+retrofitness.com:
+# score 2 | Richmond County Country Club | event links 1 | osm:club
+richmondcountycc.org:
+# score 2 | Ridgewood Ceramics | event links 2, dates 12 | osm:craft | https://ridgewoodceramics.com/classes-workshops/
+ridgewoodceramics.com:
+# score 2 | Ridgewood YMCA | event links 7, dates 27 | osm:leisure=sports_centre | https://www.ridgewoodymca.org/special-events/
+ridgewoodymca.org:
+# score 2 | Roosevelt Island Sportspark | event links 7, dates 9 | osm:leisure=sports_centre | https://www.rioc.ny.gov/news-and-events/news
+rioc.ny.gov:
+# score 2 | Rock Fitness | event links 1 | osm:leisure=fitness_centre
+rock-gyms.com:
+# score 2 | Rod Rogers Dance Company | event links 1 | osm:leisure=dance
+rodrodgersdance.org:
+# score 2 | Scratch Ceramics | event links 4, dates 38 | osm:craft | https://www.scratchceramics.com/classesworkshops
+scratchceramics.com:
+# score 2 | Anya & Andrew Shiva Gallery | event links 1 | osm:tourism=gallery
+shivagallery.org:
+# score 2 | Shoot the Lobster | dates 5 | osm:tourism=gallery | https://www.shootthelobster.com/la-art-book-fair-2017
+shootthelobster.com:
+# score 2 | Shrine World Music Venue | event links 2, dates 32 | osm:amenity=theatre | https://www.shrinenyc.com/calendar_main.php
+shrinenyc.com:
+# score 2 | Slate Cafe | event links 1 | osm:craft
+slatecafe.com:
+# score 2 | The Slipper Room | event links 2, dates 3 | osm:amenity=theatre | https://www.slipperroom.com/calendar
+slipperroom.com:
+# score 2 | Slope Fitness | event links 1 | osm:leisure=fitness_centre
+slopefit.com:
+# score 2 | SLT | event links 1 | osm:leisure=fitness_centre
+sltnyc.com:
+# score 2 | Stitches | event links 1 | osm:craft
+smstitches.com:
+# score 2 | Snug Harbor Building P Lobby | event links 2, dates 18 | osm:amenity=arts_centre, osm:amenity=community_centre | https://snug-harbor.org/
+snug-harbor.org:
+# score 2 | DUMBO House | event links 1 | osm:club
+sohohouse.com:
+# score 2 | Sol Sport Bar | event links 1 | osm:amenity=events_venue
+soleventspace.com:
+# score 2 | Solidcore | event links 1 | osm:leisure=fitness_centre
+solidcore.co:
+# score 2 | Soul Collections | event links 5, dates 17 | osm:craft | https://www.soul-collections.com/products/beginner-s-sewing-classes
+soul-collections.com:
+# score 2 | Sound Studios | event links 1 | osm:amenity=studio
+soundstudios.io:
+# score 2 | Space Gallery | none | osm:tourism=gallery
+spacegallerystbarth.com:
+# score 2 | St. Ann's Warehouse | event links 1 | osm:amenity=theatre
+stannswarehouse.org:
+# score 2 | Story Time Chess | none | osm:club
+storytimechess.com:
+# score 2 | Stretch Lab | none | osm:leisure=fitness_centre
+stretchlab.com:
+# score 2 | Metamorphosis | none | osm:leisure=fitness_centre
+studiometamorphosis.com:
+# score 2 | Studio X | event links 1 | osm:leisure=sports_centre
+studiox.nyc:
+# score 2 | Sunnyside Arts | event links 1 | osm:shop=craft
+sunnysideartsnyc.com:
+# score 2 | Superb Maids NYC | event links 1 | osm:craft
+superbmaidsnyc.com:
+# score 2 | Superchief Gallery | event links 3, dates 9 | osm:tourism=gallery | https://www.superchiefgallery.com/
+superchiefgallery.com:
+# score 2 | Supermud Pottery | event links 6, dates 34 | osm:shop=craft | https://www.supermudpottery.com/events
+supermudpottery.com:
+# score 2 | Super Secret Arts | none | osm:amenity=theatre
+supersecretarts.com:
+# score 2 | Surface 3 Meeting Room | none | osm:amenity=events_venue
+surface3room.com:
+# score 2 | Swiss Institute | event links 2, dates 20 | osm:amenity=arts_centre | https://swissinstitute.net/
+swissinstitute.net:
+# score 2 | Synergy Fitness | event links 1 | osm:leisure=fitness_centre
+synergyfitnessny.com:
+# score 2 | Tangerine Hot Power Yoga | event links 10, dates 13 | osm:leisure=fitness_centre | https://tangerine.yoga/
+tangerine.yoga:
+# score 2 | Theater Mitu | none | osm:amenity=theatre
+theatermitu.org:
+# score 2 | Bronx Brewery | event links 1 | osm:craft
+thebronxbrewery.com:
+# score 2 | Class Space | none | osm:amenity=events_venue
+theclassspace.com:
+# score 2 | Creative Color Palette | event links 1 | osm:amenity=arts_centre
+thecreativecolorpalette.com:
+# score 2 | The Holistic Home Co. Wellness Center | event links 1 | osm:leisure=fitness_centre
+theholistichomecompany.com:
+# score 2 | Liberty Warehouse | event links 1 | osm:craft
+thelibertywarehouse.com:
+# score 2 | The Pink Moon | event links 1 | osm:amenity=events_venue
+thepinkmoonbk.com:
+# score 2 | Trans-Pecos | none | osm:club
+thetranspecos.com:
+# score 2 | Thomas Preti Events to Savor | event links 1 | osm:craft
+thomaspreti.com:
+# score 2 | Tiny Arts Supply | event links 1 | osm:shop=craft
+tinyartssupply.com:
+# score 2 | Training Zone | event links 1 | osm:leisure=sports_centre
+tznyc.com:
+# score 2 | Underground Boxing & Fitness | event links 1 | osm:leisure=fitness_centre
+undergroundboxingny.com:
+# score 2 | Urban Glass | event links 10, dates 274 | osm:amenity=arts_centre | https://urbanglass.org/events
+urbanglass.org:
+# score 2 | Vera Yoga | none | osm:leisure=fitness_centre
+verayoga.com:
+# score 2 | Verysweetlife Studio | none | osm:amenity=arts_centre
+verysweetlifestudio.com:
+# score 2 | Van Westerhout Cittadini Molesi Cultural & Social Club | event links 1 | osm:club
+vwmolaclub.com:
+# score 2 | Manhattan Time Service | event links 1, dates 27 | osm:craft | https://www.watchrepairny.com/
+watchrepairny.com:
+# score 2 | Wendy's Subway | event links 3, dates 350 | osm:amenity=arts_centre | https://wendyssubway.com/programs/events
+wendyssubway.com:
+# score 2 | White Glove Cleaner | event links 1, dates 4 | osm:craft | https://whiteglovecleaner.com/nyc-trash-pickup-schedule/
+whiteglovecleaner.com:
+# score 2 | WINNER | event links 1 | osm:craft
+winner.nyc:
+# score 2 | Young Dancers in Repertory | none | osm:leisure=dance
+youngdancersinrep.org:
+# score 1.5 | Art Fun Studio | event links 3, dates 1 | osm:amenity=arts_centre
+artfunstudio.com:
+# score 1.5 | At jiu-jitsu NYC | event links 2, dates 5 | osm:leisure=sports_centre
+atjiujitsunyc.com:
+# score 1.5 | Barry's | event links 3, dates 1 | osm:leisure=fitness_centre
+barrys.com:
+# score 1.5 | BAX | event links 3, dates 2 | osm:amenity=arts_centre | https://www.bax.org/classes/youth/
+bax.org:
+# score 1.5 | BCakeNY Studio | event links 1, dates 1 | osm:craft | https://www.bcakeny.com/
+bcakeny.com:
+# score 1.5 | Bklyn Clay | event links 7, dates 2 | osm:craft | https://bklynclay.com/classes
+bklynclay.com:
+# score 1.5 | Bouldering Project | event links 5, dates 1 | osm:leisure=sports_centre | https://boulderingproject.com/yoga-classes/
+boulderingproject.com:
+# score 1.5 | Bridge for Dance | event links 6, dates 1 | osm:leisure=dance | https://www.bridgefordance.com/guestartists-workshops
+bridgefordance.com:
+# score 1.5 | Brooklyn Center Stage Dance Studio | event links 3, dates 3 | osm:amenity=arts_centre
+brooklyncenterstage.com:
+# score 1.5 | Central Family Life Center | event links 1, dates 1 | osm:amenity=community_centre | https://www.centralfamilylifecenter.org/events
+centralfamilylifecenter.org:
+# score 1.5 | Choplet Ceramic Studio & Gallery | event links 4, dates 1 | osm:craft
+choplet.com:
+# score 1.5 | Clayhouse of Brooklyn | event links 7, dates 2 | osm:craft | https://www.clayhousebrooklyn.com/
+clayhousebrooklyn.com:
+# score 1.5 | Club Pilates | event links 2, dates 2 | osm:leisure=fitness_centre | https://www.clubpilates.com/workshops
+clubpilates.com:
+# score 1.5 | Collier West Annex | event links 10, dates 1 | osm:shop=art | https://collierwest.com/
+collierwest.com:
+# score 1.5 | Compound Art & Sound Gallery | event links 2, dates 1 | osm:tourism=gallery | https://www.compound7.gallery/
+compound7.gallery:
+# score 1.5 | Coney Art Walls | dates 1 | osm:tourism=gallery | https://www.coneyartwalls.com/
+coneyartwalls.com:
+# score 1.5 | District | event links 2, dates 2 | osm:leisure=fitness_centre | https://www.district.fit/schedule
+district.fit:
+# score 1.5 | Elite Training & Fitness | event links 3, dates 1 | osm:leisure=fitness_centre | https://elitetrainingandfitness.com/00site/holiday_schedule.html
+elitetrainingandfitness.com:
+# score 1.5 | Fancy Feet Dance Studio | event links 10, dates 3 | osm:leisure=dance
+fancyfeet.com:
+# score 1.5 | FIERCE NYC | event links 1, dates 2 | osm:amenity=community_centre
+fiercenyc.org:
+# score 1.5 | FIERMAN | dates 3 | osm:tourism=gallery | https://fierman.nyc/circus-of-books
+fierman.nyc:
+# score 1.5 | Fyra Yoga | event links 10, dates 2 | osm:leisure=fitness_centre
+fyrayoga.com:
+# score 1.5 | Grand St. Settlement Community Center | event links 3, dates 1 | osm:amenity=community_centre
+grandsettlement.org:
+# score 1.5 | Harkawik | event links 2, dates 2 | osm:tourism=gallery
+harkawik.com:
+# score 1.5 | Heatwise | event links 4, dates 2 | osm:leisure=fitness_centre | https://www.heatwise-studio.com/workshops
+heatwise-studio.com:
+# score 1.5 | Park Slope Center for Successful Aging | event links 10, dates 2 | osm:amenity=community_centre | https://www.heightsandhills.org/caregiver-workshops-health-fairs/
+heightsandhills.org:
+# score 1.5 | Hex & Co | event links 8, dates 1 | osm:club | https://www.hexnyc.com/bookings/
+hexnyc.com:
+# score 1.5 | House of Yes | event links 3, dates 1 | osm:amenity=events_venue
+houseofyes.org:
+# score 1.5 | Irondale | event links 3, dates 1 | osm:amenity=theatre
+irondale.org:
+# score 1.5 | Jack | dates 2 | osm:amenity=arts_centre
+jackny.org:
+# score 1.5 | Johnny Karate | event links 7, dates 4 | osm:leisure=sports_centre
+johnnykaratenyc.com:
+# score 1.5 | Merkin Concert Hall | event links 1, dates 1 | osm:amenity=arts_centre, osm:amenity=theatre | https://www.kaufmanmusiccenter.org/kc/calendar/
+kaufmanmusiccenter.org:
+# score 1.5 | LeFrak Center at Lakeside | event links 10, dates 1 | osm:leisure=sports_centre | https://lakeside.prospectpark.org/
+lakeside.prospectpark.org:
+# score 1.5 | Loop of the Loom | event links 5, dates 2 | osm:amenity=arts_centre | https://loopoftheloom.com/pages/events-and-workshops
+loopoftheloom.com:
+# score 1.5 | Maid Sailors Cleaning Service | event links 1, dates 2 | osm:craft
+maidsailors.com:
+# score 1.5 | Manny Cantor Center | event links 8, dates 1 | osm:amenity=community_centre | https://mannycantor.org/events/
+mannycantor.org:
+# score 1.5 | Matthew Marks Gallery | event links 1, dates 15 | osm:tourism=gallery
+matthewmarks.com:
+# score 1.5 | May First Movement Technology | event links 1, dates 10 | osm:amenity=community_centre
+mayfirst.coop:
+# score 1.5 | Moriah Senior Center | event links 1, dates 1 | osm:amenity=community_centre | https://www.moriahseniorcenter.org/our-services/recreational-services/book-club
+moriahseniorcenter.org:
+# score 1.5 | Mud Genius | event links 2, dates 1 | osm:craft | https://www.mudgenius.com/
+mudgenius.com:
+# score 1.5 | Cary Leeds Center | event links 3, dates 2 | osm:leisure=sports_centre
+nyjtl.org:
+# score 1.5 | New York Yacht Club | event links 2, dates 16 | osm:club
+nyyc.org:
+# score 1.5 | Other Half Brewing | event links 2, dates 33 | osm:craft
+otherhalfbrewing.com:
+# score 1.5 | Pageant Print Shop | event links 1, dates 2 | osm:shop=art
+pageantprintshop.nyc:
+# score 1.5 | Paint 'N Pour Studio NYC | event links 10, dates 10 | osm:craft
+paintnpournyc.com:
+# score 1.5 | - | event links 6, dates 23 | osm:leisure=sports_centre
+parks.ny.gov:
+# score 1.5 | Pier 36 | event links 7, dates 2 | osm:amenity=events_venue
+pier36nyc.com:
+# score 1.5 | Print Center New York | dates 9 | osm:tourism=gallery
+printcenternewyork.org:
+# score 1.5 | Prospect Gymnastics | event links 10, dates 4 | osm:leisure=sports_centre
+prospectgymnastics.com:
+# score 1.5 | Realty Collective | dates 3 | osm:tourism=gallery
+realtycollective.com:
+# score 1.5 | Russ & Daughters | event links 2, dates 29 | osm:craft
+shop.russanddaughters.com:
+# score 1.5 | Socceroof | event links 10, dates 3 | osm:leisure=sports_centre
+socceroof.com:
+# score 1.5 | Soccer Stars | event links 3, dates 3 | osm:leisure=sports_centre
+soccerstars.com:
+# score 1.5 | Soho Art Materials | event links 3, dates 2 | osm:shop=craft | https://www.sohoartmaterials.com/products/kunst-papier-pasteboard-sketchbook
+sohoartmaterials.com:
+# score 1.5 | Sokol New York | event links 10, dates 1 | osm:amenity=events_venue
+sokolnewyork.org:
+# score 1.5 | South Brooklyn Fencing | event links 3, dates 2 | osm:leisure=sports_centre
+southbrooklynfencing.com:
+# score 1.5 | Martial Arts USA | event links 2, dates 1 | osm:leisure=sports_centre | https://www.studymartialarts.com/
+studymartialarts.com:
+# score 1.5 | Taoist Arts Center | event links 2, dates 1 | osm:leisure=fitness_centre | https://taoist-arts.com/events
+taoist-arts.com:
+# score 1.5 | The Art Center | event links 3, dates 2 | osm:amenity=arts_centre | https://theartcenter.nyc/pages/after-school-classes
+theartcenter.nyc:
+# score 1.5 | The PIT | event links 10, dates 1 | osm:amenity=theatre | https://thepit-nyc.com/events/
+thepit-nyc.com:
+# score 1.5 | Iris Cantor Theatre | event links 10, dates 14 | osm:amenity=theatre
+tisch.nyu.edu:
+# score 1.5 | Triangle Arts Association | dates 1 | osm:amenity=arts_centre
+triangleartsnyc.org:
+# score 1.5 | Triskelion Arts | event links 3, dates 2 | osm:amenity=arts_centre
+triskelionarts.org:
+# score 1.5 | Vineyard Theatre | event links 2, dates 6 | osm:amenity=theatre
+vineyardtheatre.org:
+# score 1.5 | World Yoga Center | event links 2, dates 1 | osm:leisure=fitness_centre | https://www.worldyogacenter.com/classes
+worldyogacenter.com:
+# score 1.5 | Park Slope Armory YMCA | event links 7, dates 3 | osm:amenity=community_centre, osm:leisure=sports_centre
+ymcanyc.org:
+# score 1.5 | Young People's Chorus of New York City | event links 2, dates 17 | osm:amenity=community_centre
+ypc.org:
+# score 1.5 | YM&YWHA of Washington Heights & Inwood | event links 1, dates 2 | osm:amenity=community_centre | https://www.ywhi.org/
+ywhi.org:
+# score 1 | 305 Fitness | event links 3 | osm:leisure=fitness_centre
+305fitness.com:
+# score 1 | 383 Studios | event links 3 | osm:amenity=events_venue
+383.nyc:
+# score 1 | Abigail's Kitchen | event links 2 | osm:amenity=events_venue
+abigailskitchennyc.com:
+# score 1 | Aladdin Plumbing | dates 3 | osm:craft | https://www.aladdinplumbingcorp.com/
+aladdinplumbingcorp.com:
+# score 1 | All Street Gallery | dates 7 | osm:tourism=gallery | https://allstnyc.com/
+allstnyc.com:
+# score 1 | Alter Phase Roofing | dates 4 | osm:craft | https://alterphaseroofing.com/
+alterphaseroofing.com:
+# score 1 | Anat Egbi | dates 8 | osm:tourism=gallery | https://anatebgi.com/
+anatebgi.com:
+# score 1 | Another World | dates 21 | osm:amenity=community_centre | https://anotherworld.nyc/
+anotherworld.nyc:
+# score 1 | Art's House Schools | event links 9 | osm:leisure=dance
+artshouseschools.org:
+# score 1 | Aviator Sports & Events Center | event links 3 | osm:leisure=sports_centre
+aviatorsports.com:
+# score 1 | Astoria World Manor | none | osm:amenity=events_venue
+awm-ny.com:
+# score 1 | Barre3 | none | osm:leisure=fitness_centre
+barre3.com:
+# score 1 | Barry's | event links 2 | osm:leisure=fitness_centre
+barrysbeautybar.com:
+# score 1 | Battle of Tables | event links 4 | osm:amenity=events_venue
+battle-of-tables.com:
+# score 1 | Bay Ridge Pilates | event links 2 | osm:leisure=fitness_centre
+bayridgepilates.com:
+# score 1 | BBF Printing & Signs | event links 2 | osm:craft
+bbfprint.com:
+# score 1 | The Bklyn Combine | none | osm:amenity=arts_centre
+bklyncombine.com:
+# score 1 | Blue Mountain Gallery | dates 7 | osm:tourism=gallery | https://www.bluemountaingallery.org/
+bluemountaingallery.org:
+# score 1 | Blue Room Pottery Studio | none | osm:craft
+blueroompotterystudio.com:
+# score 1 | Bowery Gallery | dates 3 | osm:tourism=gallery | https://bowerygallery.org/
+bowerygallery.org:
+# score 1 | Bowery Poetry | dates 5 | osm:amenity=theatre | https://www.bowerypoetry.com/
+bowerypoetry.com:
+# score 1 | Bridge and Tunnel Brewery | event links 3 | osm:craft
+bridgeandtunnelbrewery.com:
+# score 1 | Brooke's Appliance | event links 1 | osm:craft
+brookesappliance.com:
+# score 1 | Caravan of Dreams | event links 2 | osm:craft
+caravanofdreams.net:
+# score 1 | Caveat | none | osm:amenity=theatre
+caveat.nyc:
+# score 1 | Champions Martial Arts | none | osm:leisure=sports_centre
+championstkd.com:
+# score 1 | Chrnomorets SC | none | osm:leisure=sports_centre
+chernomorets.org:
+# score 1 | Choices Books & Gifts | event links 1 | osm:craft
+choicesgifts.com:
+# score 1 | Christina's Dream Dance Studio | event links 9 | osm:leisure=dance
+christinasdreamdance.com:
+# score 1 | Cobble Hill Ballet | none | osm:leisure=dance
+cobblehillballet.com:
+# score 1 | CorePower Yoga | event links 10 | osm:leisure=fitness_centre
+corepoweryoga.com:
+# score 1 | The Cornell Club New York | event links 2 | osm:club
+cornellclubnyc.com:
+# score 1 | Craft Pilates | event links 2 | osm:leisure=sports_centre
+craftpilates.com:
+# score 1 | Crunch Fitness | event links 1 | osm:leisure=fitness_centre
+crunch.com:
+# score 1 | Cypress Hills East New York Community Center | dates 3 | osm:amenity=community_centre | https://www.cypresshills.org/
+cypresshills.org:
+# score 1 | Dancing Dreams | event links 2 | osm:leisure=dance
+dancingdreams.org:
+# score 1 | David Kordansky Gallery | dates 11 | osm:tourism=gallery | https://www.davidkordanskygallery.com/
+davidkordanskygallery.com:
+# score 1 | Deborah Miller Catering & Events | event links 2 | osm:craft
+deborahmillercatering.com:
+# score 1 | Decorus Atelier of Figurative Art | event links 3 | osm:amenity=arts_centre
+decorusatelier.com:
+# score 1 | Dirtbag | event links 5 | osm:amenity=arts_centre
+dirtbagarthaus.com:
+# score 1 | Dixon Place | dates 4 | osm:amenity=theatre | https://dixonplace.org/
+dixonplace.org:
+# score 1 | Dream Body Fitness | event links 2 | osm:leisure=fitness_centre
+dreambodyny.com:
+# score 1 | PrintSpace | event links 1 | osm:amenity=arts_centre
+ellencolemanizzo.com:
+# score 1 | Eric Firestone Gallery | dates 5 | osm:tourism=gallery | https://www.ericfirestonegallery.com/
+ericfirestonegallery.com:
+# score 1 | Essex Flowers Gallery | dates 3 | osm:tourism=gallery | https://essexflowers.us/
+essexflowers.us:
+# score 1 | Faux Brushes by Pierre Finkelstein | event links 3 | osm:shop=craft
+fauxbrushes.com:
+# score 1 | Fergus McCaffrey Gallery | dates 4 | osm:tourism=gallery | https://fergusmccaffrey.com/
+fergusmccaffrey.com:
+# score 1 | Fhitting Room | event links 5 | osm:leisure=fitness_centre
+fhittingroom.com:
+# score 1 | Fisher Parrish Gallery | dates 6 | osm:tourism=gallery | https://www.fisherparrish.com/
+fisherparrish.com:
+# score 1 | Force Fitness | event links 2 | osm:leisure=fitness_centre
+forcefitnessclub.com:
+# score 1 | Form 50 | event links 2 | osm:leisure=fitness_centre
+form50fitness.com:
+# score 1 | Formstrong Fitness | none | osm:leisure=fitness_centre
+formstrong.net:
+# score 1 | Fredericks & Freiser | none | osm:tourism=gallery
+fredericksfreisergallery.com:
+# score 1 | 310 Art | dates 6 | osm:tourism=gallery | https://www.gallerykooy.com/
+gallerykooy.com:
+# score 1 | Glory Martial Arts Center | event links 10 | osm:leisure=sports_centre
+glorymacenter.com:
+# score 1 | Gowanus Creative Studios | dates 3 | osm:amenity=arts_centre | https://gowanuscreativestudios.com/
+gowanuscreativestudios.com:
+# score 1 | Grassroots Fitness Project | event links 4 | osm:leisure=fitness_centre
+grassrootsfitnessproject.com:
+# score 1 | Grimm Artisanal Ales | event links 3 | osm:craft
+grimmales.com:
+# score 1 | Gym U | event links 3 | osm:leisure=fitness_centre
+gymunyc.com:
+# score 1 | HB381 | dates 42 | osm:tourism=gallery | https://hb381gallery.com/
+hb381gallery.com:
+# score 1 | Henry St Fitness | event links 4 | osm:leisure=fitness_centre
+henrystreetfitness.com:
+# score 1 | Hollis Taggart Gallery | dates 22 | osm:tourism=gallery | https://www.hollistaggart.com/
+hollistaggart.com:
+# score 1 | Holographic Studios NYC | event links 2 | osm:tourism=gallery
+holostudios.nyc:
+# score 1 | Homebody | event links 4 | osm:leisure=fitness_centre
+homebodybk.fit:
+# score 1 | H.T.D Boxing Gym | event links 2 | osm:leisure=fitness_centre
+htdnyc.com:
+# score 1 | Jade Events | none | osm:amenity=events_venue
+jadeeventspace.com:
+# score 1 | Jalopy Theater and School of Music | event links 2 | osm:amenity=theatre
+jalopytheatre.org:
+# score 1 | Jamaica Performing Arts Center | dates 10 | osm:amenity=theatre | https://www.jamaicapac.org/
+jamaicapac.org:
+# score 1 | James Fuentes LLC | dates 6 | osm:tourism=gallery | https://jamesfuentes.com/
+jamesfuentes.com:
+# score 1 | Jukebox | event links 4 | osm:leisure=sports_centre
+jukeboxnyc.com:
+# score 1 | Jupiter Disco | event links 1 | osm:leisure=dance
+jupiterdisco.com:
+# score 1 | KeyMe | none | osm:craft
+key.me:
+# score 1 | Kid's Fun House | event links 2 | osm:amenity=events_venue
+kidsfunhouse.com:
+# score 1 | Krause Gallery | dates 3 | osm:tourism=gallery | https://www.krausegallery.com/
+krausegallery.com:
+# score 1 | La Sala de Pepe | event links 2 | osm:tourism=gallery
+lasaladepepe.org:
+# score 1 | Bernard & S Dean Levy Inc. | event links 2 | osm:shop=art
+levygalleries.com:
+# score 1 | LightSpace Studios New York | event links 2 | osm:amenity=studio
+lightspace.tv:
+# score 1 | Clark Studio Theater | event links 1 | osm:amenity=arts_centre, osm:amenity=theatre
+lincolncenter.org:
+# score 1 | Lorimoto | dates 3 | osm:tourism=gallery | https://www.lorimoto.com/
+lorimoto.com:
+# score 1 | Lucille Lortel Theatre | dates 5 | osm:amenity=theatre | https://lortel.org/
+lortel.org:
+# score 1 | Ludlow Fitness | event links 1 | osm:leisure=fitness_centre
+ludlowfitness.com:
+# score 1 | Mac & PC Wireless | none | osm:craft
+macpcwireless.com:
+# score 1 | Magenta Plains | dates 8 | osm:tourism=gallery | https://magentaplains.com/
+magentaplains.com:
+# score 1 | Maison Luxe Pilates and Wellness | event links 3 | osm:leisure=fitness_centre
+maisonluxepilatesandwellness.com:
+# score 1 | Major R. Owens Health & Wellness Community Center | none | osm:amenity=arts_centre, osm:leisure=sports_centre
+majorowenscenter.com:
+# score 1 | Marshall Chess Club | event links 1 | osm:club
+marshallchessclub.org:
+# score 1 | Marylou's Dance Studio | event links 2 | osm:leisure=dance
+marylousdancestudio.com:
+# score 1 | Mayday Space | event links 2 | osm:amenity=community_centre
+maydayspace.org:
+# score 1 | The McKittrick Hotel | event links 2 | osm:amenity=theatre
+mckittrickhotel.com:
+# score 1 | Metaphor Projects | event links 2 | osm:tourism=gallery
+metaphorprojects.com:
+# score 1 | Metropolitan Ballroom | event links 1 | osm:amenity=events_venue
+metropolitanballroom.nyc:
+# score 1 | Metropolitan Plumbing and Heating | event links 1 | osm:craft
+metropolitanplumbing.com:
+# score 1 | MetroRock Brooklyn | event links 5 | osm:leisure=sports_centre
+metrorock.com:
+# score 1 | Mid City Gym | dates 24 | osm:leisure=fitness_centre | https://midcitygym.com/
+midcitygym.com:
+# score 1 | Mike’s Tech Shop | event links 3 | osm:craft
+mikestechshop.com:
+# score 1 | Miramar Yatch Club | event links 2 | osm:club
+miramaryc.com:
+# score 1 | MUGI Pottery | event links 2 | osm:craft
+mugipottery.com:
+# score 1 | My Gym | event links 2 | osm:leisure=fitness_centre
+mygym.com:
+# score 1 | New Women Space | event links 1 | osm:amenity=community_centre
+newwomenspace.com:
+# score 1 | Nice Film Club | none | osm:craft
+nicefilmclub.com:
+# score 1 | Ving Tsun Kung Fu | dates 3 | osm:leisure=sports_centre | https://nycvingtsun.com/
+nycvingtsun.com:
+# score 1 | Colectivo Intercultural TRANSgrediendo | event links 1 | osm:amenity=community_centre
+ourvoicesarefree.org:
+# score 1 | Padel Haus Williamsburg | event links 2 | osm:leisure=sports_centre
+padel.haus:
+# score 1 | Paper Tiger | event links 1 | osm:amenity=arts_centre
+papertiger.org:
+# score 1 | Parkway Studios | event links 3 | osm:amenity=events_venue
+parkwaystudiosbk.com:
+# score 1 | Pegatessu Fitness | event links 1 | osm:leisure=fitness_centre
+pegatessu-fitness.com:
+# score 1 | Penguin City Swim | event links 6 | osm:leisure=sports_centre
+penguincityswim.com:
+# score 1 | The Penn Club | event links 4 | osm:club
+pennclub.org:
+# score 1 | Perrotin New York | none | osm:tourism=gallery
+perrotin.com:
+# score 1 | Petzel Gallery | dates 22 | osm:tourism=gallery | https://www.petzel.com/
+petzel.com:
+# score 1 | The Lighthouse at Pier 61 | event links 1 | osm:amenity=events_venue
+piersixty.com:
+# score 1 | Pilates Coven | event links 3 | osm:leisure=fitness_centre
+pilatescoven.com:
+# score 1 | Pilates Crush | event links 2 | osm:leisure=fitness_centre
+pilatescrushnyc.com:
+# score 1 | Pilates Heights | event links 3 | osm:leisure=fitness_centre
+pilatesheightsbk.com:
+# score 1 | Пластова станиця | event links 2 | osm:club
+plastnyc.org:
+# score 1 | The Potter's Wheel | event links 2 | osm:shop=pottery
+potterswheelny.com:
+# score 1 | Pottery Studio 1 | event links 3 | osm:amenity=events_venue, osm:craft
+pottery-nyc.com:
+# score 1 | Princess Manor Catering Hall | event links 2 | osm:craft
+princessmanor.com:
+# score 1 | Prince Street Gallery | dates 12 | osm:tourism=gallery | https://princestreetgallery.com/
+princestreetgallery.com:
+# score 1 | Principles GI Coffee House | event links 3 | osm:tourism=gallery
+principlesbk.nyc:
+# score 1 | Prospect Fitness | none | osm:leisure=fitness_centre
+prospectfitness.com:
+# score 1 | Pilates Shop/Yoga Garage | event links 2 | osm:leisure=fitness_centre
+psygnyc.com:
+# score 1 | Pulaar Speaking Association | dates 10 | osm:club | https://pulaarspeaking.com/
+pulaarspeaking.com:
+# score 1 | Pulse | event links 5 | osm:leisure=fitness_centre
+pulsetkd.com:
+# score 1 | PureGym Ridgewood | event links 10 | osm:leisure=fitness_centre
+puregym.com:
+# score 1 | Purslane | event links 2 | osm:craft
+purslane.com:
+# score 1 | Reserve Padel Hudson Yards | event links 4 | osm:leisure=sports_centre
+reservepadel.com:
+# score 1 | Rockaway Theatre Company | dates 6 | osm:amenity=theatre | https://www.rockawaytheatrecompany.org/
+rockawaytheatrecompany.org:
+# score 1 | Guild Gallery | dates 4 | osm:tourism=gallery | https://rwguildgalleryny.com/
+rwguildgalleryny.com:
+# score 1 | Sarai | event links 2 | osm:leisure=fitness_centre
+sarainyc.com:
+# score 1 | Shostakovich School of Music, Art and Dance | event links 1 | osm:leisure=dance
+shostakovichschool.com:
+# score 1 | Staten Island Dance and Arts Center | none | osm:leisure=dance
+sidanceandartscenter.com:
+# score 1 | Silverlens Galleries | dates 6 | osm:tourism=gallery | https://www.silverlensgalleries.com/
+silverlensgalleries.com:
+# score 1 | Staten Island Plumbing Heating & Air Conditioning | dates 3 | osm:craft | https://siplumbing.com/
+siplumbing.com:
+# score 1 | The Speakeasy of Strength | event links 2 | osm:leisure=fitness_centre
+speakeasyofstrength.com:
+# score 1 | Stormborn Strength & Fitness | event links 2 | osm:leisure=fitness_centre
+stormbornstrength.com:
+# score 1 | TALAS Bookbinding, Archival & Conservation Supplies | event links 10 | osm:shop=art
+talasonline.com:
+# score 1 | Fishbowl | event links 2 | osm:amenity=events_venue
+taogroup.com:
+# score 1 | Techtronics | event links 6 | osm:craft
+techtronicsmobile.com:
+# score 1 | Afrikan Poetry Theatre | event links 2 | osm:amenity=arts_centre
+theafrikanpoetrytheatre.org:
+# score 1 | The Belle Harbor Yacht Club | event links 2 | osm:club
+thebhyc.com:
+# score 1 | The Brooklyn Dance Centers | event links 1 | osm:leisure=dance
+thebrooklyndancecenters.com:
+# score 1 | CORE | event links 1 | osm:club
+thecoreclub.com:
+# score 1 | The Pottery Studio | event links 9 | osm:craft
+thepotterystudio.com:
+# score 1 | Thomas Erben Gallery | dates 4 | osm:tourism=gallery | https://www.thomaserben.com/
+thomaserben.com:
+# score 1 | Tribeca Printworks | dates 30 | osm:craft | https://www.tribecaprintworks.com/
+tribecaprintworks.com:
+# score 1 | Tiger Schulmann's | event links 4 | osm:leisure=fitness_centre
+tsk.com:
+# score 1 | United Palace | dates 7 | osm:amenity=theatre | https://unitedpalace.org/
+unitedpalace.org:
+# score 1 | Unlimited Body NY | event links 6 | osm:leisure=fitness_centre
+unlimitedbodyny.com:
+# score 1 | Color Me Mine | event links 5 | osm:craft
+upperwestside.colormemine.com:
+# score 1 | Vibe Fitness Greenpoint | event links 1 | osm:leisure=fitness_centre
+vibefitness.com:
+# score 1 | Vida Graphics & Signs | dates 3 | osm:shop=art | https://vidasigns.com/
+vidasigns.com:
+# score 1 | Visual Captivity | event links 1 | osm:craft
+visualcaptivity.com:
+# score 1 | Weekes Epic Builders | dates 3 | osm:craft | https://weekesepicbuilders.com/
+weekesepicbuilders.com:
+# score 1 | World Gym | event links 7 | osm:leisure=fitness_centre
+worldgym.com:
+# score 1 | The Sara Domb Youth Center | event links 2 | osm:amenity=community_centre
+yije.org:
+# score 1 | Yoga Spa Lounge 1881 | event links 2 | osm:leisure=fitness_centre
+yogaspa.nyc:
+# score 1 | Yoga Tribe Brooklyn | event links 5 | osm:leisure=fitness_centre
+yogatribebrooklyn.com:
+# score 0.5 | 81 Leonard Gallery | dates 2 | osm:tourism=gallery | https://81leonardgallery.com/
+81leonardgallery.com:
+# score 0.5 | Asya Geisberg Gallery | dates 9 | osm:tourism=gallery
+asyageisberggallery.com:
+# score 0.5 | Broadway Magic Hour: Magic Show | dates 1 | osm:amenity=theatre
+broadwaymagichour.com:
+# score 0.5 | Bureau | dates 5 | osm:tourism=gallery
+bureau-inc.com:
+# score 0.5 | Canal Projects NY | dates 9 | osm:tourism=gallery
+canalprojects.org:
+# score 0.5 | Daniel Cooney Fine Art Gallery | dates 2 | osm:tourism=gallery | https://www.danielcooneyfineart.com/
+danielcooneyfineart.com:
+# score 0.5 | Daptone Records | dates 3 | osm:amenity=studio
+daptonerecords.com:
+# score 0.5 | David Lewis Gallery | dates 1 | osm:tourism=gallery
+davidlewisgallery.com:
+# score 0.5 | Davidson Gallery | dates 4 | osm:tourism=gallery
+davidsongallery.com:
+# score 0.5 | DaVinci Artist Supply | dates 1 | osm:shop=craft
+davinciartistsupply.com:
+# score 0.5 | DC Moore Gallery | dates 6 | osm:tourism=gallery
+dcmooregallery.com:
+# score 0.5 | Deborah Bell Photographs | dates 1 | osm:tourism=gallery | https://www.deborahbellphotographs.com/
+deborahbellphotographs.com:
+# score 0.5 | Derek Eller Gallery | dates 2 | osm:tourism=gallery
+derekeller.com:
+# score 0.5 | Ed Sullivan Theater | dates 5 | osm:amenity=theatre
+edsullivan.com:
+# score 0.5 | Exposure Therapy | dates 1 | osm:craft | https://www.exposuretherapy.nyc/
+exposuretherapy.nyc:
+# score 0.5 | Eyebeam | dates 3 | osm:amenity=arts_centre
+eyebeam.org:
+# score 0.5 | Faction Art Projects | dates 2 | osm:tourism=gallery | https://factionartprojects.com/
+factionartprojects.com:
+# score 0.5 | Fastbreak Basketball Center | dates 1 | osm:leisure=sports_centre | https://fastbreakhoops.com/
+fastbreakhoops.com:
+# score 0.5 | Friedman Benda Gallery | dates 19 | osm:tourism=gallery
+friedmanbenda.com:
+# score 0.5 | Greene Naftali Gallery | dates 2 | osm:tourism=gallery | https://greenenaftaligallery.com/
+greenenaftaligallery.com:
+# score 0.5 | Hanson Fitness | dates 1 | osm:leisure=fitness_centre
+hansonfitness.com:
+# score 0.5 | Harbor Fitness | dates 2 | osm:leisure=fitness_centre | https://www.harborfitness.com/
+harborfitness.com:
+# score 0.5 | Heights Casino | dates 1 | osm:leisure=sports_centre
+heightscasino.com:
+# score 0.5 | Henick-Lane Service Corporation | dates 6 | osm:craft
+henick-lane.com:
+# score 0.5 | Hunter Dunbar Projects | dates 10 | osm:tourism=gallery
+hunterdunbarprojects.com:
+# score 0.5 | IRL Gallery | dates 1 | osm:tourism=gallery
+irl-nyc.com:
+# score 0.5 | JJ Murphy Gallery | dates 1 | osm:tourism=gallery | https://jjmurphygallery.com/
+jjmurphygallery.com:
+# score 0.5 | Kravets Wehby Gallery | dates 30 | osm:tourism=gallery
+kravetswehbygallery.com:
+# score 0.5 | Lomex | dates 3 | osm:tourism=gallery
+lomex.gallery:
+# score 0.5 | Louis K.Meisel Gallery | dates 12 | osm:tourism=gallery
+meiselgallery.com:
+# score 0.5 | Michael Altman Fine Art | dates 12 | osm:tourism=gallery
+mnafineart.com:
+# score 0.5 | Morgan Presents | dates 2 | osm:tourism=gallery
+morgan-presents.com:
+# score 0.5 | Studio 151 | dates 2 | osm:amenity=music_venue, osm:amenity=theatre | http://www.nublu.net/
+nublu.net:
+# score 0.5 | New York Studio Gallery | dates 1 | osm:shop=art
+nystudiogallery.com:
+# score 0.5 | Perfect Efficiency Air Conditioning | dates 1 | osm:craft
+perfectefficiency.com:
+# score 0.5 | Pomegranate Gallery | dates 1 | osm:tourism=gallery | https://www.pomegranategallery.art/
+pomegranategallery.art:
+# score 0.5 | Praxis Gallery | dates 2 | osm:tourism=gallery
+praxis-art.com:
+# score 0.5 | Rite Plumbing & Heating | dates 3 | osm:craft
+riteplumbingnyc.com:
+# score 0.5 | Royale Galleries | dates 1 | osm:shop=art | https://royalegalleries.com/
+royalegalleries.com:
+# score 0.5 | Ryan Lee Gallery | dates 2 | osm:tourism=gallery
+ryanleegallery.com:
+# score 0.5 | SFA Gallery | dates 20 | osm:tourism=gallery
+sfaprojects.com:
+# score 0.5 | Shin Gallery | dates 2 | osm:tourism=gallery
+shin-gallery.com:
+# score 0.5 | Winter Garden Theatre | dates 1 | osm:amenity=theatre
+shubert.nyc:
+# score 0.5 | SLEEPCENTER | dates 6 | osm:tourism=gallery
+sleepcenterny.org:
+# score 0.5 | SoHo Playhouse | dates 12 | osm:amenity=theatre
+sohoplayhouse.com:
+# score 0.5 | Space 776 | dates 2 | osm:tourism=gallery | https://www.space776.com/
+space776.com:
+# score 0.5 | Sperone Westwater | dates 1 | osm:tourism=gallery
+speronewestwater.com:
+# score 0.5 | Studio Pilates | dates 2 | osm:leisure=fitness_centre
+studiopilates.com:
+# score 0.5 | Sugarlift Gallery | dates 5 | osm:tourism=gallery
+sugarlift.com:
+# score 0.5 | Susan Sheehan Gallery | dates 1 | osm:tourism=gallery
+susansheehangallery.com:
+# score 0.5 | Synima New York | dates 1 | osm:amenity=studio | https://www.synima.com/
+synima.com:
+# score 0.5 | Thalia Spanish Theatre | dates 4 | osm:amenity=theatre
+thaliatheatre.org:
+# score 0.5 | The Bushwick Starr | dates 6 | osm:amenity=theatre
+thebushwickstarr.org:
+# score 0.5 | The Dance Studio of Park Slope | dates 1 | osm:leisure=dance | https://thedancestudiops.com/
+thedancestudiops.com:
+# score 0.5 | The Hole | dates 4 | osm:tourism=gallery
+thehole.com:
+# score 0.5 | Ulrik Gallery | dates 2 | osm:tourism=gallery
+ulrik.nyc:

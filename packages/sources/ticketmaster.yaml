@@ -1,0 +1,40 @@
+# Ticketmaster Discovery v2.
+# The first source with real music/theatre/culture volume;
+# see src/locale_pipeline/adapters/ticketmaster/adapter.py's module docstring.
+slug: ticketmaster
+name: Ticketmaster Discovery v2
+display_name: Ticketmaster
+base_url: https://app.ticketmaster.com/discovery/v2/
+tier: 1
+method: api                      # REST search API, latlong+radius, date-sliced (paging is capped, see slicing.py)
+tos_status: allowed              # see tos_note; flagged for confirmation, not independently verified
+tos_note: >
+  Ticketmaster's Discovery API terms (as understood, NOT re-read in this session — flag for
+  confirmation before relying on this classification further) permit non-commercial use with
+  attribution, and require every listing to link back to Ticketmaster's own event/ticket page.
+  Locale already links back to the source by design for every event (D1), so this is a
+  structural fit rather than a special case for this source. Verified live against the
+  Discovery v2 `events.json` endpoint this session (2026-09-10): free tier is 5,000 calls/day,
+  5 req/s; deep paging is capped at ~1,000 results per query (HTTP 400 "Results limit exceeded"
+  past `page=4` at `size=200`); every performance of a show is a separate API event, grouped at
+  harvest time on (primary attraction id, venue id, normalised name) — see grouping.py for the
+  measured numbers and the two corrections (attraction id absent on ~5% of performances;
+  attraction id alone is not sufficient, e.g. "NFL" spans multiple fixtures/venues).
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Ticket availability and event data provided by Ticketmaster. Every event links back to its
+  Ticketmaster event page (see EventCandidate.ticket_url).
+rate_limit_per_sec: 4.0          # meaningfully under the documented 5 req/s ceiling, not right at it
+requires_browser: false
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null                # not applicable: REST JSON, not page JSON-LD
+enabled: true
+cities: [london, nyc, chicago, seattle]
+linker: ticketmaster
+harvest_module: locale_pipeline.adapters.ticketmaster.adapter
+harvest_options: [days, max_requests, dev_cache]
+readme_kind: "API"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-ticketmaster

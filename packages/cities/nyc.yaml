@@ -1,0 +1,6 @@
+# City facts read by `make seed-city CITY=nyc` (locale_pipeline.seed.city).
+# Nominatim resolves this to OSM relation 175905, the five-borough city boundary.
+slug: nyc
+query: New York City, New York, United States
+tz: America/New_York
+country: US

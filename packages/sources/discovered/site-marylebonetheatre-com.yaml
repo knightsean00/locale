@@ -1,0 +1,24 @@
+slug: site-marylebonetheatre-com
+name: Marylebone Theatre
+display_name: Marylebone Theatre
+base_url: https://marylebonetheatre.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on marylebonetheatre.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.marylebonetheatre.com/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Marylebone Theatre
+  point:
+  - 51.5249154
+  - -0.1604768

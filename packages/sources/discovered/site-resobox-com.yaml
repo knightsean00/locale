@@ -1,0 +1,24 @@
+slug: site-resobox-com
+name: Resobox
+display_name: Resobox
+base_url: https://resobox.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on resobox.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://resobox.com/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Resobox
+  point:
+  - 40.724844
+  - -73.9878407

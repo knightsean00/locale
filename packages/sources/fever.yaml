@@ -1,0 +1,52 @@
+# Fever (feverup.com).
+# An HTML-crawl source: plan pages read from the page state Fever's own front end ships
+# (`serverapp-state`), no API call and no model. See src/locale_pipeline/adapters/fever/adapter.py.
+slug: fever
+name: Fever
+display_name: Fever
+base_url: https://feverup.com/
+tier: 1                          # name, venue, address, coordinates, session range and price on every plan page
+method: crawl                    # city + category pages -> /m/{id} plan pages
+tos_status: prohibited           # terms of use 8.1 E(vi) forbid automated access; no permission asked. POC build by the user's decision.
+tos_note: >
+  Terms of Use (https://feverup.com/legal/terms_en.html, read 2026-10-06). 8.1 E(vi) forbids "accessing,
+  monitoring or copying any content from the Website using any robot, spider, scraper or other automated
+  means or any manual process for any purpose without our express written permission"; E(vii) forbids
+  aggregating its content with other sites' material; 8.1 D forbids collecting content about activities to
+  divert traffic. Nobody has been asked. robots.txt (checked 2026-11-09) for `*` disallows only account,
+  purchase, ticket, */shop/* and /api/4.2/themes/ paths; /en/{city}, /en/{city}/{category} and /m/{id} are
+  open, and no Fever API URL is requested. There is no sitemap, and plan pages carry no Event JSON-LD, so
+  the adapter reads the JSON Fever embeds in each page response for its own front end
+  (`<script id="serverapp-state">`), keeping a whitelist of fields (plan id, name, description, venue name and
+  address, coordinates, first and last session, minimum price, image, categories). Unlisted POC only: the user
+  approved building it on 2026-11-09 despite the clause. Enable for a public release only after written
+  permission. Serves 200 to a plain identifying GET at 1 req/s.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details and ticketing by Fever. Every listing links back to its Fever plan page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the state is server-rendered into the page
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.fever.adapter
+readme_kind: "plan pages, read from the page state its front end embeds"
+readme_terms: "prohibited (terms 8.1 E(vi)), POC only"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-fever
+
+crawl:
+  # Discovery seeds: the city page and its category pages. `{city}` is the token below.
+  page_urls:
+    - https://feverup.com/en/{city}
+  page_url_pattern: '^https://feverup\.com/m/\d+$'
+  # The city's slug in Fever's own plan data (`citySlug`).
+  city_url_tokens:
+    london: london
+  drop_past_events: true
+  max_pages: 100

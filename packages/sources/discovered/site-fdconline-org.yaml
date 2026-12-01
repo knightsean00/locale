@@ -1,0 +1,24 @@
+slug: site-fdconline-org
+name: Flatbush Development Corporation
+display_name: Flatbush Development Corporation
+base_url: https://www.fdconline.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on fdconline.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.fdconline.org/events/list/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Flatbush Development Corporation
+  point:
+  - 40.6360324
+  - -73.9619981

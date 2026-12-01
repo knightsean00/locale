@@ -1,0 +1,304 @@
+{
+ "object": "list",
+ "page": 2,
+ "limit": 50,
+ "has_more": false,
+ "total_count": 22,
+ "data": [
+  {
+   "_id": "s101",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-weekly",
+   "active": true,
+   "name": "Level 2 Tumbling",
+   "description": "About Level 2 Tumbling.",
+   "time_start": 1792087200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-weekly",
+    "name": "Level 2 Tumbling",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s102",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-weekly",
+   "active": true,
+   "name": "Level 2 Tumbling",
+   "description": "About Level 2 Tumbling.",
+   "time_start": 1792692000,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 12,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-weekly",
+    "name": "Level 2 Tumbling",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s200",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-online",
+   "active": true,
+   "name": "Zoom Stretch",
+   "description": "About Zoom Stretch.",
+   "time_start": 1791565200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-online",
+    "name": "Zoom Stretch",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": true,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s201",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-private",
+   "active": true,
+   "name": "Private Lesson",
+   "description": "About Private Lesson.",
+   "time_start": 1791565200,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": true,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-private",
+    "name": "Private Lesson",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  },
+  {
+   "_id": "s202",
+   "branch_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+   "program_id": "p-weekly",
+   "active": true,
+   "name": "Level 2 Tumbling",
+   "description": "About Level 2 Tumbling.",
+   "time_start": 1796580000,
+   "level": "All Levels",
+   "size": 12,
+   "facility": "f1",
+   "trainers": [
+    "t1"
+   ],
+   "private": false,
+   "booked": 3,
+   "waiting": 0,
+   "duration": 60,
+   "type": "event",
+   "program_obj": {
+    "_id": "p-weekly",
+    "name": "Level 2 Tumbling",
+    "pricing": [
+     {
+      "price": 12,
+      "type": "member",
+      "name": "Pack"
+     },
+     {
+      "price": 10,
+      "type": "payg",
+      "name": "PAYG"
+     }
+    ],
+    "image_url": "https://cdn.example.org/x.png"
+   },
+   "trainers_obj": [
+    {
+     "_id": "t1",
+     "first_name": "Pat",
+     "last_name": "Example",
+     "email": "pat@example.org",
+     "phone": "07000000001"
+    }
+   ],
+   "facility_obj": {
+    "_id": "f1",
+    "name": "Main Hall"
+   },
+   "users_booked": [
+    {
+     "_id": "u1",
+     "first_name": "Sam",
+     "last_name": "Member"
+    }
+   ],
+   "is_online": false,
+   "status": "AVAILABLE"
+  }
+ ]
+}

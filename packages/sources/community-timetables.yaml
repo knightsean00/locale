@@ -1,0 +1,94 @@
+# Community/leisure-centre timetable documents.
+#
+# One `source` row for ALL curated timetable documents, the same shape as
+# ical-venues.yaml rather than OpenActive's one-YAML-per-publisher: what
+# varies between documents is the venue and its timezone, not the harvest
+# method or the ToS framing, and those live in `documents` below.
+#
+# Unlike every other source here, the unit is a DOCUMENT a person chose, not
+# a feed we drain. That is deliberate: a community centre publishes a PDF and
+# nothing else, there is no index to crawl, and a curated list is honest
+# about it: membership of a city is asserted here by whoever added the
+# entry, not derived from a boundary the way OpenActive's and Ticketmaster's
+# per-event geo-filters are. Nothing in the harvest is city-specific.
+slug: timetables
+name: Venue timetable documents (curated)
+display_name: Venue timetables
+base_url: null
+tier: 2
+method: crawl                    # fetch a document by URL; no feed, no cursor, no pagination
+tos_status: ask
+tos_note: >
+  NOT YET ASKED for any publisher here, which is why tos_status is `ask` and not something
+  more comfortable (D2: permission is data, not memory). The three documents below are the
+  local fixtures the tier was built and measured against -- already fetched, cached under
+  var/cache/bench/documents, and read from disk by this adapter, so running it re-fetches
+  nothing and touches no publisher's server. Before pointing an entry at a live URL, record
+  the ask here per publisher: these are municipal parks-and-recreation PDFs, which are
+  usually public-sector open information, but "usually" is not a permission record.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Schedule information reproduced from the venue's own published timetable; every event
+  links back to the source document.
+rate_limit_per_sec: 0.5          # politeness default for the live-URL case; the fixtures are local
+requires_browser: false
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null                # not applicable: a PDF, not page JSON-LD
+# Disabled until every document below has its public `source_url`: events link to the
+# URL the document was downloaded from so users can verify them, and a local path is never a
+# link. The Vancouver fixtures have no known public URL, so they are commented out (an entry
+# without `source_url` fails the config load, which seed-venues and the projection also run).
+enabled: false
+cities: [vancouver-wa]
+linker: timetables
+harvest_module: locale_pipeline.adapters.timetables.adapter
+harvest_options: [max_documents, force, dev_cache]
+readme_kind: "curated documents, local LLM"
+harvest_target: harvest-timetables
+
+# --- adapter-specific (not `source` columns) --------------------------------
+
+# Bounded expansion (expand.recurrence.RecurrencePolicy). Stated explicitly
+# rather than left to the defaults, because for THIS source they are the whole
+# safety argument: a timetable states no end, so 8 weeks is our bound and not
+# the document's, and it is only honest if the re-crawl keeps up with it.
+recurrence_policy:
+  horizon_weeks: 8
+  recrawl_interval_days: 7
+  expire_on_content_change: true
+
+# One entry per curated document. `tz` and `day_first` are per-document, never
+# global: these fixtures are American (America/Los_Angeles, month-first dates
+# like 9/24-11/5) and a London leisure centre's would not be. London is the
+# first city, not the product.
+#
+# `city_slug` is the curator asserting which city the venue is in. It is
+# checked, not trusted: `seed.venues` geocodes the venue name against
+# OpenStreetMap and refuses to store a point that falls outside that city's
+# boundary. The city must already be seeded (locale_pipeline.seed.city);
+# here, `--slug vancouver-wa --tz America/Los_Angeles --country US`.
+# `venue_lat`/`venue_lon` (unused below) override the geocoder for a venue it
+# gets wrong or cannot disambiguate; nothing else may.
+documents: []
+# Every entry needs `source_url`, the public http(s) URL the PDF was downloaded from;
+# `path` (a cached copy to read instead of re-fetching) is optional. Add `source_url:` to each
+# commented entry below, then uncomment it and remove `documents: []` and `enabled: false`.
+#   - path: var/cache/bench/documents/fcc-group-exercise.pdf
+#     venue_name: Firstenburg Community Center
+#     city_slug: vancouver-wa
+#     tz: America/Los_Angeles
+#     day_first: false
+#     tags: [community, sport, family]
+#   - path: var/cache/bench/documents/fcc-dropin-sports.pdf
+#     venue_name: Firstenburg Community Center
+#     city_slug: vancouver-wa
+#     tz: America/Los_Angeles
+#     day_first: false
+#     tags: [community, sport, drop-in]
+#   - path: var/cache/bench/documents/fcc-climbing-wall.pdf
+#     venue_name: Firstenburg Community Center
+#     city_slug: vancouver-wa
+#     tz: America/Los_Angeles
+#     day_first: false
+#     tags: [community, sport, drop-in]

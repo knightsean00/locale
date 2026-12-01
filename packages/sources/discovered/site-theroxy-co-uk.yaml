@@ -1,0 +1,23 @@
+# Squarespace event list. Past rows (eventlist-event--past) are skipped before the model reads the page; a local trial
+# on 2026-11-22 read 46 upcoming events.
+slug: site-theroxy-co-uk
+name: RNB Chess Club
+display_name: RNB Chess Club
+base_url: https://www.theroxy.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on theroxy.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.theroxy.co.uk/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: RNB Chess Club

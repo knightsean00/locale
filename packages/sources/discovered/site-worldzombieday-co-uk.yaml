@@ -1,0 +1,19 @@
+slug: site-worldzombieday-co-uk
+name: 'World Zombie Day: London'
+display_name: 'World Zombie Day: London'
+base_url: https://worldzombieday.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on worldzombieday.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://worldzombieday.co.uk/
+  max_pages: 3
+  drop_past_events: true

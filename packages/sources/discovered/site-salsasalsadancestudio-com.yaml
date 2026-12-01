@@ -1,0 +1,19 @@
+slug: site-salsasalsadancestudio-com
+name: Salsa Salsa Dance Studio
+display_name: Salsa Salsa Dance Studio
+base_url: https://www.salsasalsadancestudio.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on salsasalsadancestudio.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.salsasalsadancestudio.com/events-1/bailamos-juntos-2026-10-09-21-30
+  max_pages: 3
+  drop_past_events: true

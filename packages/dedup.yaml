@@ -1,0 +1,50 @@
+# Dedup policy. Every key here is a
+# field of `locale_pipeline.dedup.policy.DedupPolicy`; an absent key keeps that
+# field's default, and an unknown key is an error rather than a no-op.
+#
+# THE WEIGHTS ARE AN INITIALISATION, NOT A CALIBRATION. There are no labelled
+# duplicate pairs to fit them on, so a score here is an ordering over pairs
+# to review, not a probability, and `triage_cutoff` is a list-shortener, not a
+# merge threshold. Earlier thresholds were calibrated against a scorer that did
+# not exist; the point of leaving this file almost empty is to not do that
+# again. See `dedup.score.fit_hook` for what has to exist before any number
+# here is allowed to claim it was fitted.
+#
+# Nothing here is city-specific, and nothing here may become city-specific:
+# `default_match_radius_m` mirrors `venue.match_radius_m`'s DDL default
+# and is only used when neither side of a pair resolved to a venue row.
+
+# --- blocking ---
+block_window_hours: 6.0            # block window == veto window
+day_precision_date_tolerance_days: 1
+online_title_similarity_floor: 0.4
+
+# --- hard blockers ---
+# `aligned_start` (default) or `overlapping_span` (the literal "non-overlapping spans" rule).
+# See `SameSourceRule` for the reasoning behind the default.
+same_source_rule: aligned_start
+same_source_start_tolerance_minutes: 15.0   # == recompute.OCCURRENCE_DEDUP_TOLERANCE
+
+# --- scoring: UNVALIDATED init weights
+weight_title: 0.35
+weight_venue: 0.25
+weight_start_time: 0.20
+weight_local_date: 0.15                     # start_time signal when a side is day-precision
+weight_distance: 0.10
+weight_organiser: 0.10
+start_time_saturation_minutes: 360.0        # == block_window_hours * 60
+default_match_radius_m: 750
+min_available_signals: 3                    # "never auto-merge on fewer than 3"
+triage_cutoff: 0.0                          # 0 = write every surviving pair
+
+# --- clustering ---
+max_cluster_diameter: 2
+max_cluster_size: 4
+
+# --- the interlock ---
+# Shadow mode. Detect, never merge. Flipping this to true does NOT make the
+# pipeline merge anything (nothing in `dedup.run` can reach `dedup.merge`); it
+# only stops `merge_events` refusing when something calls it directly. Do not
+# flip it before there are labelled pairs to check a merge against: a false
+# merge is unrecoverable (`seed.cim`), a false split is two pins.
+allow_merges: false

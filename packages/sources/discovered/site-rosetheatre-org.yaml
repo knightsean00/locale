@@ -1,0 +1,21 @@
+# Disabled 2026-11-22: the CDN redirects every request to /csq/ with a csq_target_url cookie and x-redirect-reason: no-token,
+# a client-token check; the redirect loops for a plain HTTP client. Not worked around.
+slug: site-rosetheatre-org
+name: Rose Theatre
+display_name: Rose Theatre
+base_url: https://www.rosetheatre.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on rosetheatre.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.rosetheatre.org/whats-on/jane-eyre-xh56
+  max_pages: 3
+  drop_past_events: true

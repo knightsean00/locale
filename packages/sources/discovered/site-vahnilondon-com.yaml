@@ -1,0 +1,24 @@
+slug: site-vahnilondon-com
+name: Vahni / The Shala / Lark Pilates
+display_name: Vahni / The Shala / Lark Pilates
+base_url: https://www.vahnilondon.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on vahnilondon.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.vahnilondon.com/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Vahni / The Shala / Lark Pilates
+  point:
+  - 51.4344831
+  - -0.1031521

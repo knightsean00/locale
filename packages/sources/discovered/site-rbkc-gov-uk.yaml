@@ -1,0 +1,24 @@
+slug: site-rbkc-gov-uk
+name: The Orangery
+display_name: The Orangery
+base_url: https://www.rbkc.gov.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read. Switched off 2026-10-26, see london-council-listings.
+attribution_required: Every listing links back to its page on rbkc.gov.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.rbkc.gov.uk/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Orangery
+  point:
+  - 51.5016859
+  - -0.2040539

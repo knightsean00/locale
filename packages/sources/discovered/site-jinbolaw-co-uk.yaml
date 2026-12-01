@@ -1,0 +1,21 @@
+slug: site-jinbolaw-co-uk
+name: Jin Bo Law Skybar
+display_name: Jin Bo Law Skybar
+base_url: http://www.jinbolaw.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on jinbolaw.co.uk.
+rate_limit_per_sec: 0.2
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://jinbolaw.co.uk/events/
+  max_pages: 3
+  drop_past_events: true
+  mode: jsonld
+  venue_name: Jin Bo Law Skybar

@@ -1,0 +1,24 @@
+slug: site-southlondontheatre-co-uk
+name: South London Theatre
+display_name: South London Theatre
+base_url: https://www.southlondontheatre.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on southlondontheatre.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.southlondontheatre.co.uk/all-events/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: South London Theatre
+  point:
+  - 51.431985
+  - -0.1029527

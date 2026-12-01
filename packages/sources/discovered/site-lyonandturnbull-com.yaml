@@ -1,0 +1,20 @@
+# Disabled 2026-11-22: the site answers with a Vercel Security Checkpoint (HTTP 429 challenge page). Not worked around.
+slug: site-lyonandturnbull-com
+name: Lyon & Turnbull
+display_name: Lyon & Turnbull
+base_url: https://www.lyonandturnbull.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on lyonandturnbull.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.lyonandturnbull.com/events/prints-editions-london
+  max_pages: 3
+  drop_past_events: true

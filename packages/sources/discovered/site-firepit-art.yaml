@@ -1,0 +1,24 @@
+slug: site-firepit-art
+name: Firepit Art Gallery
+display_name: Firepit Art Gallery
+base_url: https://www.firepit.art/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on firepit.art.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.firepit.art/whats-on/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Firepit Art Gallery
+  point:
+  - 51.501906
+  - 0.0073043

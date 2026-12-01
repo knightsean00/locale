@@ -1,0 +1,31 @@
+# Obby (obby.co.uk). No adapter: no public page carries usable dated sessions, so the source is disabled.
+slug: obby
+name: Obby
+display_name: Obby
+base_url: https://obby.co.uk/
+tier: 2
+method: crawl
+tos_status: prohibited           # terms forbid "screen scraping" without a written licence; no permission asked
+tos_note: >
+  Checked 2026-11-09. robots.txt returns 404 (no restriction). Terms (/terms,
+  "last updated May 2018"): "You must not ... use, or cause others to use, any
+  automated system or software to extract content or data from this Website
+  ("screen scraping"), except in cases where you or any applicable third party has
+  entered into a written licence agreement directly with us"; partners@obby.co.uk
+  is the named contact. Not built, for data reasons rather than terms: a class
+  page's EducationEvent `startDate` is the moment of the request (2026-11-09T10:45:35
+  GMT on a page fetched then), `location` is `{}`, and the real availability is a
+  weekly recurrence inside the page's embedded `__NEXT_DATA__` (an internal
+  structure that also carries host contact details). Obby says it "has been
+  acquired by ClassBento", whose own pages carry real dated sessions: see
+  classbento.yaml. The sitemap lists 6 non-class URLs.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Would link every listing back to its Obby page if a usable feed existed.
+rate_limit_per_sec: 0.5
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: false
+linker: crawl

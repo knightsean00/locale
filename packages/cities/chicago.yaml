@@ -1,0 +1,6 @@
+# City facts read by `make seed-city CITY=chicago` (locale_pipeline.seed.city).
+# Nominatim resolves this to OSM relation 122604, the City of Chicago administrative boundary (admin_level 8).
+slug: chicago
+query: Chicago, Illinois, United States
+tz: America/Chicago
+country: US

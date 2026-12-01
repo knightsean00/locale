@@ -1,0 +1,21 @@
+# Disabled 2026-11-22: the page is an 8 KB JavaScript shell with no event content, and it is a global brand page, not a
+# London venue. Nothing a static read can use.
+slug: site-redbull-com
+name: Red Bull Gaming Sphere London
+display_name: Red Bull Gaming Sphere London
+base_url: https://www.redbull.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on redbull.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.redbull.com/gb-en/events/red-bull-sessions
+  max_pages: 3
+  drop_past_events: true

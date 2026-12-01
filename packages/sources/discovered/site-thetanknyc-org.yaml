@@ -1,0 +1,19 @@
+slug: site-thetanknyc-org
+name: The Tank
+display_name: The Tank
+base_url: https://www.thetanknyc.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on thetanknyc.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://thetanknyc.org/calendar-1/scape
+  max_pages: 3
+  drop_past_events: true

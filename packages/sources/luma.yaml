@@ -1,0 +1,67 @@
+# Luma (luma.com, formerly lu.ma).
+# An HTML-crawl source: the city's discover pages carry the Event JSON-LD, so no
+# event page is fetched and no model call is made. See
+# src/locale_pipeline/adapters/luma/adapter.py.
+slug: luma
+name: Luma
+display_name: Luma
+base_url: https://luma.com/
+tier: 2                          # full Event JSON-LD with coordinates, but no description on browse pages
+method: sitemap                  # sitemap -> /discover/{city}/{category} pages, plus the city page
+tos_status: grey                 # no scraping clause in the terms. NOBODY HAS BEEN ASKED.
+tos_note: >
+  robots.txt (checked 2026-10-06) has only a `User-agent: Googlebot` group (Disallow
+  /social-share, /in/, /company/, /session-*) and names https://sitemap.luma.com/sitemap.xml;
+  no group applies to us, and this adapter still never requests those paths. The terms at
+  /terms (checked 2026-10-06) have no scraping or automated-access clause. Their IP section
+  says Site Content may not be reproduced, republished, distributed or otherwise used without
+  express written permission, "except when such actions occur in connection with bona fide
+  uses of the Service through our publicly supported interfaces". Locale reads public pages
+  only, stores event facts (no host names) and links back, and does not use api.lu.ma or the
+  paid public API. Nobody has been asked, so this stays `grey`.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details published by hosts on Luma. Every listing links back to its Luma event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the Event JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london, nyc, chicago, seattle]
+linker: crawl
+harvest_module: locale_pipeline.adapters.luma.adapter
+readme_kind: "city page and sitemap crawl, JSON-LD"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-luma
+
+# The city's own page, not in the sitemap. `{city}` is the token below.
+city_page_url: https://luma.com/{city}
+
+# Adapter-specific (not a `source` column); see adapters/crawl/config.py.
+crawl:
+  sitemap_urls:
+    - https://sitemap.luma.com/sitemap.xml
+
+  # /discover/{city}/{category}: about a dozen categories per city. The
+  # sitemap's other URLs are single events and calendars, with no city.
+  page_url_pattern: '^https://luma\.com/discover/[a-z0-9-]+/[a-z0-9-]+$'
+
+  # The city page `/{city}` and its category pages `/discover/{city}/...`.
+  city_url_pattern: '^https://luma\.com/(discover/)?{city}(/|$)'
+  city_url_tokens:
+    london: london
+    nyc: nyc    # luma.com/nyc and /discover/nyc/{category}, verified 2026-10-07
+    # Verified 2026-10-26: luma.com/{chicago,seattle} answer 200 with Event JSON-LD, and
+    # the sitemap lists 12 /discover/{city}/{category} pages for each.
+    chicago: chicago
+    seattle: seattle
+
+  # The lists show upcoming events only.
+  drop_past_events: true
+
+  # No type_tags: every node is a bare `Event`.
+
+  max_pages: 40

@@ -1,0 +1,19 @@
+slug: site-thesegalcenter-org
+name: Martin E. Segal Theatre Center
+display_name: Martin E. Segal Theatre Center
+base_url: https://thesegalcenter.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on thesegalcenter.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.thesegalcenter.org/event-details/the-robert-wilson-yearbook-launch-1
+  max_pages: 3
+  drop_past_events: true

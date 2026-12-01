@@ -1,0 +1,95 @@
+# Domains that are platforms, not businesses. A seed pointing at one is dropped
+# at seed time: the platform's own listings come from its adapter, or are not
+# ours to take. Booking platforms listed in booking_widgets.yaml are excluded
+# too, without being repeated here.
+#
+# A name matches itself and any subdomain. A trailing .* matches any suffix
+# (eventbrite.* is eventbrite.com, eventbrite.co.uk, ...).
+domains:
+  # Ticketing and event marketplaces
+  - dice.fm
+  - meetup.com
+  - better.org.uk
+  - designmynight.com
+  - eventbrite.*
+  - ticketmaster.*
+  - skiddle.com
+  - fatsoma.com
+  - universe.com
+  - ents24.com
+  - fever.co
+  - feverup.com
+  - seetickets.com
+  - wegottickets.com
+  - ticketweb.*
+  - songkick.com
+  - bandsintown.com
+  - residentadvisor.net
+  - ra.co
+  - quicket.co.za
+  - lu.ma
+  - luma.com
+  - partiful.com
+  - allevents.in
+  - eventful.com
+  - timeout.com
+  - visitlondon.com
+  - tripadvisor.*
+  - viator.com
+  - getyourguide.*
+  - airbnb.*
+  - groupon.*
+
+  # Social and link-in-bio
+  - facebook.com
+  - fb.com
+  - fb.me
+  - instagram.com
+  - x.com
+  - twitter.com
+  - tiktok.com
+  - linktr.ee
+  - linktree.com
+  - youtube.com
+  - youtu.be
+  - linkedin.com
+  - pinterest.*
+  - threads.net
+  - bsky.app
+  - whatsapp.com
+  - wa.me
+  - t.me
+  - patreon.com
+  - substack.com
+  - beacons.ai
+  - bio.link
+  - lnk.bio
+  - carrd.co
+  - allmylinks.com
+  - tumblr.com
+  - vimeo.com
+  - flickr.com
+  - yelp.*
+
+  # Maps, search, reference
+  - google.*
+  - goo.gl
+  - g.page
+  - maps.app.goo.gl
+  - apple.com
+  - openstreetmap.org
+  - wikipedia.org
+  - wikimedia.org
+  - wikidata.org
+
+  # URL shorteners
+  - bit.ly
+  - tinyurl.com
+  - t.co
+  - ow.ly
+  - buff.ly
+  - is.gd
+  - rebrand.ly
+  - cutt.ly
+  - shorturl.at
+  - lnkd.in

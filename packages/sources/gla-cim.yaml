@@ -1,0 +1,31 @@
+# GLA Cultural Infrastructure Map: venue seed.
+# Not a crawl source: fetched once (cached) to seed `venue` before any crawl runs,
+# so the 0.25-weight venue dedup signal fires from the first ingested event.
+slug: gla-cim
+name: GLA Cultural Infrastructure Map (London Datastore)
+display_name: GLA Cultural Infrastructure Map
+base_url: https://data.london.gov.uk/dataset/cultural-infrastructure-map
+tier: 1
+method: api                      # bulk file download + postcodes.io reverse geocode, not a crawl
+tos_status: open                 # OGL v3: facts + attribution, no permission needed
+tos_note: >
+  Three CKAN releases used, oldest-to-newest is NOT a superset so all three are merged
+  (see src/locale_pipeline/seed/cim.py): CIM 2019 (2ko88), CIM 2023 (23697), CIM 2025/2026
+  (2rj5o). The 2026 release's per-file licence metadata field is blank on the Datastore
+  page; treated as OGL v3 per Datastore's stated default, but that inference is unverified
+  for this specific resource and should be re-checked if the GLA ever disputes it.
+  DELIBERATELY EXCLUDED: 2ko88's Pubs.csv (4,098 rows, tempting). The dataset notes say it
+  "Contains CAMRA data", which is a sub-licence, not OGL, and unresolved — plus it is
+  2019-vintage. Do not add it without resolving the CAMRA licence question first.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Contains public sector information licensed under the Open Government Licence v3.0.
+rate_limit_per_sec: 1.0          # politeness default; postcodes.io fill sleeps ~1s/batch too
+requires_browser: false
+reliability_prior: 0.95          # GLA-published, UPRN-derived geocoding; coverage varies by typology
+jsonld_trust: null                # not applicable: this is a bulk file source, not HTML
+enabled: true
+cities: [london]
+linker: none
+readme_kind: "open dataset (venue seed)"

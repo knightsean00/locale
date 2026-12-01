@@ -1,0 +1,24 @@
+slug: site-gaycenter-org
+name: NYC LGBT Community Center
+display_name: NYC LGBT Community Center
+base_url: https://gaycenter.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on gaycenter.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://gaycenter.org/calendar/list/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: NYC LGBT Community Center
+  point:
+  - 40.7380132
+  - -74.0010581

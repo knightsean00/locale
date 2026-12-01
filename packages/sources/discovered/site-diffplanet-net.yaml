@@ -1,0 +1,21 @@
+slug: site-diffplanet-net
+name: Different Planet
+display_name: Different Planet
+base_url: https://www.diffplanet.net/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on diffplanet.net.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://diffplanet.net/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Different Planet

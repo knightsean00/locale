@@ -1,0 +1,24 @@
+slug: site-yogapoint-co-uk
+name: Yoga point
+display_name: Yoga point
+base_url: https://yogapoint.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on yogapoint.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://yogapoint.co.uk/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Yoga point
+  point:
+  - 51.4559897
+  - -0.1112421

@@ -1,0 +1,24 @@
+slug: site-benoakleygallery-com
+name: Ben Oakley Gallery
+display_name: Ben Oakley Gallery
+base_url: https://www.benoakleygallery.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on benoakleygallery.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.benoakleygallery.com/exhibitions/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Ben Oakley Gallery
+  point:
+  - 51.4811825
+  - -0.0086731

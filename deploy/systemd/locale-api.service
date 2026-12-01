@@ -1,0 +1,15 @@
+[Unit]
+Description=Locale: Go read API on :8787
+
+[Service]
+WorkingDirectory=%h/dev/locale/apps/api
+EnvironmentFile=%h/dev/locale/.env
+# Docker is a system service a user unit cannot order on, so wait for Postgres on TCP instead.
+ExecStartPre=/usr/bin/bash -c 'cd %h/dev/locale && for i in $$(seq 1 60); do docker compose exec -T db pg_isready -h 127.0.0.1 -U locale -d locale >/dev/null 2>&1 && exit 0; sleep 1; done; echo "postgres not ready after 60s" >&2; exit 1'
+ExecStart=%h/dev/locale/var/locale-api
+TimeoutStartSec=90
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

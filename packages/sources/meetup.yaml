@@ -1,0 +1,86 @@
+# Meetup, an HTML-crawl source that is not Dice-shaped: here the CITY BROWSE
+# PAGE carries the Event JSON-LD, so a page holds many events and no detail
+# page is ever fetched. See src/locale_pipeline/adapters/meetup/adapter.py for
+# the entry points and for what Meetup does not publish (coordinates).
+slug: meetup
+name: Meetup
+display_name: Meetup
+base_url: https://www.meetup.com/
+tier: 2                          # full Event JSON-LD, but no coordinate anywhere -> off the map
+method: sitemap                  # two sitemaps -> city/topic browse pages; the global events sitemap is never touched
+tos_status: grey                 # unclear, and NOBODY HAS BEEN ASKED. Do not upgrade this.
+tos_note: >
+  robots.txt fetched before any other request (2026-09-29) and honoured in detail, which for
+  Meetup is not a formality -- it publishes SEVERAL `User-agent: *` groups and the
+  restrictions that matter to us are in the later ones:
+    * `Disallow: /*?location=*` and `/*&location=*` -- so the obvious `find/?location=gb--london`
+      browse path is OFF LIMITS. The path form (`/find/gb--london/`) is not covered and is
+      what this adapter uses.
+    * every feed variant of a calendar or an event list (`*/events/atom/*`, `*/events/rss/*`,
+      `*/events/xml/*`, and the `calendar`/`rsvps`/`newest` equivalents) is disallowed. Those
+      are NEVER fetched, which is worth stating plainly because a feed is exactly what an
+      aggregator would reach for first.
+    * `/gql*`, `/meetup_api*`, `/api*`, `/_next/data/*`, `/files/`, `/fb/`, `/preview/`, `/n/*`
+      -- none touched.
+  `events-index-sitemap.xml` is published and deliberately NOT used: it is 12 gzipped shards
+  covering the whole world with no geography in the URLs, and fetching the planet to filter
+  for one city is both wasteful and rude. The two sitemaps below are city-scoped.
+  Verified 200 to a plain identifying GET; no bot block, no browser needed.
+  What is outstanding is the D2 email (PLAN.md 5.4): Meetup is commercial and may see a
+  non-profit aggregator as competitive. Ask anyway; take no for an answer, and record the
+  date and contact in THIS FILE.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details published by Meetup group organisers via Meetup. Every listing links back to
+  its Meetup event page (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0          # 1 req/s; a city's browse corpus is a few hundred pages, so minutes not hours
+requires_browser: false          # the Event JSON-LD is server-rendered on browse pages
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null               # ditto
+enabled: true
+cities: [london, nyc, chicago, seattle]
+linker: crawl
+harvest_module: locale_pipeline.adapters.meetup.adapter
+readme_kind: "city page crawl, JSON-LD"
+harvest_target: harvest-meetup
+
+# Adapter-specific (not a `source` column); see adapters/crawl/config.py.
+crawl:
+  sitemap_urls:
+    # /find/{country}--{city}/: one entry per city worldwide.
+    - https://www.meetup.com/cities_sitemap_index.xml
+    # /{locale}/find/{country}--{city}/{topic}/: many distinct topics per
+    # city. The locale prefix is stripped by
+    # MeetupAdapter.canonical_page_url before anything is fetched.
+    - https://www.meetup.com/find-international-index-sitemap.xml
+    # The same, for US cities (the international one holds none).
+    - https://www.meetup.com/find-usa-index-sitemap.xml
+
+  # A city browse page, with or without a topic. This is the EXTRACTION page
+  # for this source, not a discovery page; see the adapter docstring.
+  page_url_pattern: '^https://www\.meetup\.com/find/[a-z]{2}--[^/]+/([^/]+/)?$'
+
+  # Meetup's city token is `{country}--{city}`, which is not our city slug,
+  # which is exactly why this is a lookup in config and not a rule in code.
+  city_url_pattern: '/find/{city}/'
+  city_url_tokens:
+    london: gb--london
+    # Meetup files NYC groups under one city page per borough area, so the
+    # token is an alternation (a token is substituted into the regex above).
+    # Queens has no city page of its own, only neighbourhoods; not listed.
+    nyc: (?:us--ny--new-york|us--ny--brooklyn|us--ny--bronx|us--ny--staten-island)
+    # US sitemap, 2026-10-26: 494 `us--il--chicago` and 447 `us--wa--seattle` browse
+    # URLs, and both city pages answer 200 with Event JSON-LD. Neither has neighbourhood
+    # city pages. Evanston, Oak Park, Bellevue and Tacoma are outside the city; left out.
+    chicago: us--il--chicago
+    seattle: us--wa--seattle
+
+  # No type_tags on purpose. Meetup's subtypes are not trustworthy: a
+  # sketching walk in Southbank is published as `ScreeningEvent`, and browse pages emit
+  # a bare `Event` for everything. Mapping either would be inventing a tag, so
+  # Meetup events carry none until something better than the subtype exists.
+
+  # Bounded by default: a full city set is hundreds of browse pages, and a
+  # fraction of them is already a few thousand events.
+  max_pages: 120

@@ -1,0 +1,24 @@
+slug: site-lincolnsinn-org-uk
+name: The Honourable Society of Lincoln's Inn
+display_name: The Honourable Society of Lincoln's Inn
+base_url: https://www.lincolnsinn.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on lincolnsinn.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.lincolnsinn.org.uk/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Honourable Society of Lincoln's Inn
+  point:
+  - 51.5167519
+  - -0.1143657

@@ -1,0 +1,24 @@
+{
+ "user": {
+  "_id": "guest",
+  "first_name": "Guest",
+  "last_name": "User",
+  "phone": "123",
+  "type": "GUEST"
+ },
+ "token": "test-guest-token",
+ "branch": {
+  "_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+  "name": "Test Gym",
+  "phone": "07000000000",
+  "email": "owner@example.org",
+  "address": {
+   "street": "1 Test Street",
+   "city": "London",
+   "postal_code": "E1 0AA",
+   "latitude": 51.51,
+   "longitude": -0.05,
+   "timezone_id": "Europe/London"
+  }
+ }
+}

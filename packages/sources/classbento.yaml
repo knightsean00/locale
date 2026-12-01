@@ -1,0 +1,58 @@
+# ClassBento (classbento.co.uk), which also carries Obby's classes.
+# A sitemap crawl of class pages; tier-0 JSON-LD, no model call.
+# See src/locale_pipeline/adapters/classbento/adapter.py for what it publishes.
+slug: classbento
+name: ClassBento
+display_name: ClassBento
+base_url: https://classbento.co.uk/
+tier: 2                          # dated sessions and prices, but a neighbourhood centroid instead of a venue
+method: sitemap
+tos_status: prohibited           # terms 5.1 forbid automated collection without written consent; no permission asked
+tos_note: >
+  Checked 2026-11-09. robots.txt (200): named groups only for other bots
+  (MJ12bot, SeekportBot, Awario, Pinterestbot); the `*` group is empty, so
+  nothing is disallowed for us. Terms of use (/terms-and-conditions) clause 5.1:
+  "(d) conduct any systematic or automated data collection activities (including
+  without limitation scraping, data mining, data extraction and data harvesting)
+  on or in relation to our website without our express written consent; (e)
+  access or otherwise interact with the Platform using any robot, spider or other
+  automated means, except for the purpose of search engine indexing"; 4.5 also
+  forbids republishing material on another site for a commercial purpose. Built
+  anyway by the user's decision of 2026-11-09 (unlisted POC); nobody has been asked.
+  Permission route: hi@classbento.co.uk (docs/BACKLOG.md). Plain identifying GET
+  returns 200, no bot block. Only the class pages' public Event markup is read;
+  `review`, `author` and `performer` fields are dropped and no host is named.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Class details and booking by ClassBento. Every listing links back to its
+  ClassBento class page (EventCandidate.ticket_url).
+rate_limit_per_sec: 0.5          # pages are ~600 KB each
+requires_browser: false          # the EducationEvent JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.classbento.adapter
+readme_kind: "sitemap crawl, `EducationEvent` JSON-LD"
+readme_terms: "prohibited (terms 5.1), POC only"
+harvest_target: harvest-classbento
+
+crawl:
+  sitemap_urls:
+    - https://classbento.co.uk/sitemap-classes-1.xml
+    - https://classbento.co.uk/sitemap-classes-2.xml
+    - https://classbento.co.uk/sitemap-classes-3.xml
+    - https://classbento.co.uk/sitemap-classes-4.xml
+    - https://classbento.co.uk/sitemap-classes-5.xml
+    - https://classbento.co.uk/sitemap-classes-6.xml
+    - https://classbento.co.uk/sitemap-classes-7.xml
+  # A class page is a flat slug; `/images/...` and teacher or venue paths have a slash.
+  page_url_pattern: '^https://classbento\.co\.uk/[^/?#]+$'
+  # The city is the last word of the slug (a minority of London classes use a neighbourhood and are missed).
+  city_url_pattern: '-{city}$'
+  city_url_tokens:
+    london: london
+  drop_past_events: true
+  max_pages: 200

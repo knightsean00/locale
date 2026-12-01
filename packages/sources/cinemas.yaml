@@ -1,0 +1,93 @@
+# Cinema showtimes.
+# One source for cinema websites that publish their programme in server-rendered pages. One film at
+# one cinema is one event whose occurrences are its showings in the next `window_days`. Readers live
+# in src/locale_pipeline/adapters/cinemas/readers/; each cinema below names its reader and the seeded
+# venue it is. See src/locale_pipeline/adapters/cinemas/adapter.py.
+slug: cinemas
+name: Cinema listings
+display_name: Cinema websites
+base_url: https://riocinema.org.uk/
+tier: 1
+method: crawl
+tos_status: grey                 # no automated-access clause found, and NOBODY HAS BEEN ASKED. Do not upgrade this.
+tos_note: >
+  Checked 2026-11-09. Each site is fetched with the project's identifying User-Agent, one listing
+  page per cinema, at most one request a second, robots.txt first. robots.txt: Prince Charles
+  disallows only /prince-charles-cinema/booknow/ (never requested, the film page is the link back);
+  Genesis, Phoenix, Lexi and Rio publish none; Castle and The Garden Cinema allow everything.
+  Terms: the Genesis, Castle and Garden terms pages carry no clause on automated access; the Rio,
+  Phoenix, Lexi and Prince Charles terms pages were not found. Nobody has been asked. Not built, by
+  evidence: Odeon (queue-it waiting-room redirect on every URL), Curzon, BFI (Cloudflare challenge on a
+  plain GET), Everyman (showtimes only under /theaters/, disallowed by robots.txt), Cineworld
+  (showtimes only under the disallowed /theaters/ and the client-side booking app), Vue (showtimes
+  load through a client-side API; /showing/ and /book-tickets/ disallowed), Picturehouse (showtimes
+  load through an undocumented POST API, needs sign-off first).
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Showtimes from each cinema's own website. Every listing links back to the cinema's public film page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 0.5
+requires_browser: false
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.cinemas.adapter
+readme_kind: "Rio, Phoenix, Lexi, Prince Charles, Genesis, Castle and Garden: one film at one cinema is one event, its showings the occurrences, 14-day window"
+harvest_target: harvest-cinemas
+
+# Adapter-specific (not a `source` column).
+cinemas:
+  window_days: 14
+  sites:
+    london:
+      - key: rio
+        name: Rio Cinema
+        reader: savoy
+        url: https://riocinema.org.uk/Rio.dll/Home
+        address: 107 Kingsland High Street
+        postcode: E8 2PB
+        point: [51.54963, -0.07572]
+      - key: phoenix-east-finchley
+        name: Phoenix (East Finchley)
+        reader: savoy
+        url: https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Home
+        address: 52 High Road, East Finchley
+        postcode: N2 9PJ
+        point: [51.58850, -0.16369]
+      - key: lexi
+        name: The Lexi Cinema
+        reader: savoy
+        url: https://thelexicinema.co.uk/TheLexiCinema.dll/Home
+        address: 194b Chamberlayne Road
+        postcode: NW10 3JU
+        point: [51.53759, -0.22262]
+      - key: prince-charles
+        name: Prince Charles Cinema
+        reader: prince_charles
+        url: https://princecharlescinema.com/whats-on/
+        address: 7 Leicester Place
+        postcode: WC2H 7BY
+        point: [51.51144, -0.13019]
+      - key: genesis
+        name: Genesis Cinema
+        reader: genesis
+        url: https://www.genesiscinema.co.uk/GenesisCinema/Whatson
+        address: 93-95 Mile End Road
+        postcode: E1 4UJ
+        point: [51.52147, -0.05124]
+      - key: castle
+        name: The Castle Cinema
+        reader: castle
+        url: https://thecastlecinema.com/
+        address: 64-66 Brooksby's Walk
+        postcode: E9 6DA
+        point: [51.55129, -0.04329]
+      - key: garden
+        name: The Garden Cinema
+        reader: garden
+        url: https://www.thegardencinema.co.uk/
+        address: 39-41 Parker Street
+        postcode: WC2B 5PQ

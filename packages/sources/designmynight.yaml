@@ -1,0 +1,60 @@
+# DesignMyNight.
+# An HTML-crawl source: sitemap discovery, tier-0 JSON-LD extraction, no model
+# call on this path. See src/locale_pipeline/adapters/designmynight/adapter.py.
+slug: designmynight
+name: DesignMyNight
+display_name: DesignMyNight
+base_url: https://www.designmynight.com/
+tier: 1                          # one schema.org Event node per event page
+method: sitemap                  # sitemap index -> shards -> event pages; no traversal
+tos_status: grey                 # no scraping clause, but commercial use needs a licence. NOBODY HAS BEEN ASKED.
+tos_note: >
+  robots.txt for `User-agent: *` disallows /users/, /book/, /api/, /emails/, /images/, any
+  `*search?` URL and other cities' /whats-on; it names /sitemap.xml as the sitemap and does
+  not disallow /london/. This adapter never requests /book/, /api/ or a URL with a query
+  string. The terms of use have no automated-access clause, but 9.3 requires a licence for
+  commercial use of the site's materials; Locale is non-commercial, which arguably puts it
+  outside 9.3, and nobody has been asked, so this stays `grey`.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details and ticketing by DesignMyNight. Every listing links back to its DesignMyNight
+  event page (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0
+requires_browser: false          # the Event JSON-LD is server-rendered
+reliability_prior: null
+jsonld_trust: null
+enabled: true
+cities: [london]
+linker: crawl
+harvest_module: locale_pipeline.adapters.designmynight.adapter
+readme_kind: "sitemap crawl"
+# Its location name is sometimes an organiser (e.g. a person's name), not a venue.
+venue_coordinates_trusted: false
+harvest_target: harvest-designmynight
+
+# Adapter-specific (not a `source` column); see adapters/crawl/config.py.
+crawl:
+  sitemap_urls:
+    - https://www.designmynight.com/sitemap.xml
+
+  # An event page: /{city}/whats-on/{category}/{slug}, or
+  # /{city}/{bars|pubs|clubs|restaurants|event-space}/{area}/{venue}/{slug}.
+  # The two-segment venue form (/{type}/{area}/{venue}) is a venue page with no
+  # Event markup and is indistinguishable from a venue-without-area event page,
+  # so it is left out.
+  page_url_pattern: '^https://www\.designmynight\.com/[a-z-]+/(whats-on/[^/?#]+/[^/?#]+|(bars|pubs|clubs|restaurants|event-space)/[^/?#]+/[^/?#]+/[^/?#]+)$'
+
+  # The city is the first path segment.
+  city_url_pattern: '^https://www\.designmynight\.com/{city}/'
+  city_url_tokens:
+    london: london
+
+  # The sitemap still lists pages from 2013 onwards. Only pages modified
+  # within this many days are fetched, and events already over are dropped.
+  lastmod_window_days: 120
+  drop_past_events: true
+
+  # No type_tags: every page declares a bare `Event`.
+
+  max_pages: 300

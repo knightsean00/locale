@@ -1,0 +1,26 @@
+# Squarespace event list. Past rows (eventlist-event--past) are skipped before the model reads the page; a local trial
+# on 2026-11-22 read 15 upcoming events.
+slug: site-wthcommunityspace-com
+name: Walworth Town Hall Community Space
+display_name: Walworth Town Hall Community Space
+base_url: https://wthcommunityspace.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on wthcommunityspace.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://wthcommunityspace.com/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Walworth Town Hall Community Space
+  point:
+  - 51.4910074
+  - -0.0970355

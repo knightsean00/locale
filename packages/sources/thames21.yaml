@@ -1,0 +1,38 @@
+# Hand-written, so it lives here and not in discovered/ (discover-export owns that
+# directory). The slug keeps the site-<domain> form so existing rows stay attached.
+# Thames21's events calendar is
+# The Events Calendar (WordPress), whose list pages carry schema.org Event JSON-LD
+# with Place, PostalAddress and GeoCoordinates. Every event is a volunteering
+# session, hence default_tags.
+slug: site-thames21-org-uk
+name: Thames21
+display_name: Thames21
+base_url: https://www.thames21.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: >
+  Checked 2026-11-20. robots.txt has an empty Disallow for every agent. The site
+  has no terms-of-use page; the only legal page is the privacy policy, which says
+  nothing about copying, scraping or automated access. Nobody has been asked. The
+  site's `?ical=` export URLs are never requested (one answered a WAF 403 in
+  research, treated as blocked). Only the public list pages are read, at 0.5 req/s.
+attribution_required: Every listing links back to its page on thames21.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+linker: crawl
+harvest_module: locale_pipeline.adapters.crawl.generic
+harvest_target: harvest-thames21
+readme_kind: "events calendar list pages, JSON-LD (volunteering sessions)"
+crawl:
+  page_urls:
+  - https://www.thames21.org.uk/events/
+  - https://www.thames21.org.uk/events/list/page/2/
+  - https://www.thames21.org.uk/events/list/page/3/
+  max_pages: 3
+  drop_past_events: true
+  default_tags:
+  - volunteering

@@ -1,0 +1,19 @@
+slug: site-forestparktrust-org
+name: Oak Ridge
+display_name: Oak Ridge
+base_url: https://forestparktrust.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on forestparktrust.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://forestparktrust.org/events/718-hort-helpers-forest-yns8p-2bgle-ewala-fbsjy
+  max_pages: 3
+  drop_past_events: true

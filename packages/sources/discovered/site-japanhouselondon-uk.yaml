@@ -1,0 +1,26 @@
+# Disabled 2026-11-22: /whats-on/ gives the listing reader only navigation links (Support Us, Jobs, Visit), which it
+# turned into false events; event detail pages have JSON-LD but no listing page does. Needs a listing-aware reader.
+slug: site-japanhouselondon-uk
+name: Japan House
+display_name: Japan House
+base_url: https://japanhouselondon.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on japanhouselondon.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.japanhouselondon.uk/whats-on/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Japan House
+  point:
+  - 51.5013496
+  - -0.1916822

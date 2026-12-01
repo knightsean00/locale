@@ -1,0 +1,32 @@
+# Booking platforms that small businesses embed or link to. The probe records
+# which of these a site uses; a platform shared by many candidates may justify
+# one platform adapter covering all of them. These domains are also dropped as
+# candidates themselves (they are platforms, not businesses).
+#
+# A host matches itself and any subdomain; a trailing .* matches any suffix.
+widgets:
+  glofox: [glofox.com]
+  bookwhen: [bookwhen.com]
+  tickettailor: [tickettailor.com]
+  ticketsource: [ticketsource.co.uk, ticketsource.com, ticketsource.us]
+  acuity: [acuityscheduling.com, as.me]
+  mindbody: [mindbodyonline.com, mindbody.io, healcode.com]
+  teamup: [teamup.com, goteamup.com]
+  momence: [momence.com]
+  gymcatch: [gymcatch.com]
+  classforkids: [classforkids.co.uk]
+  bsport: [bsport.io]
+  eversports: [eversports.*]
+  simplybook: [simplybook.me, simplybook.it]
+  bookeo: [bookeo.com]
+  eventbrite: [eventbrite.*]
+  fareharbor: [fareharbor.com]
+  calendly: [calendly.com]
+  setmore: [setmore.com]
+  squareup: [square.site, squareup.com]
+  pike13: [pike13.com]
+  ticketsolve: [ticketsolve.com]
+  trybe: [trybe.one]
+  wodify: [wodify.com]
+  zenplanner: [zenplanner.com]
+  classpass: [classpass.com]

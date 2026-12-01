@@ -1,0 +1,19 @@
+slug: site-ten-co-uk
+name: Little Venice Pilates & Physiotherapy
+display_name: Little Venice Pilates & Physiotherapy
+base_url: https://www.ten.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on ten.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.ten.co.uk/class-timetable
+  max_pages: 3
+  drop_past_events: true

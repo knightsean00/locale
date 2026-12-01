@@ -1,0 +1,23 @@
+# Listing page since 2026-11-22. Some rows come out with the title 'Price Buy Tickets' (listing-reader quality) and the
+# venue is the operator's name with no point, so most events will not reach the map until a venue is set.
+slug: site-comedycarnival-co-uk
+name: Leviathan Entertainment Limited
+display_name: Leviathan Entertainment Limited
+base_url: http://www.comedycarnival.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on comedycarnival.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://comedycarnival.co.uk/events/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Leviathan Entertainment Limited

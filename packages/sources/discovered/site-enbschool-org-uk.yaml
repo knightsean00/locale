@@ -1,0 +1,19 @@
+slug: site-enbschool-org-uk
+name: English National Ballet School
+display_name: English National Ballet School
+base_url: https://www.enbschool.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on enbschool.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.enbschool.org.uk/event/adult-ballet-workshops-december/
+  max_pages: 3
+  drop_past_events: true

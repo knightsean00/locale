@@ -1,0 +1,26 @@
+# Disabled 2026-11-22: the only feed found is a Google Calendar .ics and calendar.google.com's robots.txt disallows
+# everything but /, so it cannot be fetched. The club's own calendar page is an embed with no static events.
+slug: site-erithyachtclub-org-uk
+name: Erith Yacht Club
+display_name: Erith Yacht Club
+base_url: https://erithyachtclub.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on erithyachtclub.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: false
+cities:
+- london
+crawl:
+  page_urls:
+  - https://calendar.google.com/calendar/ical/calendar%40erithyachtclub.org.uk/public/basic.ics
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Erith Yacht Club
+  point:
+  - 51.4793938
+  - 0.1997066

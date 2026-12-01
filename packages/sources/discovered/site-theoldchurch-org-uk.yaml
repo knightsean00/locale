@@ -1,0 +1,24 @@
+slug: site-theoldchurch-org-uk
+name: The Old Church
+display_name: The Old Church
+base_url: https://www.theoldchurch.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on theoldchurch.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.theoldchurch.org.uk/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Old Church
+  point:
+  - 51.561372
+  - -0.0847068

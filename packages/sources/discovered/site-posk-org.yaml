@@ -1,0 +1,24 @@
+slug: site-posk-org
+name: Polish Social and Cultural Association
+display_name: Polish Social and Cultural Association
+base_url: https://posk.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on posk.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://posk.org/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Polish Social and Cultural Association
+  point:
+  - 51.4935328
+  - -0.2374235

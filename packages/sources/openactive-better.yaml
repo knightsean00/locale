@@ -1,0 +1,37 @@
+# OpenActive publisher: Better (GLL), leisure-centre sport/activity sessions.
+# One adapter (src/locale_pipeline/adapters/openactive/adapter.py) serves every
+# OpenActive publisher; this file is what parameterises it for Better. Add a
+# second publisher by copying this file with a new slug + dataset_site_url,
+# never by touching adapter.py.
+slug: openactive-better
+name: Better (GLL) — OpenActive
+display_name: Better
+base_url: https://bookings.better.org.uk/
+tier: 1
+method: api                      # RPDE feeds, not a crawl
+tos_status: open                 # CC-BY 4.0: attribution required, no permission needed
+tos_note: >
+  Verified live against https://better-admin.org.uk/api/openactive/better (docs/DECISIONS.md
+  D15): dataset site is HTML with an embedded schema.org Dataset as JSON-LD, distribution[]
+  lists SessionSeries, ScheduledSession, FacilityUse, Slot. Only SessionSeries + ScheduledSession
+  are harvested (see adapter.py HARVESTED_FEED_KINDS) — the two D15's SessionSeries/
+  ScheduledSession join needs. Publisher is NATIONAL, not London: page one of both feeds
+  spans Milton Keynes, Carlisle, Manchester, Cardiff, Plymouth, Bath — geo-filtered at
+  harvest time against the target city's boundary.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Data provided by Better (GLL) under the Open Data licence (CC-BY 4.0), via OpenActive.
+rate_limit_per_sec: 1.0          # politeness default; RPDE pages are cached to disk regardless
+requires_browser: false
+reliability_prior: 0.97          # structured API feed, not scraped; eventStatus/remainingAttendeeCapacity are direct signals
+jsonld_trust: null                # not applicable: RPDE JSON, not page JSON-LD
+enabled: true
+cities: [london]
+linker: openactive
+harvest_module: locale_pipeline.adapters.openactive.adapter
+readme_kind: "RPDE feed"
+harvest_target: harvest-openactive-better
+
+# Adapter-specific (not a `source` column); see adapter.py OpenActiveAdapter.harvest().
+dataset_site_url: https://better-admin.org.uk/api/openactive/better

@@ -1,0 +1,24 @@
+slug: site-newriverstudios-com
+name: New River Studios
+display_name: New River Studios
+base_url: https://newriverstudios.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on newriverstudios.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://newriverstudios.com/events/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: New River Studios
+  point:
+  - 51.5749263
+  - -0.0881482

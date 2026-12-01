@@ -1,0 +1,16 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API",
+  "osm3s": {"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."},
+  "elements": [
+    {"type": "node", "id": 101, "lat": 51.5412, "lon": -0.0753,
+     "tags": {"craft": "pottery", "name": "Clay Corner", "website": "https://www.claycorner.example/"}},
+    {"type": "way", "id": 202, "center": {"lat": 51.4801, "lon": -0.1102},
+     "tags": {"craft": "brewery", "name": "Back Room Brewing", "contact:website": "backroombrewing.example"}},
+    {"type": "relation", "id": 303, "center": {"lat": 51.5, "lon": -0.12},
+     "tags": {"craft": "glassblower", "website": "http://glass.example/studio "}},
+    {"type": "node", "id": 404, "lat": 51.51, "lon": -0.09,
+     "tags": {"craft": "carpenter", "name": "No Site Joinery"}},
+    {"type": "way", "id": 505, "tags": {"craft": "sculptor", "website": "https://nopoint.example"}}
+  ]
+}

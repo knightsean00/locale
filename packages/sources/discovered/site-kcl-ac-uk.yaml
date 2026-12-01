@@ -1,0 +1,19 @@
+slug: site-kcl-ac-uk
+name: King's College London Honor Oak Park Sports Ground
+display_name: King's College London Honor Oak Park Sports Ground
+base_url: https://www.kcl.ac.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on kcl.ac.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.kcl.ac.uk/
+  max_pages: 3
+  drop_past_events: true

@@ -1,0 +1,363 @@
+{
+  "$defs": {
+    "Abstain": {
+      "description": "MANDATORY escape hatch.\n\nWithout it, a model shown a nav page, a listicle index or a venue's opening\nhours will invent a plausible event. That is worse than missing data,\nbecause it is indistinguishable from real data downstream.",
+      "properties": {
+        "is_event": {
+          "const": false,
+          "default": false,
+          "title": "Is Event",
+          "type": "boolean"
+        },
+        "reason": {
+          "maxLength": 200,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "title": "Abstain",
+      "type": "object"
+    },
+    "AttendanceMode": {
+      "enum": [
+        "offline",
+        "online",
+        "mixed"
+      ],
+      "title": "AttendanceMode",
+      "type": "string"
+    },
+    "DurationKind": {
+      "description": "Mirrors `db/migrations/00006_event.sql`'s `duration_kind` enum.\nA dated-entry listing whose availability\nnever ends (Tower of London, a museum's daily slots, but also a leisure\ncentre's daily swim/soft-play sessions) is `open_ended`: collapse to a\nsingle card and rank below one-off events, NOT excluded or hidden, since\nsomeone searching for \"swimming near me\" still wants it to appear. A\nseason-limited exhibition is `run`. Everything else defaults to `point`\n(unchanged Stage-1 behaviour).",
+      "enum": [
+        "point",
+        "run",
+        "open_ended"
+      ],
+      "title": "DurationKind",
+      "type": "string"
+    },
+    "EventCandidate": {
+      "properties": {
+        "address": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Address"
+        },
+        "age_min": {
+          "anyOf": [
+            {
+              "maximum": 99,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Age Min"
+        },
+        "attendance_mode": {
+          "$ref": "#/$defs/AttendanceMode",
+          "default": "offline"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "maxLength": 4000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "duration_kind": {
+          "$ref": "#/$defs/DurationKind",
+          "default": "point"
+        },
+        "image_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image Url"
+        },
+        "is_cancelled": {
+          "default": false,
+          "title": "Is Cancelled",
+          "type": "boolean"
+        },
+        "is_event": {
+          "const": true,
+          "default": true,
+          "title": "Is Event",
+          "type": "boolean"
+        },
+        "is_sold_out": {
+          "default": false,
+          "title": "Is Sold Out",
+          "type": "boolean"
+        },
+        "occurrences": {
+          "items": {
+            "$ref": "#/$defs/Occurrence"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "title": "Occurrences",
+          "type": "array"
+        },
+        "online_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Online Url"
+        },
+        "postcode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Postcode"
+        },
+        "price_max": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Max"
+        },
+        "price_min": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Min"
+        },
+        "price_state": {
+          "$ref": "#/$defs/PriceState",
+          "default": "unknown"
+        },
+        "rule_tags": {
+          "description": "Closed-vocabulary tags asserted by adapter-side rule logic (e.g. D22's permanent-attraction/exhibition classification), never by the source's own structured feed vocabulary. Projected separately from `tags` so `event_tag.source` can honestly read 'rule' rather than 'feed' for these.",
+          "items": {
+            "$ref": "#/$defs/Tag"
+          },
+          "maxItems": 8,
+          "title": "Rule Tags",
+          "type": "array"
+        },
+        "suggested_tags": {
+          "description": "Free-text tags NOT in the closed vocabulary. Never shown to users.",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Suggested Tags",
+          "type": "array"
+        },
+        "tags": {
+          "items": {
+            "$ref": "#/$defs/Tag"
+          },
+          "maxItems": 8,
+          "title": "Tags",
+          "type": "array"
+        },
+        "ticket_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ticket Url"
+        },
+        "title": {
+          "maxLength": 200,
+          "minLength": 3,
+          "title": "Title",
+          "type": "string"
+        },
+        "venue_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue Name"
+        }
+      },
+      "required": [
+        "title",
+        "occurrences"
+      ],
+      "title": "EventCandidate",
+      "type": "object"
+    },
+    "Occurrence": {
+      "description": "One run of the event. A multi-day exhibition is ONE occurrence with an\nend date; a three-night festival is three occurrences.",
+      "properties": {
+        "ends_local": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Local end if stated",
+          "title": "Ends Local"
+        },
+        "room": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Room"
+        },
+        "starts_local": {
+          "description": "Local wall-clock start, ISO 8601, no offset",
+          "format": "date-time",
+          "title": "Starts Local",
+          "type": "string"
+        },
+        "time_precision": {
+          "$ref": "#/$defs/TimePrecision",
+          "default": "exact"
+        }
+      },
+      "required": [
+        "starts_local"
+      ],
+      "title": "Occurrence",
+      "type": "object"
+    },
+    "PriceState": {
+      "description": "Never a boolean.\n\n`offers.lowPrice == \"0\"` routinely means a waitlist, a guestlist entry on a\npaid gig, or simply \"price not published\". Treating that as free poisons the\n?free= filter, the fastest way to lose user trust, because a user can check\nit instantly. FREE requires an explicit token in the text or a second source.",
+      "enum": [
+        "known",
+        "unknown",
+        "free"
+      ],
+      "title": "PriceState",
+      "type": "string"
+    },
+    "Tag": {
+      "description": "Closed vocabulary, must mirror the `tag` table (db/migrations/00009_taxonomy.sql onward).",
+      "enum": [
+        "music",
+        "sport",
+        "theatre",
+        "comedy",
+        "exhibition",
+        "film",
+        "talk",
+        "community",
+        "food-drink",
+        "market",
+        "workshop",
+        "family",
+        "nightlife",
+        "literature",
+        "free",
+        "outdoor",
+        "drop-in",
+        "ticketed",
+        "networking",
+        "volunteering",
+        "wheelchair-accessible",
+        "over-18",
+        "all-ages"
+      ],
+      "title": "Tag",
+      "type": "string"
+    },
+    "TimePrecision": {
+      "enum": [
+        "exact",
+        "hour",
+        "day"
+      ],
+      "title": "TimePrecision",
+      "type": "string"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/EventCandidate"
+    },
+    {
+      "$ref": "#/$defs/Abstain"
+    }
+  ]
+}

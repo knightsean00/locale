@@ -1,0 +1,24 @@
+slug: site-sidings-org-uk
+name: Sidings Community Centre
+display_name: Sidings Community Centre
+base_url: https://sidings.org.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on sidings.org.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://sidings.org.uk/category/events
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: Sidings Community Centre
+  point:
+  - 51.5490669
+  - -0.1989922

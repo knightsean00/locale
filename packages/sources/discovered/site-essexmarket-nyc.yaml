@@ -1,0 +1,19 @@
+slug: site-essexmarket-nyc
+name: Essex Kitchen
+display_name: Essex Kitchen
+base_url: https://www.essexmarket.nyc/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on essexmarket.nyc.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.essexmarket.nyc/events/intro-to-tango-jak5e
+  max_pages: 3
+  drop_past_events: true

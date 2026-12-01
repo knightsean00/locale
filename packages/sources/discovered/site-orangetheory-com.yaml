@@ -1,0 +1,19 @@
+slug: site-orangetheory-com
+name: Orangetheory Fitness
+display_name: Orangetheory Fitness
+base_url: https://www.orangetheory.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on orangetheory.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- nyc
+crawl:
+  page_urls:
+  - https://www.orangetheory.com/en-us/events/hell-week
+  max_pages: 3
+  drop_past_events: true

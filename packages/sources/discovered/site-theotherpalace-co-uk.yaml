@@ -1,0 +1,24 @@
+slug: site-theotherpalace-co-uk
+name: The Other Palace
+display_name: The Other Palace
+base_url: https://theotherpalace.co.uk/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on theotherpalace.co.uk.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://theotherpalace.co.uk/
+  max_pages: 3
+  drop_past_events: true
+  mode: llm_listing
+  venue_name: The Other Palace
+  point:
+  - 51.498791
+  - -0.1423711

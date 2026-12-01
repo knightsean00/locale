@@ -1,0 +1,52 @@
+# Galaxy Digital volunteer portals: dated, in-person volunteer shifts.
+# Galaxy Digital hosts one portal per charity (volunteer.uwkc.org for United Way of King County).
+# One reader serves every portal; a new portal is a `galaxy.portals` entry (host and city) and,
+# for a new city, that city in `cities:`. See src/locale_pipeline/adapters/galaxy_digital/adapter.py.
+slug: galaxy-digital
+name: Galaxy Digital volunteer portals
+display_name: Galaxy Digital portals
+base_url: null                   # one host per portal
+tier: 2                          # no structured data and no coordinate: title, date, time and address read from HTML
+method: crawl
+tos_status: grey                 # no automated-access clause found. NOBODY HAS BEEN ASKED.
+tos_note: >
+  Checked 2026-11-20 for volunteer.uwkc.org. robots.txt allows `User-agent: *` (empty Disallow);
+  it names Bing with a 10 s crawl delay and a list of SEO bots as disallowed, none of them us. The
+  portal has no terms-of-use page (/terms is a 404 page, /home/terms the home page); its footer
+  links only Galaxy Digital's privacy policy and the Contact page. The privacy policies of Galaxy
+  Digital (galaxydigital.com/privacy-policy) and United Way of King County (uwkc.org/privacy-policy)
+  were read and have no clause on scraping or automated access; uwkc.org/terms-of-use is a 404.
+  Locale reads the public listing /need/index and public need pages /need/detail/?need_id=N only
+  (server-rendered HTML; no JSON endpoint, no login, no session cookie), at 0.5 requests per
+  second, and links back to the need page. It keeps dated, in-person needs only. The contact
+  person, email and phone on a need page are never read or stored. Nobody has been asked, so
+  this stays `grey`.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Volunteer opportunities published on Galaxy Digital volunteer portals (United Way of King County).
+  Every listing links back to its opportunity page (EventCandidate.ticket_url), where people sign up.
+rate_limit_per_sec: 0.5          # small charity hosts
+requires_browser: false          # server-rendered
+reliability_prior: null
+jsonld_trust: null               # no schema.org markup
+enabled: true
+cities: [seattle]
+linker: crawl
+harvest_module: locale_pipeline.adapters.galaxy_digital.adapter
+readme_kind: "listing and need page crawl, dated volunteer shifts (Galaxy Digital portals; United Way of King County)"
+harvest_target: harvest-galaxy-digital
+
+# Portals read. A city's run reads only its own. `host` is the portal's bare host name.
+galaxy:
+  window_days: 90                # shifts further ahead than this are left for a later run
+  max_listing_pages: 120         # pages followed per portal through its own "next" link
+  portals:
+    - {slug: uwkc, host: volunteer.uwkc.org, city: seattle}
+
+crawl:
+  # The portals' listing entry points, in the same order as `galaxy.portals` (a test keeps them equal).
+  page_urls:
+    - https://volunteer.uwkc.org/need/index
+  drop_past_events: true
+  max_pages: 200                 # requests per run, listing pages and need pages together

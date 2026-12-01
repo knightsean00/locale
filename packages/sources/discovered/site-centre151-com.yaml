@@ -1,0 +1,19 @@
+slug: site-centre151-com
+name: Centre 151
+display_name: Centre 151
+base_url: https://www.centre151.com/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on centre151.com.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.centre151.com/whats-on/
+  max_pages: 3
+  drop_past_events: true

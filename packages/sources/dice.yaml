@@ -1,0 +1,91 @@
+# Dice.fm.
+# An HTML-crawl source: sitemap discovery, tier-0 JSON-LD extraction,
+# no model call anywhere on this path. See
+# src/locale_pipeline/adapters/dice/adapter.py for what Dice publishes.
+slug: dice
+name: Dice.fm
+display_name: Dice
+base_url: https://dice.fm/
+tier: 1                          # full MusicEvent JSON-LD on every event page
+method: sitemap                  # sitemap index -> shards -> /event/ URLs; no traversal
+tos_status: grey                 # unclear, and NOBODY HAS BEEN ASKED. Do not upgrade this.
+tos_note: >
+  robots.txt fetched before any other request (2026-09-29): `Disallow: /api/` and nothing
+  else, so every URL this adapter touches is explicitly permitted, and the three sitemaps
+  it walks are ones Dice publishes in robots.txt for exactly this purpose. That is
+  permission from the robots protocol, which is NOT the same as permission from Dice:
+  their site terms have not been read and no human has been emailed, so this stays `grey`
+  per PLAN.md 5.1 rather than being promoted to `allowed` on the strength of robots.txt.
+  The D2 action outstanding is an email explaining that Locale is non-profit, ad-free and
+  links back to the Dice event page for every listing (PLAN.md 5.4) -- record the date and
+  contact HERE when it is sent, not in a commit message.
+  Measured 2026-09-29: 3 sitemap shards, 29,973 URLs, 21,684 `/event/` pages, 6,010 of
+  them London (measured by this file's own `city_url_pattern`). `/api/` is never touched. Serves 200 to a plain identifying GET; no bot
+  block, no browser needed.
+permission_asked_at: null
+permission_contact: null
+attribution_required: >
+  Event details and ticketing by Dice.fm. Every listing links back to its Dice event page
+  (EventCandidate.ticket_url).
+rate_limit_per_sec: 1.0          # a deliberate 1 req/s, well under anything Dice would notice
+requires_browser: false          # the MusicEvent JSON-LD is server-rendered
+reliability_prior: null          # not yet measured against the golden set
+jsonld_trust: null               # ditto: the run report's JSON-LD hit rate is coverage, not trust
+enabled: true
+cities: [london, nyc, chicago, seattle]
+linker: crawl
+harvest_module: locale_pipeline.adapters.dice.adapter
+readme_kind: "sitemap crawl, JSON-LD"
+# The venue name and point it states are the venue's own: seed-venues-from-sources may create a venue row from them.
+venue_coordinates_trusted: true
+harvest_target: harvest-dice
+
+# Adapter-specific (not a `source` column); see adapters/crawl/config.py.
+crawl:
+  sitemap_urls:
+    # The `artists` and `venues` sitemaps in robots.txt are people and places,
+    # not events; walking them would be fetching pages we have no use for.
+    - https://dice.fm/sitemaps/sitemap.xml
+
+  # An event detail page. `/bundles/` are multi-event packages and
+  # `/venue/`, `/artist/`, `/browse/` carry no Event markup at all.
+  page_url_pattern: '^https://dice\.fm/event/[^/?#]+$'
+
+  # The free geo-filter (the city is in the slug). `{city}` is
+  # substituted with the target city's own URL token, so this file states the
+  # SHAPE of Dice's slugs and the `city` table states which city we want.
+  city_url_pattern: '-{city}-tickets$'
+  city_url_tokens:
+    # Dice's token happens to equal our slug for London. Listed explicitly so
+    # the next city is a line here rather than a discovery about how the
+    # default works.
+    london: london
+    # Dice files New York events under three city tokens (sitemap, 2026-10-07:
+    # 771 `new-york-city`, 653 `new-york`, 57 `brooklyn`). A token is
+    # substituted into the regex above, so a city with several is an alternation.
+    # Hoboken and other NJ tokens are not NYC and are left out.
+    nyc: (?:new-york-city|new-york|brooklyn)
+    # Sitemap, 2026-10-26: 362 `chicago` and 154 `seattle` events of 20,288. No
+    # neighbourhood tokens; Evanston, Bellevue and the like have none either.
+    chicago: chicago
+    seattle: seattle
+
+  # Dice's own structured vocabulary: the schema.org subtype it published ->
+  # a closed-vocabulary tag (`tags`, since this is the source speaking,
+  # not a rule of ours). Only subtypes with an unambiguous tag are listed;
+  # `DanceEvent` and `Festival` are deliberately absent, because neither maps
+  # to one tag without a guess, and an unmapped subtype yields NO tag rather
+  # than an invented default.
+  type_tags:
+    musicevent: music
+    comedyevent: comedy
+    theaterevent: theatre
+    screeningevent: film
+    literaryevent: literature
+    exhibitionevent: exhibition
+    sportsevent: sport
+    foodevent: food-drink
+
+  # Bounded by default: a full city crawl at 1 req/s is a lot of someone
+  # else's bandwidth, and proving the adapter works is worth 300 pages.
+  max_pages: 300

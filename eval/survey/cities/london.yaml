@@ -1,0 +1,78 @@
+# Community-source survey targets for London (eval/survey/targets.py).
+# Per-city DATA, not logic (docs/DECISIONS.md D17) -- a second city is a
+# sibling file, and nothing here appears in any .py.
+#
+# `targets` is the candidate list to probe, NOT a list of confirmed sources.
+# Confirmed ones graduate to packages/sources/*.yaml after the survey; the
+# measured outcome for every target is in eval/survey/reports/.
+city: london
+# Tried on every target on top of whatever the homepage links, because several
+# councils link no listing from the homepage yet serve one at a conventional
+# path. Kept short: each entry costs one request against every target.
+fallback_event_paths:
+  - /events
+  - /whats-on
+  - /things-to-do
+
+events_url_hints:
+  - event
+  - whats-on
+  - what-s-on
+  - whatson
+  - calendar
+  - diary
+  - libraries
+
+targets:
+  # --- the 32 London boroughs + the City of London ------------------------
+  - {slug: barking-dagenham, name: Barking and Dagenham, kind: borough, url: "https://www.lbbd.gov.uk/"}
+  - {slug: barnet, name: Barnet, kind: borough, url: "https://www.barnet.gov.uk/"}
+  - {slug: bexley, name: Bexley, kind: borough, url: "https://www.bexley.gov.uk/"}
+  - {slug: brent, name: Brent, kind: borough, url: "https://www.brent.gov.uk/"}
+  - {slug: bromley, name: Bromley, kind: borough, url: "https://www.bromley.gov.uk/"}
+  - {slug: camden, name: Camden, kind: borough, url: "https://www.camden.gov.uk/"}
+  - {slug: city-of-london, name: City of London, kind: borough, url: "https://www.cityoflondon.gov.uk/"}
+  - {slug: croydon, name: Croydon, kind: borough, url: "https://www.croydon.gov.uk/"}
+  - {slug: ealing, name: Ealing, kind: borough, url: "https://www.ealing.gov.uk/"}
+  - {slug: enfield, name: Enfield, kind: borough, url: "https://www.enfield.gov.uk/"}
+  - {slug: greenwich, name: Royal Greenwich, kind: borough, url: "https://www.royalgreenwich.gov.uk/"}
+  - {slug: hackney, name: Hackney, kind: borough, url: "https://hackney.gov.uk/"}
+  - {slug: hammersmith-fulham, name: Hammersmith and Fulham, kind: borough, url: "https://www.lbhf.gov.uk/"}
+  - {slug: haringey, name: Haringey, kind: borough, url: "https://www.haringey.gov.uk/"}
+  - {slug: harrow, name: Harrow, kind: borough, url: "https://www.harrow.gov.uk/"}
+  - {slug: havering, name: Havering, kind: borough, url: "https://www.havering.gov.uk/"}
+  - {slug: hillingdon, name: Hillingdon, kind: borough, url: "https://www.hillingdon.gov.uk/"}
+  - {slug: hounslow, name: Hounslow, kind: borough, url: "https://www.hounslow.gov.uk/"}
+  - {slug: islington, name: Islington, kind: borough, url: "https://www.islington.gov.uk/"}
+  - {slug: kensington-chelsea, name: Kensington and Chelsea, kind: borough, url: "https://www.rbkc.gov.uk/"}
+  - {slug: kingston, name: Kingston upon Thames, kind: borough, url: "https://www.kingston.gov.uk/"}
+  - {slug: lambeth, name: Lambeth, kind: borough, url: "https://www.lambeth.gov.uk/"}
+  - {slug: lewisham, name: Lewisham, kind: borough, url: "https://lewisham.gov.uk/"}
+  - {slug: merton, name: Merton, kind: borough, url: "https://www.merton.gov.uk/"}
+  - {slug: newham, name: Newham, kind: borough, url: "https://www.newham.gov.uk/"}
+  - {slug: redbridge, name: Redbridge, kind: borough, url: "https://www.redbridge.gov.uk/"}
+  - {slug: richmond, name: Richmond upon Thames, kind: borough, url: "https://www.richmond.gov.uk/"}
+  - {slug: southwark, name: Southwark, kind: borough, url: "https://www.southwark.gov.uk/"}
+  - {slug: sutton, name: Sutton, kind: borough, url: "https://www.sutton.gov.uk/"}
+  - {slug: tower-hamlets, name: Tower Hamlets, kind: borough, url: "https://www.towerhamlets.gov.uk/"}
+  - {slug: waltham-forest, name: Waltham Forest, kind: borough, url: "https://www.walthamforest.gov.uk/"}
+  - {slug: wandsworth, name: Wandsworth, kind: borough, url: "https://www.wandsworth.gov.uk/"}
+  - {slug: westminster, name: Westminster, kind: borough, url: "https://www.westminster.gov.uk/"}
+
+  # --- city-wide public bodies and aggregators ----------------------------
+  - {slug: gla, name: Greater London Authority, kind: aggregator, url: "https://www.london.gov.uk/"}
+  - {slug: visitlondon, name: Visit London, kind: aggregator, url: "https://www.visitlondon.com/"}
+  - {slug: royal-parks, name: The Royal Parks, kind: aggregator, url: "https://www.royalparks.org.uk/"}
+  - {slug: london-libraries, name: Libraries Connected London, kind: library, url: "https://www.librariesconnected.org.uk/"}
+  # Civica's shared library-events platform. Found by the survey itself:
+  # Merton's and Newham's "Libraries events" links both leave the council
+  # domain for a `<borough>.events.mylibrary.digital` deployment, so one
+  # adapter would serve however many boroughs run it.
+  - {slug: mylibrary-merton, name: Merton library events (mylibrary.digital), kind: library, url: "https://merton.events.mylibrary.digital/"}
+  - {slug: mylibrary-newham, name: Newham library events (mylibrary.digital), kind: library, url: "https://newham.events.mylibrary.digital/"}
+  - {slug: spydus-camden, name: Camden libraries (Spydus), kind: library, url: "https://camden.spydus.co.uk/"}
+
+  # --- leisure operators other than Better/GLL (already an OpenActive source)
+  - {slug: everyone-active, name: Everyone Active, kind: leisure, url: "https://www.everyoneactive.com/"}
+  - {slug: places-leisure, name: Places Leisure, kind: leisure, url: "https://www.placesleisure.org/"}
+  - {slug: fusion-lifestyle, name: Fusion Lifestyle, kind: leisure, url: "https://www.fusion-lifestyle.com/"}

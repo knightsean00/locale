@@ -1,0 +1,24 @@
+slug: site-claremont-project-org
+name: Claremont Project
+display_name: Claremont Project
+base_url: https://www.claremont-project.org/
+tier: 1
+method: crawl
+tos_status: grey
+tos_note: Found by the discovery crawler. robots.txt allows the page; the terms have not been read.
+attribution_required: Every listing links back to its page on claremont-project.org.
+rate_limit_per_sec: 0.5
+requires_browser: false
+enabled: true
+cities:
+- london
+crawl:
+  page_urls:
+  - https://www.claremont-project.org/calendar/?ical=1
+  max_pages: 3
+  drop_past_events: true
+  mode: ics
+  venue_name: Claremont Project
+  point:
+  - 51.5326109
+  - -0.1084748
