@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" >
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="description" content="Locale: a non-profit, ad-free map of what's on near you this week." />
+		<link rel="icon" href="/locale/favicon.svg" type="image/svg+xml" />
+		<link rel="preload" href="/locale/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+		<script>
+			// No theme cookie: use the saved choice (static demo) or the OS setting before first paint.
+			if (!document.documentElement.dataset.theme) {
+				try {
+					var saved = localStorage.getItem('locale-theme');
+					if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+				} catch (e) {}
+			}
+			if (!document.documentElement.dataset.theme) {
+				document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+			}
+		</script>
+		<link href="/locale/_app/immutable/entry/start.B6KrcY3J.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B-TEOqTD.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B6cqAc8i.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/entry/app.CSyRqgb-.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/BaNbYf_w.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/nodes/0.B43pkTUy.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/7M2VmBti.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/nodes/3.BgaH5Oyx.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/Bgto3zx0.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/qENQYpcM.js" rel="modulepreload">
+		<link href="/locale/_app/env.js" rel="modulepreload">
+		<!--12qhfyh--><!----><!--12spi07--><!----><title>About Locale: a non-profit event map</title>
+		<link href="/locale/_app/immutable/assets/0.D6A7TjAx.css" rel="stylesheet">
+		<link href="/locale/_app/immutable/assets/ThemeToggle.lilur4xu.css" rel="stylesheet">
+		<link href="/locale/_app/immutable/assets/PageShell.CtIL4Ouk.css" rel="stylesheet">
+		<link href="/locale/_app/immutable/assets/3.XL1lg9vo.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="off">
+		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[--><div class="scroll svelte-12spi07"><header class="bar svelte-12spi07"><a class="back svelte-12spi07" href="/locale/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!----><path d="m15 18-6-6 6-6"/><!----></svg><!---->Back to map</a> <a class="brand svelte-12spi07" href="/locale/" aria-label="Locale home"><svg width="33.36065573770492" height="22" viewBox="4 2 37 24.4" aria-hidden="true"><path fill="#9C86D6" fill-rule="evenodd" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z M12 7.4a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 1 0 0-5.2z"></path><path fill="#9C86D6" d="M12 22H38.3a1.7 1.7 0 0 1 0 3.4H12a1.7 1.7 0 0 1 0-3.4z"></path></svg><!----> <span class="svelte-12spi07">locale</span></a> <button type="button" class="toggle floating svelte-1cmi4dh" style="--s: 44px" aria-label="Switch to dark mode" title="Switch to dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!----><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/><!----></svg><!----></button><!----></header> <main class="svelte-12spi07"><h1 class="svelte-12spi07">About Locale</h1> <!--[0--><p class="demo svelte-cwls5q"><strong>Portfolio demo.</strong> Locale was a non-profit, ad-free event map built as a proof of concept and playtested in London, New York, Chicago and Seattle. This demo shows a snapshot of real London events, re-dated so they always look current. The text below describes the original service. Source code: <a href="https://github.com/knightsean00/locale" target="_blank" rel="noopener noreferrer">github.com/knightsean00/locale</a>.</p><!--]--> <h2>What Locale is</h2> <p>Locale is a non-profit, ad-free map of what's on in your city, starting with London. It gathers events from open data, public listings and organisers' own websites, and puts them on one map with a list and filters.</p> <p>Every event links back to the organiser or ticket page it came from. We do not sell tickets.</p> <h2>How it works</h2> <ul><li>Sources are checked regularly, so listings stay current.</li> <li>When the same event appears in more than one source, it is shown once.</li> <li>We respect robots.txt and each site's terms.</li> <li>Small venues and businesses that only publish on their own websites are found and included too.</li></ul> <h2>Privacy</h2> <ul><li>There are no accounts, no ads and no tracking.</li> <li>Your location is used to sort events by distance and to filter them. It is sent only as part of the request for events and is not logged or stored on our servers. If you set a spot by hand, it is kept in your browser only, and you can forget it from the location menu.</li> <li>Place search sends what you type to Photon, a geocoder run by Komoot, through our server. We do not log what you search for, and your own location is not part of that request.</li> <li>Your browser loads map tiles directly from OpenFreeMap, so they see your IP address and the area you view, as with any web map.</li> <li>The only cookie remembers whether you chose light or dark mode. Your last-used maps app for directions is kept in your browser, not on our servers.</li></ul> <h2>Sources and credits</h2> <p>Events come from these sources, and every listing links back to its own page.</p> <ul><!--[--><li><strong>Better.</strong><!--[0-->Data provided by Better (GLL) under the Open Data licence (CC-BY 4.0), via OpenActive.<!--]--></li><li><strong>Booking platforms.</strong><!--[0-->Event details by the business and its booking platform. Every listing links back to the business's public booking page on the platform.<!--]--></li><li><strong>Cinema websites.</strong><!--[0-->Showtimes from each cinema's own website. Every listing links back to the cinema's public film page.<!--]--></li><li><strong>ClassBento.</strong><!--[0-->Class details and booking by ClassBento. Every listing links back to its ClassBento class page.<!--]--></li><li><strong>DesignMyNight.</strong><!--[0-->Event details and ticketing by DesignMyNight. Every listing links back to its DesignMyNight event page.<!--]--></li><li><strong>Dice.</strong><!--[0-->Event details and ticketing by Dice.fm. Every listing links back to its Dice event page.<!--]--></li><li><strong>Ents24.</strong><!--[0-->Event details by Ents24. Every listing links back to its Ents24 event page.<!--]--></li><li><strong>Eventbrite.</strong><!--[0-->Event details published by organisers on Eventbrite. Every listing links back to its Eventbrite event page.<!--]--></li><li><strong>Fever.</strong><!--[0-->Event details and ticketing by Fever. Every listing links back to its Fever plan page.<!--]--></li><li><strong>Galaxy Digital portals.</strong><!--[0-->Volunteer opportunities published on Galaxy Digital volunteer portals (United Way of King County). Every listing links back to its opportunity page, where people sign up.<!--]--></li><li><strong>GLA Cultural Infrastructure Map.</strong><!--[0-->Contains public sector information licensed under the Open Government Licence v3.0.<!--]--></li><li><strong>Green City Partnerships.</strong><!--[0-->Volunteer work parties published by the Green Seattle Partnership (Seattle Parks and Recreation and Forterra) on Green City Partnerships. Every listing links back to its event page, where people sign up.<!--]--></li><li><strong>London councils.</strong><!--[0-->Event details published by the relevant London borough council. Every listing links back to the council's own event page.<!--]--></li><li><strong>Luma.</strong><!--[0-->Event details published by hosts on Luma. Every listing links back to its Luma event page.<!--]--></li><li><strong>Meetup.</strong><!--[0-->Event details published by Meetup group organisers via Meetup. Every listing links back to its Meetup event page.<!--]--></li><li><strong>Sportas.</strong><!--[0-->Event details by Sportas. Every listing links back to its Sportas game page.<!--]--></li><li><strong>Thames21.</strong><!--[0-->Every listing links back to its page on thames21.org.uk.<!--]--></li><li><strong>Ticketmaster.</strong><!--[0-->Ticket availability and event data provided by Ticketmaster. Every event links back to its Ticketmaster event page.<!--]--></li><li><strong>Time Out London.</strong><!--[0-->Event listings from Time Out London. Every listing links back to its Time Out page.<!--]--></li><li><strong>Venue calendars.</strong><!--[-1--><!--]--></li><li><strong>WeGotTickets.</strong><!--[0-->Event details and ticketing by WeGotTickets. Every listing links back to its WeGotTickets event page.<!--]--></li><!--]--> <!--[0--><li><strong>162 independent venues and organisers</strong>, each linked from their events.</li><!--]--></ul> <p>Map and place data:</p> <ul><li>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer">Open Database Licence</a>.</li> <li>Map tiles by <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, using <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>.</li> <li>Place search by <a href="https://photon.komoot.io" target="_blank" rel="noopener noreferrer">Photon</a> by Komoot, using OpenStreetMap data.</li> <li>Some venue locations were found with <a href="https://nominatim.org" target="_blank" rel="noopener noreferrer">Nominatim</a>, using OpenStreetMap data.</li> <li>Sport and activity sessions use <a href="https://openactive.io" target="_blank" rel="noopener noreferrer">OpenActive</a> open data, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, from the publisher named above.</li></ul> <!--[-1--><!--]--><!----></main></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_3oar91 = {
+						base: "/locale",
+						assets: "/locale",
+						env: null
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/locale/_app/env.js").then(({ env }) => {
+						__sveltekit_3oar91.env = env;
+
+						Promise.all([
+							import("/locale/_app/immutable/entry/start.B6KrcY3J.js"),
+							import("/locale/_app/immutable/entry/app.CSyRqgb-.js")
+						]).then(([kit, app]) => {
+							kit.start(app, element, {
+									node_ids: [0, 3],
+									data: [{type:"data",data:{theme:null},uses:{}},{type:"data",data:{sources:{credits:[{name:"Better",text:"Data provided by Better (GLL) under the Open Data licence (CC-BY 4.0), via OpenActive."},{name:"Booking platforms",text:"Event details by the business and its booking platform. Every listing links back to the business's public booking page on the platform."},{name:"Cinema websites",text:"Showtimes from each cinema's own website. Every listing links back to the cinema's public film page."},{name:"ClassBento",text:"Class details and booking by ClassBento. Every listing links back to its ClassBento class page."},{name:"DesignMyNight",text:"Event details and ticketing by DesignMyNight. Every listing links back to its DesignMyNight event page."},{name:"Dice",text:"Event details and ticketing by Dice.fm. Every listing links back to its Dice event page."},{name:"Ents24",text:"Event details by Ents24. Every listing links back to its Ents24 event page."},{name:"Eventbrite",text:"Event details published by organisers on Eventbrite. Every listing links back to its Eventbrite event page."},{name:"Fever",text:"Event details and ticketing by Fever. Every listing links back to its Fever plan page."},{name:"Galaxy Digital portals",text:"Volunteer opportunities published on Galaxy Digital volunteer portals (United Way of King County). Every listing links back to its opportunity page, where people sign up."},{name:"GLA Cultural Infrastructure Map",text:"Contains public sector information licensed under the Open Government Licence v3.0."},{name:"Green City Partnerships",text:"Volunteer work parties published by the Green Seattle Partnership (Seattle Parks and Recreation and Forterra) on Green City Partnerships. Every listing links back to its event page, where people sign up."},{name:"London councils",text:"Event details published by the relevant London borough council. Every listing links back to the council's own event page."},{name:"Luma",text:"Event details published by hosts on Luma. Every listing links back to its Luma event page."},{name:"Meetup",text:"Event details published by Meetup group organisers via Meetup. Every listing links back to its Meetup event page."},{name:"Sportas",text:"Event details by Sportas. Every listing links back to its Sportas game page."},{name:"Thames21",text:"Every listing links back to its page on thames21.org.uk."},{name:"Ticketmaster",text:"Ticket availability and event data provided by Ticketmaster. Every event links back to its Ticketmaster event page."},{name:"Time Out London",text:"Event listings from Time Out London. Every listing links back to its Time Out page."},{name:"Venue calendars",text:null},{name:"WeGotTickets",text:"Event details and ticketing by WeGotTickets. Every listing links back to its WeGotTickets event page."}],independent:162}},uses:{}}],
+									form: null,
+									error: null
+								});
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>

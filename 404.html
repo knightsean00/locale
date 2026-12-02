@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" >
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="description" content="Locale: a non-profit, ad-free map of what's on near you this week." />
+		<link rel="icon" href="/locale/favicon.svg" type="image/svg+xml" />
+		<link rel="preload" href="/locale/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+		<script>
+			// No theme cookie: use the saved choice (static demo) or the OS setting before first paint.
+			if (!document.documentElement.dataset.theme) {
+				try {
+					var saved = localStorage.getItem('locale-theme');
+					if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+				} catch (e) {}
+			}
+			if (!document.documentElement.dataset.theme) {
+				document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+			}
+		</script>
+		<link href="/locale/_app/immutable/entry/start.B6KrcY3J.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B-TEOqTD.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B6cqAc8i.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/entry/app.CSyRqgb-.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/BaNbYf_w.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/nodes/0.B43pkTUy.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/7M2VmBti.js" rel="modulepreload">
+		<link href="/locale/_app/env.js" rel="modulepreload">
+		
+		<link href="/locale/_app/immutable/assets/0.D6A7TjAx.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="off">
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_3oar91 = {
+						base: "/locale",
+						assets: "/locale",
+						env: null
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/locale/_app/env.js").then(({ env }) => {
+						__sveltekit_3oar91.env = env;
+
+						Promise.all([
+							import("/locale/_app/immutable/entry/start.B6KrcY3J.js"),
+							import("/locale/_app/immutable/entry/app.CSyRqgb-.js")
+						]).then(([kit, app]) => {
+							kit.start(app, element);
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>

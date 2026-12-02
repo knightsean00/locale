@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" >
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="description" content="Locale: a non-profit, ad-free map of what's on near you this week." />
+		<link rel="icon" href="/locale/favicon.svg" type="image/svg+xml" />
+		<link rel="preload" href="/locale/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+		<script>
+			// No theme cookie: use the saved choice (static demo) or the OS setting before first paint.
+			if (!document.documentElement.dataset.theme) {
+				try {
+					var saved = localStorage.getItem('locale-theme');
+					if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+				} catch (e) {}
+			}
+			if (!document.documentElement.dataset.theme) {
+				document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+			}
+		</script>
+		<link href="/locale/_app/immutable/entry/start.B6KrcY3J.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B-TEOqTD.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/B6cqAc8i.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/entry/app.CSyRqgb-.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/BaNbYf_w.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/nodes/0.B43pkTUy.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/7M2VmBti.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/nodes/5.vZ8NhoBJ.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/Bgto3zx0.js" rel="modulepreload">
+		<link href="/locale/_app/immutable/chunks/qENQYpcM.js" rel="modulepreload">
+		<link href="/locale/_app/env.js" rel="modulepreload">
+		<!--12qhfyh--><!----><!--12spi07--><!----><title>For organisers | Locale</title>
+		<link href="/locale/_app/immutable/assets/0.D6A7TjAx.css" rel="stylesheet">
+		<link href="/locale/_app/immutable/assets/ThemeToggle.lilur4xu.css" rel="stylesheet">
+		<link href="/locale/_app/immutable/assets/PageShell.CtIL4Ouk.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="off">
+		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[--><div class="scroll svelte-12spi07"><header class="bar svelte-12spi07"><a class="back svelte-12spi07" href="/locale/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!----><path d="m15 18-6-6 6-6"/><!----></svg><!---->Back to map</a> <a class="brand svelte-12spi07" href="/locale/" aria-label="Locale home"><svg width="33.36065573770492" height="22" viewBox="4 2 37 24.4" aria-hidden="true"><path fill="#9C86D6" fill-rule="evenodd" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z M12 7.4a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 1 0 0-5.2z"></path><path fill="#9C86D6" d="M12 22H38.3a1.7 1.7 0 0 1 0 3.4H12a1.7 1.7 0 0 1 0-3.4z"></path></svg><!----> <span class="svelte-12spi07">locale</span></a> <button type="button" class="toggle floating svelte-1cmi4dh" style="--s: 44px" aria-label="Switch to dark mode" title="Switch to dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><!----><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/><!----></svg><!----></button><!----></header> <main class="svelte-12spi07"><h1 class="svelte-12spi07">For organisers</h1> <!--[0--><p>This is an archived portfolio demo. The organiser form was never built and nothing here can be added or changed.</p> <p class="muted">Read <a href="/locale/about">about Locale</a> or go <a href="/locale/">back to the map</a>.</p><!--]--><!----></main></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_3oar91 = {
+						base: "/locale",
+						assets: "/locale",
+						env: null
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/locale/_app/env.js").then(({ env }) => {
+						__sveltekit_3oar91.env = env;
+
+						Promise.all([
+							import("/locale/_app/immutable/entry/start.B6KrcY3J.js"),
+							import("/locale/_app/immutable/entry/app.CSyRqgb-.js")
+						]).then(([kit, app]) => {
+							kit.start(app, element, {
+									node_ids: [0, 5],
+									data: [{type:"data",data:{theme:null},uses:{}},null],
+									form: null,
+									error: null
+								});
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
