@@ -1,6 +1,9 @@
 import { env } from '$env/dynamic/private';
 import type { RequestHandler } from './$types';
 
+// Not part of the static demo: it has no server to forward to.
+export const prerender = false;
+
 // Production passthrough to the Go API. In dev, vite proxies /api before this route is reached.
 export const GET: RequestHandler = async ({ params, url, fetch }) => {
 	const base = env.LOCALE_API_URL;

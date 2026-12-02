@@ -3,6 +3,7 @@
 	import { useApp } from '$lib/state/app.svelte';
 	import { SORTS, walkMinutes, type Sort } from '$lib/logic/filters';
 	import { feedbackHref } from '$lib/logic/feedback';
+	import { PORTFOLIO } from '$lib/portfolio';
 	import { nearestSnap, nextSnap, type Snap } from '$lib/logic/sheet';
 	import { whenParts, priceLabel, seriesLabel, startBadge } from '$lib/logic/format';
 	import { readSafeInsets } from '$lib/logic/safearea';
@@ -110,7 +111,7 @@
 			<div class="title">{title}</div>
 			<div class="sub" role="status">{sub}</div>
 		</div>
-		{#if mobile}
+		{#if mobile && !PORTFOLIO}
 			<a class="sortbtn fbk" href={feedbackHref()}>Feedback</a>
 		{/if}
 		<div class="sort">

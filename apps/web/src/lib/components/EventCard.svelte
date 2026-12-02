@@ -2,6 +2,7 @@
 	import Icon from './Icon.svelte';
 	import DirectionsButton from './DirectionsButton.svelte';
 	import { feedbackHref } from '$lib/logic/feedback';
+	import { PORTFOLIO } from '$lib/portfolio';
 	import { fetchEvent } from '$lib/api';
 	import { useApp } from '$lib/state/app.svelte';
 	import type { EventItem } from '$lib/types';
@@ -110,7 +111,9 @@
 	</div>
 	{#if src.listedOn}<div class="listed">{src.listedOn}</div>{/if}
 
-	<a class="report" href={feedbackHref(event.id)}>Report a problem with this event</a>
+	{#if !PORTFOLIO}
+		<a class="report" href={feedbackHref(event.id)}>Report a problem with this event</a>
+	{/if}
 
 	{#if total > 1}
 		<div class="nav">

@@ -7,7 +7,7 @@ CITY ?= london
 CITY_ARG = --city-slug $(CITY)
 DB_URL ?= postgres://locale:locale@localhost:5432/locale?sslmode=disable
 
-.PHONY: db-up db-down db-reset migrate migrate-down migrate-status psql check-sql eval typecheck typecheck-baseline schema seed-city seed-venues seed-venues-osm seed-venues-from-sources seed-document-venues seed-crawl-venues audit-venue-coordinates openactive-catalogue discover-ical-venues discover-seed discover-probe discover-trial discover-approve discover-export harvest-discovered discover-report project dedup refresh bench golden-bootstrap harvest-all harvest-run harvest-cities harvest-cities-run crawl-report readme-sources install-services uninstall-services services-status
+.PHONY: db-up db-down db-reset migrate migrate-down migrate-status psql check-sql eval typecheck typecheck-baseline schema seed-city seed-venues seed-venues-osm seed-venues-from-sources seed-document-venues seed-crawl-venues audit-venue-coordinates openactive-catalogue discover-ical-venues discover-seed discover-probe discover-trial discover-approve discover-export harvest-discovered discover-report project dedup refresh bench golden-bootstrap harvest-all harvest-run harvest-cities harvest-cities-run crawl-report readme-sources install-services uninstall-services services-status portfolio-snapshot portfolio
 
 # -h 127.0.0.1 forces TCP: pg_isready with no host defaults to the unix socket,
 # and the postgres entrypoint's temporary initdb server also accepts unix-socket
@@ -336,3 +336,13 @@ uninstall-services:
 services-status:
 	-systemctl --user --no-pager status $(SERVICES) $(TIMERS)
 	systemctl --user --no-pager list-timers 'locale-*'
+
+# Static portfolio demo of the web app (see apps/web/README.md). Both targets run in apps/web.
+# Re-export the bundled London snapshot from the public read API (about 20 requests).
+portfolio-snapshot:
+	cd apps/web && node scripts/export-portfolio.mjs
+
+# Static site into apps/web/build-portfolio. BASE_PATH='' serves from a domain root.
+#   make portfolio BASE_PATH=/other
+portfolio:
+	cd apps/web && PORTFOLIO=1 $(if $(filter command line environment,$(origin BASE_PATH)),BASE_PATH='$(BASE_PATH)') npm run build && touch build-portfolio/.nojekyll

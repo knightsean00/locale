@@ -26,6 +26,23 @@ Locale: dates, distances and prices follow `navigator.language` (en-GB until the
 - `npm test`: vitest (filters, URL state, formatting, geo, map restyle, directions, sheet snapping, card placement, location state)
 - `npm run build` then `npm start`: production server (adapter-node, port 3000)
 
+## Static portfolio demo
+
+A frozen, server-less build for GitHub Pages: prerendered routes, `adapter-static`, and a bundled snapshot of real London events instead of the API. The normal `adapter-node` build is unchanged.
+
+```sh
+make portfolio-snapshot       # re-export src/lib/fixtures/portfolio.json from the public read API (~20 requests, run rarely)
+make portfolio                # build into apps/web/build-portfolio (BASE_PATH=/locale by default)
+make portfolio BASE_PATH=     # same, for a custom domain served at the root
+PORTFOLIO=1 npm run preview   # serve it locally with the base path: http://localhost:4173/locale/
+```
+
+- `PORTFOLIO=1` is read in `svelte.config.js` (adapter, `paths.base`) and `vite.config.ts` (the flag in `src/lib/portfolio.ts`). `BASE_PATH` is the hosting path; nothing hardcodes it and links go through `$app/paths`. If you built with another `BASE_PATH`, pass it to `npm run preview` as well.
+- The snapshot stores each event's times as local-day offsets from the export day plus wall-clock time. `src/lib/fixtures/snapshot.ts` re-dates them at load: it shifts by whole weeks (weekday and wall-clock time kept), and an occurrence that would already be over wraps one more week. The next 7 days therefore always draw on the dense first week of the snapshot (about 280 to 360 events), so re-exporting is optional. `src/lib/fixtures/mock.ts` applies the API's filters, sort and visibility rules to them.
+- Demo framing (Portfolio pill, About note, no feedback links) is behind `PORTFOLIO`; the theme choice is kept in localStorage instead of a cookie.
+- Not in the demo: live data, place search beyond about 30 built-in London places, full-length descriptions (the API's list text is about 300 characters), other cities, the feedback and organiser forms. Unknown paths show the 404 page (`404.html` fallback).
+- Publishing is separate: upload the contents of `build-portfolio` (it includes `.nojekyll`).
+
 ## Production
 
 The built server serves the app and forwards `/api/*` to the Go API when `LOCALE_API_URL` is set (see `src/routes/api/[...path]/+server.ts`). Alternatively route `/api` to the API at your reverse proxy.

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
+	import { resolve } from '$app/paths';
 	import Icon from './Icon.svelte';
 	import ChipScroller from './ChipScroller.svelte';
 	import ThemeToggle from './ThemeToggle.svelte';
@@ -168,7 +169,7 @@
 
 <header class="card floating" bind:clientHeight={height}>
 	<div class="line">
-		<a class="brand" href="/" aria-label="Locale home">
+		<a class="brand" href={resolve('/')} aria-label="Locale home">
 			<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#9C86D6" /><circle cx="12" cy="10" r="2.6" fill="var(--surface)" /></svg>
 			<span>locale</span>
 		</a>

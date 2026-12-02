@@ -1,11 +1,17 @@
 <script lang="ts">
 	import { tick } from 'svelte';
+	import { resolve } from '$app/paths';
+	import { PORTFOLIO } from '$lib/portfolio';
 	import Icon from './Icon.svelte';
 
 	const LINKS = [
-		{ href: '/about', label: 'About Locale' },
-		{ href: '/feedback', label: 'Send feedback' },
-		{ href: '/for-organisers', label: 'For organisers' }
+		{ href: resolve('/about'), label: 'About Locale' },
+		...(PORTFOLIO
+			? []
+			: [
+					{ href: resolve('/feedback'), label: 'Send feedback' },
+					{ href: resolve('/for-organisers'), label: 'For organisers' }
+				])
 	];
 
 	let open = $state(false);

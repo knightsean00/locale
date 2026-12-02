@@ -7,7 +7,13 @@
 		<link rel="icon" href="%sveltekit.assets%/favicon.svg" type="image/svg+xml" />
 		<link rel="preload" href="%sveltekit.assets%/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<script>
-			// No theme cookie: follow the OS setting before first paint.
+			// No theme cookie: use the saved choice (static demo) or the OS setting before first paint.
+			if (!document.documentElement.dataset.theme) {
+				try {
+					var saved = localStorage.getItem('locale-theme');
+					if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+				} catch (e) {}
+			}
 			if (!document.documentElement.dataset.theme) {
 				document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 			}

@@ -3,6 +3,8 @@
 	import { env } from '$env/dynamic/public';
 	import { fetchCities } from '$lib/api';
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
+	import { PORTFOLIO } from '$lib/portfolio';
 	import { replaceState } from '$app/navigation';
 	import Icon from '$lib/components/Icon.svelte';
 	import MapView from '$lib/components/MapView.svelte';
@@ -312,11 +314,15 @@
 	{/if}
 
 	<div class="brands">
-		<a class="brand floating" href="/" aria-label="Locale home">
+		<a class="brand floating" href={resolve('/')} aria-label="Locale home">
 			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#9C86D6" /><circle cx="12" cy="10" r="2.6" fill="var(--surface)" /></svg>
 			<span>locale</span>
 		</a>
-		<a class="playtest floating" href={feedbackHref()} aria-label="Playtest · Send feedback"><span class="full">Playtest · Send feedback</span><span class="short">Feedback</span></a>
+		{#if PORTFOLIO}
+			<a class="playtest floating" href={resolve('/about')} aria-label="Portfolio demo: about this project"><span class="full">Portfolio demo</span><span class="short">Demo</span></a>
+		{:else}
+			<a class="playtest floating" href={feedbackHref()} aria-label="Playtest · Send feedback"><span class="full">Playtest · Send feedback</span><span class="short">Feedback</span></a>
+		{/if}
 	</div>
 
 	<SearchCard mobile={mobile || compact} {placeLabel} bind:height={cardH} {onplace} onuseplace={usePlaceAsLocation} onlocate={goToMe} />

@@ -6,6 +6,7 @@
 	import { walkMinutes } from '$lib/logic/filters';
 	import { fmtDistance } from '$lib/logic/locale';
 	import { feedbackHref } from '$lib/logic/feedback';
+	import { PORTFOLIO } from '$lib/portfolio';
 	import { whenParts, priceLabel, seriesLabel, startBadge, sourceInfo } from '$lib/logic/format';
 
 	let {
@@ -94,7 +95,9 @@
 					{/if}
 					<DirectionsButton lat={e.next.lat} lon={e.next.lon} tabindex={on ? 0 : -1} />
 				</div>
-				<a class="report" href={feedbackHref(e.id)} tabindex={on ? 0 : -1}>Report a problem with this event</a>
+				{#if !PORTFOLIO}
+					<a class="report" href={feedbackHref(e.id)} tabindex={on ? 0 : -1}>Report a problem with this event</a>
+				{/if}
 			</article>
 		{/each}
 	</div>

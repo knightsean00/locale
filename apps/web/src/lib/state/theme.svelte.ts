@@ -1,5 +1,6 @@
 import { getContext, setContext } from 'svelte';
-import { themeCookie, type Theme } from '$lib/logic/theme';
+import { PORTFOLIO } from '$lib/portfolio';
+import { THEME_STORAGE_KEY, themeCookie, type Theme } from '$lib/logic/theme';
 
 export class ThemeStore {
 	value = $state<Theme>('light');
@@ -17,7 +18,15 @@ export class ThemeStore {
 	toggle() {
 		this.value = this.value === 'dark' ? 'light' : 'dark';
 		document.documentElement.dataset.theme = this.value;
-		document.cookie = themeCookie(this.value);
+		if (!PORTFOLIO) {
+			document.cookie = themeCookie(this.value);
+			return;
+		}
+		try {
+			localStorage.setItem(THEME_STORAGE_KEY, this.value);
+		} catch {
+			/* storage blocked: the choice lasts until reload */
+		}
 	}
 }
 
