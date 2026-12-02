@@ -6,6 +6,7 @@
 	import { resolve } from '$app/paths';
 	import { PORTFOLIO } from '$lib/portfolio';
 	import { replaceState } from '$app/navigation';
+	import Logo from '$lib/components/Logo.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import MapView from '$lib/components/MapView.svelte';
 	import SearchCard from '$lib/components/SearchCard.svelte';
@@ -315,7 +316,7 @@
 
 	<div class="brands">
 		<a class="brand floating" href={resolve('/')} aria-label="Locale home">
-			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#9C86D6" /><circle cx="12" cy="10" r="2.6" fill="var(--surface)" /></svg>
+			<Logo height={24} />
 			<span>locale</span>
 		</a>
 		{#if PORTFOLIO}
